@@ -97,6 +97,8 @@ main { margin-top: var(--nav-height); padding: 24px; max-width: 820px; margin-le
 .log-tag.new { background: #16a34a; }
 .log-tag.fix { background: #2563eb; }
 .log-tag.improve { background: #f59e0b; }
+.log-card-title { font-size: 0.92rem; font-weight: 700; color: var(--text-main); margin: 0 0 8px; line-height: 1.6; }
+.log-entry .log-card + .log-card { margin-top: 12px; }
 .log-list { list-style: none; }
 .log-list li { font-size: 0.9rem; color: var(--text-main); line-height: 1.9; padding-left: 16px; position: relative; }
 .log-list li::before { content: '・'; position: absolute; left: 0; color: var(--text-muted); }
@@ -155,15 +157,36 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
       <div class="log-date">2026年12月1日</div>
       <div class="log-card">
         <div class="log-tags"><span class="log-tag improve">改良</span></div>
+        <h3 class="log-card-title">ランキング記事の<wbr>見直し</h3>
         <ul class="log-list">
           <li><a href="/blog/isekai-top10.html">異世界転生アニメの<wbr>記事</a>を、<wbr>10選から<wbr>8選に<wbr>しました。<wbr>9位の<wbr>オーバーロードと<wbr>10位の<wbr>異世界食堂を<wbr>外しました。</li>
           <li><a href="/blog/romance-top10.html">泣ける<wbr>ラブコメアニメの<wbr>記事</a>を、<wbr>10選から<wbr>9選に<wbr>しました。<wbr>君に<wbr>届けと<wbr>あさが<wbr>おと<wbr>加瀬さん。<wbr>を<wbr>外し、<wbr>氷の<wbr>城壁を<wbr>3位に<wbr>加えました。<wbr>点数は<wbr>9.1点です。</li>
-          <li>「氷の<wbr>城壁 第2期」の<wbr>点数を、<wbr>9.0点から<wbr>9.1点に<wbr>見直しました。<wbr>トップページと<a href="/blog/autumn2026-recommend.html">秋アニメの<wbr>おすすめ記事</a>で、<wbr>「氷の<wbr>城壁 第2期」を<wbr>1位、<wbr>「薬屋の<wbr>ひとりごと<wbr> 第3期」を<wbr>2位に<wbr>しました。</li>
           <li><a href="/blog/battle-anime-top10.html">バトルアニメの<wbr>記事</a>の<wbr>6位から<wbr>10位を<wbr>入れ替えました。<wbr>6位が<wbr>チェンソーマン、<wbr>7位が<wbr>鋼の<wbr>錬金術師 FULLMETAL ALCHEMIST、<wbr>8位が<wbr>僕の<wbr>ヒーローアカデミア、<wbr>9位が<wbr>Fate/stay night <wbr>[Unlimited Blade Works]、<wbr>10位が<wbr>Fate/Zeroです。<wbr>ヴィンランド・サガ、<wbr>ダンダダン、<wbr>ドラゴンボール超 ブロリー、<wbr>刃牙は<wbr>外しました。</li>
           <li>ブログ一覧と<a href="/blog/memories-anime.html">思い出に<wbr>残る<wbr>アニメの<wbr>記事</a>の、<wbr>異世界転生アニメと<wbr>ラブコメアニメの<wbr>記事の<wbr>題名と<wbr>本数を、<wbr>8選・9選に<wbr>直しました。</li>
+        </ul>
+      </div>
+      <div class="log-card">
+        <div class="log-tags"><span class="log-tag improve">改良</span></div>
+        <h3 class="log-card-title">「氷の<wbr>城壁」の<wbr>点数と<wbr>書き方</h3>
+        <ul class="log-list">
+          <li>「氷の<wbr>城壁 第2期」の<wbr>点数を、<wbr>9.0点から<wbr>9.1点に<wbr>見直しました。<wbr>トップページと<a href="/blog/autumn2026-recommend.html">秋アニメの<wbr>おすすめ記事</a>で、<wbr>「氷の<wbr>城壁 第2期」を<wbr>1位、<wbr>「薬屋の<wbr>ひとりごと<wbr> 第3期」を<wbr>2位に<wbr>しました。</li>
+          <li><a href="/blog/rating-criteria.html">評価の<wbr>基準の<wbr>記事</a>の<wbr>「点数を<wbr>付け直した<wbr>例」で、<wbr>「氷の<wbr>城壁」の<wbr>点数を、<wbr>9.0点から<wbr>9.1点に<wbr>直しました。<wbr>1期は<wbr>9.0点だった<wbr>ことを、<wbr>注記で<wbr>加えました。</li>
+          <li><a href="/blog/2026-spring-all.html">春アニメの<wbr>感想まとめ</a>の<wbr>「氷の<wbr>城壁」に、<wbr>点数9.0は<wbr>春の<wbr>1クールを<wbr>観た<wbr>時点の<wbr>もので、<wbr>2クール目も<wbr>観た<wbr>今は<wbr>9.1に<wbr>している、と<wbr>いう<wbr>説明を<wbr>加えました。</li>
+          <li>「氷の<wbr>城壁」の<wbr>「14話以降」と<wbr>いう<wbr>書き方を、<wbr>「14話で<wbr>評価が<wbr>上がり、<wbr>その<wbr>評価が<wbr>2クール目<wbr>（2期）に<wbr>つながっている」と<wbr>いう<wbr>書き方に<wbr>直しました。<a href="/blog/2026-spring-all.html">春</a>、<a href="/blog/spring2026-recommend.html">夏</a>、<a href="/blog/autumn2026-recommend.html">秋アニメの<wbr>感想まとめ</a>と、<a href="/blog/romance-top10.html">泣ける<wbr>ラブコメアニメの<wbr>記事</a>が対象です。</li>
+        </ul>
+      </div>
+      <div class="log-card">
+        <div class="log-tags"><span class="log-tag improve">改良</span></div>
+        <h3 class="log-card-title">秋アニメの<wbr>記事</h3>
+        <ul class="log-list">
           <li>秋アニメの<wbr>記事の<wbr>「薬屋の<wbr>ひとりごと<wbr> 第3期」から、<wbr>「管理人が<wbr>一番<wbr>楽しみに<wbr>している<wbr>理由」を<wbr>削除し、<wbr>「2位に<wbr>した<wbr>理由」を<wbr>加えました。</li>
           <li>秋アニメの<wbr>記事の<wbr>「薬屋の<wbr>ひとりごと<wbr> 第3期」に、<a href="/blog/kusuriya-guide.html">「薬屋の<wbr>ひとりごと」<wbr>初心者ガイド</a>への<wbr>リンクを<wbr>加えました。</li>
-          <li><a href="/blog/rating-criteria.html">評価の<wbr>基準の<wbr>記事</a>の<wbr>「点数を<wbr>付け直した<wbr>例」で、<wbr>「氷の<wbr>城壁」の<wbr>点数を、<wbr>9.0点から<wbr>9.1点に<wbr>直しました。<wbr>1期は<wbr>9.0点だった<wbr>ことを、<wbr>注記で<wbr>加えました。</li>
+        </ul>
+      </div>
+      <div class="log-card">
+        <div class="log-tags"><span class="log-tag improve">改良</span></div>
+        <h3 class="log-card-title">隠れた<wbr>名作アニメ</h3>
+        <ul class="log-list">
           <li><a href="/blog/hidden-gems-2026-all.html">2026年の<wbr>隠れた<wbr>名作アニメ</a>に、<wbr>「綺麗に<wbr>して<wbr>もらえますか。」を<wbr>加え、<wbr>18選から<wbr>19選に<wbr>しました。</li>
           <li>「綺麗に<wbr>して<wbr>もらえますか。」を、<wbr>「特におすすめの<wbr>3本」の<wbr>3本目に<wbr>しました。<wbr>これまで<wbr>3本目だった<wbr>「世界最強の<wbr>魔女、<wbr>始めました」は、<wbr>放送時期の<wbr>順の<wbr>位置に<wbr>戻しました。</li>
           <li><a href="/hidden-gems-gacha.html">埋もれた<wbr>名作ガチャ</a>にも、<wbr>加えた<wbr>1作品を<wbr>加え、<wbr>収録作品は<wbr>137作品に<wbr>なりました。</li>
@@ -171,14 +194,29 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
           <li><a href="/blog/hidden-gems-2026-all.html">2026年の<wbr>隠れた<wbr>名作アニメ</a>の<wbr>「そのほかの<wbr>作品」の<wbr>見出しを、<wbr>15本から<wbr>16本に<wbr>しました。</li>
           <li>隠れた<wbr>名作の<wbr>6つの<wbr>記事の<wbr>「そのほかの<wbr>作品」の<wbr>見出しを、<wbr>「2026年に<wbr>放送・<wbr>公開された」の<wbr>形に<wbr>そろえました。<wbr>2010年代の<wbr>記事の<wbr>期間は、<wbr>「2010〜2015年」「2016〜2019年」の<wbr>書き方に<wbr>しました。</li>
           <li>この<wbr>7つの<wbr>記事の<wbr>更新日を、<wbr>更新履歴の<wbr>日付に<wbr>揃えました。</li>
-                  <li><a href="/about.html">運営者に<wbr>ついて</a>に、<wbr>管理人の<wbr>「こだわり」<wbr>（観ていない<wbr>ものは<wbr>書かない、<wbr>10話まで<wbr>観たら<wbr>最終回まで<wbr>観る）と、<wbr>「いま一番<wbr>語りたい<wbr>作品」<wbr>（薬屋の<wbr>ひとりごと）と、<wbr>読者への<wbr>ひとことを<wbr>加えました。</li>
-                  <li><a href="/blog/isekai-top10.html">異世界転生アニメの<wbr>記事</a>の<wbr>「管理人が<wbr>異世界アニメを<wbr>選ぶ基準」に、<wbr>ティザー画像で<wbr>0話切りする<wbr>場合も<wbr>ある<wbr>ことと、<wbr>「虚無枠」と<wbr>呼ぶ<wbr>作品に<wbr>出会った<wbr>ときに<wbr>最初に<wbr>感じる<wbr>ことと、<wbr>観た<wbr>きっかけ、<wbr>印象に<wbr>残っている<wbr>話数を<wbr>加えました。</li>
-                  <li><a href="/blog/romance-top10.html">泣ける<wbr>ラブコメアニメの<wbr>記事</a>の<wbr>「管理人が<wbr>恋愛アニメに<wbr>求める<wbr>もの」に、<wbr>ラブコメを<wbr>選ぶ<wbr>ときに<wbr>声優を<wbr>確認する<wbr>理由を<wbr>加えました。</li>
-                  <li><a href="/blog/battle-anime-top10.html">バトルアニメの<wbr>記事</a>の<wbr>「管理人が<wbr>バトルアニメで<wbr>観る<wbr>ところ」に、<wbr>観た<wbr>きっかけと、<wbr>印象に<wbr>残っている<wbr>話数を<wbr>加えました。</li>
-                  <li><a href="/blog/isekai-top10.html">異世界転生アニメの<wbr>記事</a>と<a href="/blog/romance-top10.html">泣ける<wbr>ラブコメアニメの<wbr>記事</a>の<wbr>ランキングカードで、<wbr>放送年と<wbr>制作会社の<wbr>表記を<wbr>公式の<wbr>作品情報に<wbr>合わせて<wbr>直しました。<wbr>「この素晴らしい世界に祝福を!」の<wbr>制作会社を<wbr>Studio DEEN→Drive、<wbr>「五等分の花嫁」の<wbr>制作会社を<wbr>Tezuka Productions→Bibury Animation Studiosに<wbr>しました。<wbr>「その着せ替え人形は恋をする」の<wbr>2期は、<wbr>放送済みの<wbr>表記に<wbr>しました。</li>
+        </ul>
+      </div>
+      <div class="log-card">
+        <div class="log-tags"><span class="log-tag new">新規</span></div>
+        <h3 class="log-card-title">管理人の<wbr>体験や<wbr>考えの<wbr>追加</h3>
+        <ul class="log-list">
+          <li><a href="/about.html">運営者に<wbr>ついて</a>に、<wbr>管理人の<wbr>「こだわり」<wbr>（観ていない<wbr>ものは<wbr>書かない、<wbr>10話まで<wbr>観たら<wbr>最終回まで<wbr>観る）と、<wbr>「いま一番<wbr>語りたい<wbr>作品」<wbr>（薬屋の<wbr>ひとりごと）と、<wbr>読者への<wbr>ひとことを<wbr>加えました。</li>
+          <li><a href="/blog/isekai-top10.html">異世界転生アニメの<wbr>記事</a>の<wbr>「管理人が<wbr>異世界アニメを<wbr>選ぶ基準」に、<wbr>ティザー画像で<wbr>0話切りする<wbr>場合も<wbr>ある<wbr>ことと、<wbr>「虚無枠」と<wbr>呼ぶ<wbr>作品に<wbr>出会った<wbr>ときに<wbr>最初に<wbr>感じる<wbr>ことと、<wbr>観た<wbr>きっかけ、<wbr>印象に<wbr>残っている<wbr>話数を<wbr>加えました。</li>
+          <li><a href="/blog/romance-top10.html">泣ける<wbr>ラブコメアニメの<wbr>記事</a>の<wbr>「管理人が<wbr>恋愛アニメに<wbr>求める<wbr>もの」に、<wbr>ラブコメを<wbr>選ぶ<wbr>ときに<wbr>声優を<wbr>確認する<wbr>理由を<wbr>加えました。</li>
+          <li><a href="/blog/battle-anime-top10.html">バトルアニメの<wbr>記事</a>の<wbr>「管理人が<wbr>バトルアニメで<wbr>観る<wbr>ところ」に、<wbr>観た<wbr>きっかけと、<wbr>印象に<wbr>残っている<wbr>話数を<wbr>加えました。</li>
           <li>本文が<wbr>少なかった<wbr>7つの<wbr>ページに、<wbr>管理人の<wbr>体験や<wbr>考えを<wbr>加えました。<a href="/characters.html">キャラクター紹介</a>、<a href="/blog/hagaren-guide.html">「鋼の<wbr>錬金術師」<wbr>初心者ガイド</a>、<a href="/blog/toaru-level5-guide.html">「と<wbr>ある」シリーズの<wbr>レベル5って<wbr>何？</a>、<a href="/blog/toaru-magic-guide.html">「と<wbr>ある」魔術側<wbr>（禁書目録側）って<wbr>何？</a>、<a href="/director-diagnosis.html">監督診断</a>、<a href="/who-is-this.html">この<wbr>人は<wbr>誰？</a>、<a href="/rating-simulator.html">評価シミュレーター</a>です。<wbr>「鋼の<wbr>錬金術師」<wbr>初心者ガイドには、<wbr>劇場版『嘆きの<wbr>丘<wbr>（ミロス）の<wbr>聖なる<wbr>星』の<wbr>公開日も<wbr>加えました。<wbr>キャラクター紹介の<wbr>ブログの<wbr>記事数は、<wbr>全3<wbr>3本から<wbr>全3<wbr>4本に<wbr>直しました。<wbr>3つの<wbr>ガイドの<wbr>更新日は、<wbr>12月1日に<wbr>しました。</li>
           <li><a href="/blog/rating-criteria.html">評価基準の<wbr>記事</a>の<wbr>「点数の<wbr>記録の<wbr>仕方」と<wbr>「管理人が<wbr>一番<wbr>最初に<wbr>観る<wbr>ところ」を、<wbr>点数は<wbr>感覚で<wbr>付けていて、<wbr>AIに<wbr>点数の<wbr>案を<wbr>出して<wbr>もらってから、<wbr>管理人が<wbr>調整している、と<wbr>いう<wbr>説明に<wbr>直しました。<wbr>その<wbr>感覚は、<wbr>配点で<wbr>計算した<wbr>点数と<wbr>ほぼ合っています。<wbr>評価シミュレーターの<wbr>説明も、<wbr>同じ<wbr>内容に<wbr>直しました。</li>
-</ul>
+        </ul>
+      </div>
+      <div class="log-card">
+        <div class="log-tags"><span class="log-tag fix">修正</span></div>
+        <h3 class="log-card-title">表記の<wbr>訂正と<wbr>更新日</h3>
+        <ul class="log-list">
+          <li><a href="/blog/isekai-top10.html">異世界転生アニメの<wbr>記事</a>と<a href="/blog/romance-top10.html">泣ける<wbr>ラブコメアニメの<wbr>記事</a>の<wbr>ランキングカードで、<wbr>放送年と<wbr>制作会社の<wbr>表記を<wbr>公式の<wbr>作品情報に<wbr>合わせて<wbr>直しました。<wbr>「この素晴らしい世界に祝福を!」の<wbr>制作会社を<wbr>Studio DEEN→Drive、<wbr>「五等分の花嫁」の<wbr>制作会社を<wbr>Tezuka Productions→Bibury Animation Studiosに<wbr>しました。<wbr>「その着せ替え人形は恋をする」の<wbr>2期は、<wbr>放送済みの<wbr>表記に<wbr>しました。</li>
+          <li>春アニメの<wbr>感想まとめの<wbr>「黄泉の<wbr>ツガイ」に<wbr>あった、<wbr>古くなった<wbr>「9月末の<wbr>結末が<wbr>楽しみです」を、<wbr>夏アニメの<wbr>感想まとめでの<wbr>点数を<wbr>案内する<wbr>文に<wbr>直しました。</li>
+          <li><a href="/blog/director-favorites.html">監督8人の<wbr>代表作まとめ</a>の<wbr>「自分の<wbr>見逃し確認用」を、<wbr>「24作品は<wbr>すべて<wbr>管理人が<wbr>観ています」に<wbr>直しました。</li>
+          <li>春アニメの<wbr>感想まとめ、<wbr>夏アニメの<wbr>感想まとめ、<wbr>監督8人の<wbr>代表作まとめの<wbr>更新日を、<wbr>12月1日に<wbr>しました。</li>
+        </ul>
       </div>
     </div>
 
