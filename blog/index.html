@@ -102,6 +102,8 @@ main { margin-top: var(--nav-height); padding: 40px 24px; max-width: 1100px; mar
 .cat-chip:hover{border-color:var(--accent)}
 .cat-chip.active{background:var(--accent);border-color:var(--accent);color:#fff}
 .cat-n{font-size:.72rem;font-weight:700;opacity:.8}
+.year-note{font-size:.85rem;color:var(--text-muted);margin:-12px 0 20px;line-height:1.7}
+.year-note[hidden]{display:none}
 @media (max-width:600px){.cat-chip{font-size:.8rem;padding:6px 12px}}
 /* 日本語の改行を自然にする設定（文節単位で改行・行頭禁則・1文字だけの行を避ける） */
 body{line-break:strict;overflow-wrap:anywhere}
@@ -137,11 +139,12 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
 
   <div class="section-title">最新記事</div>
   <div class="cat-filter" id="catFilter" role="group" aria-label="記事の種類で絞り込む" hidden>
-    <button type="button" class="cat-chip active" data-cat="all" aria-pressed="true">すべて<span class="cat-n">35</span></button><button type="button" class="cat-chip" data-cat="guide" aria-pressed="false">特集<span class="cat-n">10</span></button><button type="button" class="cat-chip" data-cat="review" aria-pressed="false">レビュー<span class="cat-n">9</span></button><button type="button" class="cat-chip" data-cat="ranking" aria-pressed="false">ランキング<span class="cat-n">4</span></button><button type="button" class="cat-chip" data-cat="people" aria-pressed="false">声優・スタッフ<span class="cat-n">8</span></button><button type="button" class="cat-chip" data-cat="mind" aria-pressed="false">管理人の考え<span class="cat-n">4</span></button>
+    <button type="button" class="cat-chip active" data-cat="all" aria-pressed="true">すべて<span class="cat-n">35</span></button><button type="button" class="cat-chip" data-cat="guide" aria-pressed="false">特集<span class="cat-n">10</span></button><button type="button" class="cat-chip" data-cat="review" aria-pressed="false">レビュー<span class="cat-n">9</span></button><button type="button" class="cat-chip" data-cat="ranking" aria-pressed="false">ランキング<span class="cat-n">4</span></button><button type="button" class="cat-chip" data-cat="people" aria-pressed="false">声優・スタッフ<span class="cat-n">8</span></button><button type="button" class="cat-chip" data-cat="mind" aria-pressed="false">管理人の考え<span class="cat-n">4</span></button><button type="button" class="cat-chip" data-cat="2026" aria-pressed="false">2026年<span class="cat-n">4</span></button>
   </div>
+  <p class="year-note" id="yearNote" hidden>※サイトを構築したため、2026年春アニメからになります。</p>
   <div class="blog-grid">
 
-    <a href="./autumn2026-recommend.html" class="blog-card" data-cat="review">
+    <a href="./autumn2026-recommend.html" class="blog-card" data-cat="review" data-year="2026">
       <div class="blog-card-thumb">🍁</div>
       <div class="blog-card-body">
         <span class="blog-tag review">レビュー</span>
@@ -151,7 +154,7 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
       </div>
     </a>
 
-    <a href="./spring2026-recommend.html" class="blog-card" data-cat="review">
+    <a href="./spring2026-recommend.html" class="blog-card" data-cat="review" data-year="2026">
       <div class="blog-card-thumb">☀️</div>
       <div class="blog-card-body">
         <span class="blog-tag review">レビュー</span>
@@ -161,7 +164,7 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
       </div>
     </a>
 
-    <a href="./2026-spring-all.html" class="blog-card" data-cat="review">
+    <a href="./2026-spring-all.html" class="blog-card" data-cat="review" data-year="2026">
       <div class="blog-card-thumb">🌸</div>
       <div class="blog-card-body">
         <span class="blog-tag review">レビュー</span>
@@ -171,7 +174,7 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
       </div>
     </a>
 
-    <a href="./hidden-gems-2026-all.html" class="blog-card" data-cat="review">
+    <a href="./hidden-gems-2026-all.html" class="blog-card" data-cat="review" data-year="2026">
       <div class="blog-card-thumb">💎</div>
       <div class="blog-card-body">
         <span class="blog-tag review">レビュー</span>
@@ -511,7 +514,8 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
   var chips=wrap.querySelectorAll('.cat-chip'), cards=document.querySelectorAll('.blog-card[data-cat]');
   var valid={all:1}; chips.forEach(function(b){valid[b.getAttribute('data-cat')]=1;});
   function apply(c){
-    cards.forEach(function(el){ el.style.display=(c==='all'||el.getAttribute('data-cat')===c)?'':'none'; });
+    cards.forEach(function(el){ el.style.display=(c==='all'||el.getAttribute('data-cat')===c||el.getAttribute('data-year')===c)?'':'none'; });
+    var yn=document.getElementById('yearNote'); if(yn) yn.hidden=(c!=='2026');
     chips.forEach(function(b){ var on=b.getAttribute('data-cat')===c; b.classList.toggle('active',on); b.setAttribute('aria-pressed',on?'true':'false'); });
   }
   chips.forEach(function(b){ b.addEventListener('click',function(){
