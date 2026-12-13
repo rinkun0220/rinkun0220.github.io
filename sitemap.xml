@@ -3,7 +3,7 @@
 
   <url>
     <loc>https://anime-db.jp/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -106,6 +106,12 @@
     <priority>0.7</priority>
   </url>
 
+  <url>
+    <loc>https://anime-db.jp/blog/winter2027-recommend.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://anime-db.jp/blog/autumn2026-recommend.html</loc>
     <lastmod>2026-12-10</lastmod>
