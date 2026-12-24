@@ -3,7 +3,7 @@
 
   <url>
     <loc>https://anime-db.jp/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -45,7 +45,7 @@
 
   <url>
     <loc>https://anime-db.jp/changelog.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -108,7 +108,7 @@
 
   <url>
     <loc>https://anime-db.jp/blog/winter2027-recommend.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -128,7 +128,7 @@
 
   <url>
     <loc>https://anime-db.jp/blog/2026-spring-all.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -184,7 +184,7 @@
 
   <url>
     <loc>https://anime-db.jp/blog/romance-top10.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -219,7 +219,7 @@
 
   <url>
     <loc>https://anime-db.jp/blog/rating-criteria.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
