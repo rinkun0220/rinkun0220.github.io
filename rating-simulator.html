@@ -99,6 +99,14 @@ p,li,dd,td,th{text-wrap:pretty}
 td,th{overflow-wrap:anywhere}
 .nb{white-space:nowrap}
 h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-title,.pick-name,.next-article-title{text-wrap:balance}
+
+.share-box{margin-top:16px;text-align:center}
+.share-title{font-size:.82rem;color:var(--text-muted);margin-bottom:8px;font-weight:700}
+.share-btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.share-btn{font:inherit;font-size:.82rem;font-weight:700;color:var(--text-main);background:var(--bg-card);border:1px solid var(--border-color);border-radius:999px;padding:9px 16px;cursor:pointer;text-decoration:none;line-height:1.3}
+.share-btn:hover,.share-btn:focus{border-color:var(--accent);color:#fff;background:var(--accent)}
+.share-status{min-height:1.4em;font-size:.78rem;color:var(--star-color);margin:8px 0 0}
+.share-note{font-size:.74rem;color:var(--text-muted);line-height:1.8;margin:2px 0 0}
 </style>
 </head>
 <body>
@@ -164,6 +172,18 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
   </div>
 
   <div class="result-box" id="resultBox"></div>
+<div class="share-box" id="shareBox">
+<div class="share-title">この<wbr>結果を<wbr>共有する</div>
+<div class="share-btns">
+<a class="share-btn" id="shareX" target="_blank" rel="noopener noreferrer" href="#">Xで<wbr>共有</a>
+<a class="share-btn" id="shareLine" target="_blank" rel="noopener noreferrer" href="#">LINEで<wbr>送る</a>
+<button type="button" class="share-btn" id="shareCopy">文と<wbr>リンクを<wbr>コピー</button>
+<button type="button" class="share-btn" id="shareNative" hidden>共有メニュー</button>
+</div>
+<p class="share-status" id="shareStatus" role="status" aria-live="polite"></p>
+<p class="share-note">共有されるのは、<wbr>4つの<wbr>点数と<wbr>判定です。<wbr>ボタンを<wbr>押すまで、<wbr>何も<wbr>送られません。</p>
+</div>
+
 
   <div class="sim-note">脚本を<wbr>最重視した<wbr>加重平均で<wbr>判定しています。<wbr>詳しい<wbr>配点の<wbr>考え方は<a href="/blog/rating-criteria.html"><wbr>評価基準の<wbr>記事</a>で<wbr>解説しています。</div>
   <section class="tool-guide">
@@ -171,7 +191,7 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
     <h3>スコアの<wbr>計算方法</h3>
     <p>4つの<wbr>スライダーを<wbr>0〜10で<wbr>動かすと、<wbr>脚本・<wbr>構成40%、<wbr>作画・演出25%、<wbr>キャラクター25%、<wbr>音楽10%の<wbr>配点で<wbr>加重平均を<wbr>計算し、<wbr>小数点第1位までの<wbr>スコアと<wbr>S〜Cの<wbr>判定を<wbr>表示します。<wbr>例えば<wbr>全項目を8に<wbr>すると<wbr>加重スコアは<wbr>8.0で<wbr>A判定に<wbr>なります。<wbr>一方、<wbr>演出と<wbr>キャラクターを<wbr>9、<wbr>音楽を8に<wbr>しても、<wbr>脚本が<wbr>6だと<wbr>加重スコアは<wbr>7.7で<wbr>B判定にと<wbr>どまります。<wbr>脚本の<wbr>配点が最も<wbr>大きいため、他の<wbr>項目が<wbr>高くても<wbr>脚本の<wbr>弱さは<wbr>点数に<wbr>響きやすい<wbr>仕組みです。<wbr>管理人が<wbr>「薬屋のひとりごと」で<wbr>試した<wbr>例では、<wbr>脚本10、<wbr>作画・演出8、<wbr>キャラクター10、<wbr>音楽7で、<wbr>加重スコアは<wbr>9.2、<wbr>S判定に<wbr>なります。「氷の<wbr>城壁」で<wbr>試した<wbr>例では、<wbr>脚本10、<wbr>作画・演出8、<wbr>キャラクター10、<wbr>音楽8で、<wbr>加重スコアは<wbr>9.3、<wbr>S判定に<wbr>なります。</p>
     <h3>おすすめの<wbr>使い方</h3>
-    <p>観終わった<wbr>作品を<wbr>思い浮かべながら、まず一番<wbr>印象に<wbr>残った<wbr>項目から<wbr>動かしてみてください。5を<wbr>「可もなく不可もなく」の<wbr>基準に<wbr>して、<wbr>そこから<wbr>良かった点は<wbr>上へ、気に<wbr>なった点は下へ<wbr>動かすと、<wbr>自分の<wbr>感覚に近い<wbr>点数を<wbr>出しやすくなります。同じ<wbr>作品を<wbr>友人と<wbr>別々に<wbr>採点して<wbr>見比べると、人に<wbr>よって<wbr>重視する<wbr>ポイントが<wbr>違うことがよく<wbr>分かります。</p>
+    <p>観終わった<wbr>作品を<wbr>思い浮かべながら、まず一番<wbr>印象に<wbr>残った<wbr>項目から<wbr>動かしてみてください。5を<wbr>「可もなく不可もなく」の<wbr>基準に<wbr>して、<wbr>そこから<wbr>良かった点は<wbr>上へ、気に<wbr>なった点は下へ<wbr>動かすと、<wbr>自分の<wbr>感覚に近い<wbr>点数を<wbr>出しやすくなります。同じ<wbr>作品を<wbr>友人と<wbr>別々に<wbr>採点して<wbr>見比べると、人に<wbr>よって<wbr>重視する<wbr>ポイントが<wbr>違うことが<wbr>よく<wbr>分かります。<wbr>結果の<wbr>下の<wbr>共有ボタンを<wbr>使うと、<wbr>点数を<wbr>入れた<wbr>リンクを<wbr>友人に<wbr>送れます。</p>
     <h3>点数は<wbr>あくまで<wbr>目安です</h3>
     <p>ここで出る<wbr>判定は、<wbr>ANIMEDB管理人が<wbr>「脚本派」として<wbr>作品を<wbr>観ている<wbr>考え方を<wbr>再現した<wbr>目安であり、<wbr>作品の<wbr>価値を<wbr>決める<wbr>ものではありません。<wbr>C判定でも、<wbr>好みに<wbr>合えば<wbr>忘れられない<wbr>作品に<wbr>なることがあります。<wbr>配点の<wbr>理由や<wbr>各項目で何を<wbr>見ているかは<a href="/blog/rating-criteria.html"><wbr>評価基準の<wbr>記事</a>で<wbr>詳しく<wbr>説明しています。<wbr>自分が何を<wbr>重視する<wbr>タイプなのかを<wbr>知りたい<wbr>ときは、<a href="/viewer-type.html"><wbr>視聴傾向診断<wbr>「あなたは何派？」</a>も<wbr>どうぞ。</p>
     <h3>配点の<wbr>区分が<wbr>できた<wbr>きっかけ</h3>
@@ -186,7 +206,7 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
     <h3>同じ<wbr>数値に<wbr>すると、毎回同じ<wbr>点数に<wbr>なりますか？</h3>
     <p>は<wbr>い、同じ<wbr>数値なら必ず同じ<wbr>点数と<wbr>判定に<wbr>なります。<wbr>スライダーの値を<wbr>決まった<wbr>配点で<wbr>加重平均しているだけで、<wbr>ランダムな<wbr>要素は<wbr>ありません。</p>
     <h3>入力した<wbr>点数は<wbr>送信・<wbr>保存されますか？</h3>
-    <p>スライダーの<wbr>数値は、<wbr>お使いの<wbr>ブラウザの中で<wbr>計算されるだけで、<wbr>ANIMEDBの<wbr>サーバーへ<wbr>送信したり、<wbr>保存したりする<wbr>ことは<wbr>ありません。<wbr>ページを<wbr>開き直すと、<wbr>スライダーは<wbr>最初の<wbr>位置に<wbr>戻ります。<wbr>サイト全体では、<wbr>ページの<wbr>閲覧状況の分析<wbr>（Google Analytics）や<wbr>広告の<wbr>配信を<wbr>行っています。<wbr>詳しくは<a href="/privacy.html"><wbr>プライバシーポリシー</a>を<wbr>ご覧ください。</p>
+    <p>スライダーの<wbr>数値は、<wbr>お使いの<wbr>ブラウザの中で<wbr>計算されるだけで、<wbr>ANIMEDBの<wbr>サーバーへ<wbr>送信したり、<wbr>保存したりする<wbr>ことは<wbr>ありません。<wbr>ページを<wbr>開き直すと、<wbr>スライダーは<wbr>最初の<wbr>位置に<wbr>戻ります<wbr>（共有リンクから<wbr>開いた<wbr>ときは、<wbr>リンクに<wbr>入っている<wbr>数値に<wbr>なります）。<wbr>共有の<wbr>ボタンを<wbr>押した<wbr>ときだけ、<wbr>Xや<wbr>LINEの<wbr>共有画面が<wbr>開くか、<wbr>点数と<wbr>判定の<wbr>文が<wbr>コピーされます。<wbr>サイト全体では、<wbr>ページの<wbr>閲覧状況の分析<wbr>（Google Analytics）や<wbr>広告の<wbr>配信を<wbr>行っています。<wbr>詳しくは<a href="/privacy.html"><wbr>プライバシーポリシー</a>を<wbr>ご覧ください。</p>
   
  <h3>管理人が<wbr>高く<wbr>評価している<wbr>作品は？</h3>
  <p>「白い<wbr>砂の<wbr>アクアトープ」<wbr>「SHIROBAKO」<wbr>「鋼の<wbr>錬金術師」<wbr>「CLANNAD<wbr>（AFTER STORYを<wbr>含む）」<wbr>「コードギアス 反逆の<wbr>ルルーシュ<wbr>（R2を<wbr>含む）」が<wbr>あります。</p>
@@ -244,7 +264,41 @@ function updateSim() {
     <div class="result-score">加重スコア：${score.toFixed(1)} / 10.0</div>
     <div class="result-comment">${comment}</div>
   `;
+  updateShare(script, visual, chara, music, score, rank);
 }
+function updateShare(script, visual, chara, music, score, rank) {
+  var url = 'https://anime-db.jp/rating-simulator.html?s=' + script + '&v=' + visual + '&c=' + chara + '&m=' + music;
+  var text = 'このアニメ、何点つける？ 脚本' + script + '・作画演出' + visual + '・キャラ' + chara + '・音楽' + music + ' → 加重スコア' + score.toFixed(1) + '（' + rank + '判定）｜ANIMEDB';
+  document.getElementById('shareX').href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(url);
+  document.getElementById('shareLine').href = 'https://line.me/R/msg/text/?' + encodeURIComponent(text + '\n' + url);
+  shareData = { title: 'このアニメ、何点つける？｜ANIMEDB', text: text, url: url };
+  document.getElementById('shareStatus').textContent = '';
+}
+var shareData = null;
+function shareMsg(m) { document.getElementById('shareStatus').textContent = m; }
+document.getElementById('shareCopy').addEventListener('click', function () {
+  if (!shareData) return;
+  var t = shareData.text + '\n' + shareData.url;
+  function fallback() {
+    var ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta); shareMsg(ok ? 'コピーしました。' : 'コピーできませんでした。');
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(function () { shareMsg('コピーしました。'); }, fallback); } else { fallback(); }
+});
+if (navigator.share) {
+  var nb = document.getElementById('shareNative'); nb.hidden = false;
+  nb.addEventListener('click', function () { if (shareData) navigator.share(shareData).catch(function () {}); });
+}
+// 共有リンク（?s=脚本&v=作画演出&c=キャラ&m=音楽）から開いたとき、数値をスライダーに反映する
+(function () {
+  var q = new URLSearchParams(location.search);
+  [['s', 'script'], ['v', 'visual'], ['c', 'chara'], ['m', 'music']].forEach(function (p) {
+    var v = q.get(p[0]);
+    if (v !== null && /^(10|[0-9])$/.test(v)) { document.getElementById('slider-' + p[1]).value = v; }
+  });
+})();
 updateSim();
 </script>
 

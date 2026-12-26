@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X4M05SEYCE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-X4M05SEYCE');
+</script>
+<meta charset="UTF-8">
+<meta name="google-adsense-account" content="ca-pub-4858195974765934">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>声優の共演マップ｜同じ作品に出ている声優をたどる｜ANIMEDB</title>
+<link rel="canonical" href="https://anime-db.jp/costar-map.html">
+<meta name="description" content="ANIMEDBの声優特集に出てくる声優45人について、同じ作品に出ている声優を線でつないだ共演マップです。名前を選ぶと、共演した声優と作品、役名が分かります。">
+<meta name="keywords" content="声優,共演,出演作,アニメ,ANIMEDB">
+<meta name="robots" content="index,follow">
+<meta name="author" content="ANIMEDB">
+<meta property="og:title" content="声優の共演マップ｜同じ作品に出ている声優をたどる｜ANIMEDB">
+<meta property="og:description" content="声優45人の共演を線でつないだマップです。名前を選ぶと、共演した声優と作品が分かります。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anime-db.jp/costar-map.html">
+<meta property="og:site_name" content="ANIMEDB">
+<meta property="og:locale" content="ja_JP">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4858195974765934" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-main: #0b0f19; --bg-card: #161f30; --bg-darker: #070a10;
+  --accent: #e6485a; --text-main: #f1f2f6; --text-muted: #a4b0be;
+  --star-color: #e6a94a; --border-color: rgba(255,255,255,0.08); --nav-height: 64px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', 'Noto Sans JP', sans-serif; background-color: var(--bg-main); color: var(--text-main); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+header {
+  height: var(--nav-height); background: rgba(11,15,25,0.98); backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(230,72,90,0.15); display: flex; align-items: center;
+  justify-content: space-between; padding: 0 24px; position: fixed; top: 0; width: 100%; z-index: 100;
+  box-shadow: 0 1px 20px rgba(0,0,0,0.4); gap: 12px;
+}
+.logo { font-size: 1.5rem; font-weight: 800; letter-spacing: 1px; text-decoration: none; flex-shrink: 0; }
+.logo-a { color: #fff; } .logo-db { color: var(--accent); }
+.nav-links { display: flex; gap: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; -ms-overflow-style: none; }
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-icon { filter: grayscale(1) opacity(.55); }
+.nav-item { color: var(--text-muted); text-decoration: none; font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: all 0.2s; padding: 7px 14px; border-radius: 8px; white-space: nowrap; display: inline-flex; align-items: center; gap: 5px; border: 1px solid transparent; flex-shrink: 0; }
+.nav-item:hover { color: #fff; background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.08); }
+.nav-item.active { color: var(--accent); background: rgba(230,72,90,0.12); border-color: rgba(230,72,90,0.3); }
+@media (max-width: 768px) { header { padding: 0 12px; } .logo { font-size: 1.2rem; } .nav-item { font-size: 0.78rem; padding: 6px 10px; } }
+
+main { margin-top: var(--nav-height); padding: 24px; max-width: 640px; margin-left: auto; margin-right: auto; }
+.page-head { padding: 32px 0 8px; text-align: center; }
+.page-tag { background: var(--accent); color: #fff; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; display: inline-block; margin-bottom: 14px; }
+.page-title { font-size: 1.6rem; font-weight: 800; margin-bottom: 10px; }
+.page-desc { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 28px; line-height: 1.8; }
+
+.sim-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 28px 26px; margin-bottom: 20px; }
+.slider-group { margin-bottom: 26px; }
+.slider-group:last-child { margin-bottom: 0; }
+.slider-label { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.slider-name { font-size: 0.95rem; font-weight: 700; color: #fff; }
+.slider-value { font-size: 0.95rem; font-weight: 800; color: var(--accent); }
+.slider-input { width: 100%; height: 8px; border-radius: 6px; appearance: none; background: var(--bg-darker); outline: none; }
+.slider-input::-webkit-slider-thumb { appearance: none; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 3px solid var(--bg-card); box-shadow: 0 0 0 1px var(--border-color); }
+.slider-input::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 3px solid var(--bg-card); }
+.slider-desc { font-size: 0.75rem; color: var(--text-muted); margin-top: 6px; }
+
+.result-box { background: var(--bg-card); border: 2px solid var(--accent); border-radius: 16px; padding: 28px 24px; text-align: center; margin-top: 20px; }
+.result-rank { font-size: 3rem; font-weight: 800; margin-bottom: 6px; }
+.result-rank.s { color: #e6485a; } .result-rank.a { color: #e6a94a; } .result-rank.b { color: #5a9fd6; } .result-rank.c { color: var(--text-muted); }
+.result-score { font-size: 1rem; color: var(--text-muted); margin-bottom: 14px; }
+.result-comment { font-size: 0.92rem; color: var(--text-main); line-height: 1.85; text-align: left; background: var(--bg-darker); border-radius: 10px; padding: 16px 18px; }
+
+.sim-note { text-align: center; font-size: 0.78rem; color: var(--text-muted); margin-top: 20px; line-height: 1.8; }
+.sim-note a { color: var(--star-color); text-decoration: none; }
+
+footer { background: var(--bg-darker); border-top: 1px solid var(--border-color); padding: 30px 24px; text-align: center; margin-top: 40px; }
+.footer-links { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; margin-bottom: 16px; }
+.footer-link { color: var(--text-muted); text-decoration: none; font-size: 0.85rem; }
+.footer-link:hover { color: #fff; }
+.copyright { font-size: 0.8rem; color: rgba(255,255,255,0.3); }
+
+.reveal-section { max-width: 880px; margin: 0 auto 28px; padding: 0 20px; }
+.reveal-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main); }
+.reveal-note { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 14px; line-height: 1.7; }
+.reveal-rank-table { width: 100%; border-collapse: collapse; margin-top: 10px; margin-bottom: 16px; font-size: 0.85rem; }
+.reveal-rank-table th, .reveal-rank-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); }
+.reveal-rank-table th { color: var(--text-main); }
+.tool-guide{max-width:880px;margin:40px auto 28px;padding:0 20px}.tool-guide h2{font-size:1.05rem;font-weight:700;color:var(--text-main);margin:0 0 12px}.tool-guide h3{font-size:.92rem;font-weight:700;color:var(--accent);margin:20px 0 8px}.tool-guide p{font-size:.88rem;color:var(--text-muted);line-height:1.95;margin:0 0 12px}.tool-guide a{color:var(--star-color);text-decoration:none}.tool-guide a:hover{text-decoration:underline}.tool-guide.faq{margin-top:0}
+/* 日本語の改行を自然にする設定（文節単位で改行・行頭禁則・1文字だけの行を避ける） */
+body{line-break:strict;overflow-wrap:anywhere}
+@supports (word-break:auto-phrase){body{word-break:auto-phrase}}
+:has(> wbr){word-break:keep-all}
+p,li,dd,td,th{text-wrap:pretty}
+td,th{overflow-wrap:anywhere}
+.nb{white-space:nowrap}
+h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-title,.pick-name,.next-article-title{text-wrap:balance}
+main.wide{max-width:820px}
+.stat-box{background:var(--bg-card);border:1px solid var(--border-color);border-radius:16px;padding:22px 22px;margin:0 0 20px}
+.stat-box h2{font-size:1.05rem;font-weight:700;margin:0 0 6px;color:var(--text-main)}
+.stat-note{font-size:.8rem;color:var(--text-muted);line-height:1.8;margin:0 0 14px}
+.bar-row{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) 3.4em;gap:10px;align-items:center;margin:7px 0;font-size:.82rem}
+.bar-label{color:var(--text-main);line-height:1.5}
+.bar-track{background:var(--bg-darker);border-radius:6px;height:14px;overflow:hidden}
+.bar-fill{background:var(--accent);height:100%;border-radius:6px}
+.bar-fill.alt{background:#5a9fd6}
+.bar-val{text-align:right;font-weight:700;color:var(--star-color);white-space:nowrap}
+.fact-list{margin:0;padding-left:1.2em;font-size:.88rem;color:var(--text-main);line-height:1.95}
+.tbl-wrap{overflow-x:auto}
+.stat-table{width:100%;border-collapse:collapse;font-size:.82rem}
+.stat-table th,.stat-table td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border-color);color:var(--text-muted)}
+.stat-table th{color:var(--text-main)}
+.stat-table td:nth-child(n+3){white-space:nowrap}.stat-table th:first-child,.stat-table td:first-child{padding-right:4px}
+@media(max-width:560px){.stat-table{font-size:.76rem}.stat-table th,.stat-table td{padding:7px 5px}.bar-row{grid-template-columns:minmax(0,1fr) 3.4em;grid-template-areas:"l v" "t t"}.bar-label{grid-area:l}.bar-val{grid-area:v}.bar-track{grid-area:t}.stat-box{padding:18px 16px}}
+
+.cm-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.cm-svgbox{background:var(--bg-darker);border:1px solid var(--border-color);border-radius:14px;padding:6px}
+.cm-svg{display:block;width:100%;height:auto;max-width:640px;margin:0 auto;touch-action:manipulation}
+.cm-edge{fill:none;stroke:#8a93a6;stroke-opacity:.16;stroke-width:1}
+.cm-edge.on{stroke:#e6485a;stroke-opacity:.9;stroke-width:2.2}
+.cm-svg.sel .cm-edge:not(.on){stroke-opacity:.05}
+.cm-node{cursor:pointer;outline:none}
+.cm-node circle{stroke:#0b0f19;stroke-width:1.5}
+.cm-node.dim circle{opacity:.28}
+.cm-node.me circle,.cm-node:focus circle{stroke:#fff;stroke-width:2.5}
+.cm-lab{font-size:19px;fill:#e8ecf5;font-weight:700;paint-order:stroke;stroke:#0b0f19;stroke-width:4px;pointer-events:none}
+.cm-gl{font-size:16px;fill:#8a93a6;text-anchor:middle;pointer-events:none}
+.cm-legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.78rem;color:var(--text-muted);margin:8px 0 0;justify-content:center}
+.cm-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.cm-chips h3{font-size:.8rem;color:var(--text-muted);margin:10px 0 4px;font-weight:700}
+.cm-chip{font:inherit;font-size:.8rem;color:var(--text-main);background:var(--bg-darker);border:1px solid var(--border-color);border-radius:999px;padding:5px 11px;margin:3px 4px 3px 0;cursor:pointer;line-height:1.4}
+.cm-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.cm-chip.zero{opacity:.55}
+.cm-panel{border:1px solid var(--border-color);border-radius:14px;padding:16px 18px;background:var(--bg-darker);font-size:.86rem;line-height:1.9;color:var(--text-main)}
+.cm-panel h3{font-size:1rem;margin:0 0 4px}
+.cm-sub{font-size:.78rem;color:var(--text-muted);margin:0 0 10px}
+.cm-co{border-top:1px solid var(--border-color);padding:9px 0}
+.cm-co b{cursor:pointer;color:var(--star-color)}
+.cm-co ul{margin:4px 0 0;padding-left:1.2em;color:var(--text-muted);font-size:.8rem;line-height:1.8}
+.cm-panel a{color:var(--star-color)}
+@media(min-width:900px){main.wide{max-width:900px}}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="/" class="logo"><span class="logo-a">ANIME</span><span class="logo-db">DB</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🏠</span> ホーム</a>
+    <a href="/blog/" class="nav-item" style="text-decoration:none;"><span class="nav-icon">📝</span> ブログ</a>
+    <a href="/glossary.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">📖</span> 用語集</a>
+    <a href="/directory.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🗂️</span> 名鑑</a>
+    <a href="/games.html" class="nav-item active" style="text-decoration:none;"><span class="nav-icon">🎮</span> 診断・ガチャなど・ゲームも？</a>
+  </div>
+</header>
+
+<main class="wide">
+  <div class="page-head">
+    <span class="page-tag">🎙 声優を<wbr>たどる</span>
+    <h1 class="page-title">声優の<wbr>共演マップ</h1>
+    <p class="page-desc">ANIMEDBの<wbr>声優特集に<wbr>出てくる<wbr>声優45人を、<wbr>同じ<wbr>作品に<wbr>出ているかどうかで<wbr>線で<wbr>つないだマップです。<wbr>名前を<wbr>選ぶと、<wbr>共演した<wbr>声優と、<wbr>その<wbr>作品、<wbr>役名が<wbr>出ます。</p>
+  </div>
+
+  <div class="stat-box">
+    <h2>マップ<wbr>（名前を<wbr>タップ）</h2>
+    <p class="stat-note">円の<wbr>まわりの<wbr>点が<wbr>声優です。<wbr>色は、<wbr>紹介している<wbr>記事の<wbr>種類を<wbr>表します。<wbr>名前を<wbr>選ぶと、<wbr>その<wbr>人の<wbr>共演相手へ<wbr>赤い<wbr>線が<wbr>伸びます。</p>
+    <div class="cm-wrap">
+      <div class="cm-svgbox"><svg id="cmSvg" class="cm-svg" viewBox="0 0 640 640" role="img" aria-label="声優の共演マップ"></svg></div>
+      <div class="cm-legend"><span><i style="background:#5a9fd6"></i>男性声優<wbr>（10人）</span><span><i style="background:#e6748f"></i>女性声優<wbr>（12人）</span><span><i style="background:#4cc38a"></i>主役級<wbr>（12人）</span><span><i style="background:#e8b84a"></i>ベテラン<wbr>（11人）</span></div>
+      <div class="cm-chips" id="cmChips"></div>
+      <div class="cm-panel" id="cmPanel" aria-live="polite"><h3>名前を<wbr>選んでください</h3><p class="cm-sub">マップの<wbr>点か、<wbr>下の<wbr>名前の<wbr>ボタンを<wbr>選ぶと、<wbr>共演した<wbr>声優が<wbr>出ます。</p></div>
+    </div>
+  </div>
+
+  <div class="stat-box">
+    <h2>数字で<wbr>みる<wbr>共演のようす</h2>
+    <ul class="fact-list"><li>4つの<wbr>声優記事に<wbr>出てくる<wbr>45人の<wbr>うち、<wbr>同じ<wbr>作品に<wbr>出ている<wbr>声優が<wbr>ほかに<wbr>見つかったのは<wbr>39人です。<wbr>見つからなかったのは<wbr>6人<wbr>（鈴代紗弓、<wbr>夏吉ゆう<wbr>こ、<wbr>関根明良、<wbr>千葉翔也、<wbr>井上ほの<wbr>花、<wbr>橘杏咲）です。</li><li>同じ<wbr>作品に<wbr>出ている<wbr>声優が<wbr>いる<wbr>作品は<wbr>31作品、<wbr>声優どうしの<wbr>つながり<wbr>（2人1組）は<wbr>87組です。</li><li>記事を<wbr>また<wbr>ぐ<wbr>つながり<wbr>（たとえば<wbr>男性声優と<wbr>女性声優）は、<wbr>34組あります。</li><li>つながりが<wbr>一番<wbr>多いのは<wbr>「下野紘」で、<wbr>9人の<wbr>声優と<wbr>同じ<wbr>作品に<wbr>出ています。</li><li>一番<wbr>出演者が<wbr>多い<wbr>作品は<wbr>「鬼滅の<wbr>刃」で、<wbr>6人が<wbr>出ています。</li></ul>
+  </div>
+
+  <div class="stat-box">
+    <h2>共演の<wbr>多い<wbr>声優 TOP10</h2>
+    <p class="stat-note">同じ<wbr>作品に<wbr>出ている<wbr>声優<wbr>（4つの<wbr>記事の<wbr>中の<wbr>人）が<wbr>多い<wbr>順です。<wbr>同じ<wbr>数の<wbr>ときは、<wbr>記事の<wbr>掲載順です。</p>
+    <div class="tbl-wrap"><table class="stat-table">
+      <tr><th>順位</th><th>声優</th><th>記事</th><th>共演</th></tr>
+      <tr><td>1</td><td>下野紘</td><td>男性</td><td>9人</td></tr><tr><td>2</td><td>松岡禎丞</td><td>男性</td><td>8人</td></tr><tr><td>3</td><td>花江夏樹</td><td>男性</td><td>8人</td></tr><tr><td>4</td><td>花澤香菜</td><td>女性</td><td>8人</td></tr><tr><td>5</td><td>早見沙織</td><td>女性</td><td>8人</td></tr><tr><td>6</td><td>大塚芳忠</td><td>ベテラン</td><td>8人</td></tr><tr><td>7</td><td>杉田智和</td><td>男性</td><td>7人</td></tr><tr><td>8</td><td>種﨑敦美</td><td>女性</td><td>7人</td></tr><tr><td>9</td><td>石川由依</td><td>女性</td><td>7人</td></tr><tr><td>10</td><td>津田健次郎</td><td>男性</td><td>6人</td></tr>
+    </table></div>
+  </div>
+
+  <div class="stat-box">
+    <h2>作品ごとの<wbr>出演者一覧</h2>
+    <p class="stat-note">同じ<wbr>作品に、<wbr>2人以上の<wbr>声優が<wbr>出ている<wbr>31作品です。<wbr>出演者が<wbr>多い<wbr>順に<wbr>並べています。<wbr>（　）の<wbr>中は、<wbr>役名です。</p>
+    <div class="tbl-wrap"><table class="stat-table cm-table">
+      <tr><th>作品</th><th>出演している<wbr>声優と<wbr>役</th></tr>
+      <tr><td>「鬼滅の<wbr>刃」</td><td>杉田智和<wbr>（悲鳴嶼行冥）、<wbr>松岡禎丞<wbr>（伊之助）、<wbr>花江夏樹<wbr>（竈門炭治郎）、<wbr>下野紘<wbr>（我妻善逸）、<wbr>早見沙織<wbr>（胡蝶しの<wbr>ぶ）、<wbr>大塚芳忠<wbr>（鱗滝左近次）</td></tr><tr><td>「五等分の<wbr>花嫁」</td><td>花澤香菜<wbr>（一花）、<wbr>佐倉綾音<wbr>（四葉）、<wbr>水瀬いのり<wbr>（五月）、<wbr>竹達彩奈<wbr>（中野二乃）、<wbr>伊藤美来<wbr>（中野三玖）</td></tr><tr><td>「進撃の<wbr>巨人」</td><td>梶裕貴<wbr>（エレン・イェーガー）、<wbr>花江夏樹<wbr>（ファルコ）、<wbr>神谷浩史<wbr>（リヴァイ）、<wbr>下野紘<wbr>（コニー）、<wbr>石川由依<wbr>（ミカサ・アッカーマン）</td></tr><tr><td>「ゴールデンカムイ」</td><td>杉田智和<wbr>（二階堂浩平）、<wbr>津田健次郎<wbr>（尾形百之助）、<wbr>松岡禎丞<wbr>（宇佐美上等兵）、<wbr>大塚芳忠<wbr>（鶴見中尉）</td></tr><tr><td>「僕の<wbr>心の<wbr>ヤバイやつ」</td><td>種﨑敦美<wbr>（吉田芹那）、<wbr>豊崎愛生<wbr>（原穂乃香）、<wbr>田村ゆかり<wbr>（市川香菜）、<wbr>羊宮妃那<wbr>（山田杏奈）</td></tr><tr><td>「呪術廻戦」</td><td>中村悠一<wbr>（五条悟）、<wbr>津田健次郎<wbr>（七海建人）、<wbr>内田雄馬<wbr>（伏黒恵）、<wbr>木村昴<wbr>（東堂葵）</td></tr><tr><td>「薬屋の<wbr>ひとりごと」</td><td>種﨑敦美<wbr>（玉葉妃）、<wbr>石川由依<wbr>（梨花妃）、<wbr>悠木碧<wbr>（猫猫）、<wbr>大塚剛央<wbr>（壬氏）</td></tr><tr><td>「〈物語〉シリーズ」</td><td>花澤香菜<wbr>（千石撫子）、<wbr>三木眞一郎<wbr>（貝木泥舟）、<wbr>沢城みゆき<wbr>（神原駿河）</td></tr><tr><td>「【推しの<wbr>子】」</td><td>大塚剛央<wbr>（アクア）、<wbr>高橋李依<wbr>（星野アイ）、<wbr>石見舞菜香<wbr>（黒川あかね）</td></tr><tr><td>「宇宙よりも<wbr>遠い<wbr>場所」</td><td>花澤香菜<wbr>（報瀬）、<wbr>早見沙織<wbr>（結月）、<wbr>水瀬いのり<wbr>（マリ）</td></tr><tr><td>「幼女戦記」</td><td>悠木碧<wbr>（ターニャ・デグレチャフ）、<wbr>大塚芳忠<wbr>（ハンス・フォン・ゼートゥーア）、<wbr>三木眞一郎<wbr>（エーリヒ・フォン・レルゲン）</td></tr><tr><td>「新世紀エヴァンゲリオン」</td><td>山寺宏一<wbr>（加持リョウジ）、<wbr>林原めぐ<wbr>み<wbr>（綾波レイ）、<wbr>石田彰<wbr>（渚カヲル）</td></tr><tr><td>「PSYCHO-PASS サイコパス」</td><td>花澤香菜<wbr>（常守朱）、<wbr>石田彰<wbr>（縢秀星）</td></tr><tr><td>「Re:ゼロから<wbr>始める<wbr>異世界生活」</td><td>松岡禎丞<wbr>（ペテルギウス・ロマネコンティ）、<wbr>高橋李依<wbr>（エミリア）</td></tr><tr><td>「SPY×FAMILY」</td><td>早見沙織<wbr>（ヨル）、<wbr>種﨑敦美<wbr>（アーニャ・フォージャー）</td></tr><tr><td>「おそ松さん」</td><td>中村悠一<wbr>（<wbr>カラ松）、<wbr>神谷浩史<wbr>（チョロ松）</td></tr><tr><td>「けい<wbr>おん!」</td><td>竹達彩奈<wbr>（中野梓）、<wbr>豊崎愛生<wbr>（平沢唯）</td></tr><tr><td>「ご注文は<wbr>うさぎですか?」</td><td>佐倉綾音<wbr>（ココア）、<wbr>水瀬いのり<wbr>（香風智乃）</td></tr><tr><td>「ゆる<wbr>キャン△」</td><td>東山奈央<wbr>（志摩リン）、<wbr>豊崎愛生<wbr>（犬山あ<wbr>おい）</td></tr><tr><td>「らんま1/2」</td><td>日髙のり子<wbr>（天道あかね）、<wbr>井上喜久子<wbr>（天道かすみ）</td></tr><tr><td>「ソードアート・オンライン」</td><td>松岡禎丞<wbr>（キリト）、<wbr>竹達彩奈<wbr>（リーファ）</td></tr><tr><td>「ダンダダン」</td><td>佐倉綾音<wbr>（アイラ）、<wbr>水樹奈々<wbr>（星子）</td></tr><tr><td>「ハイキュー!!」</td><td>中村悠一<wbr>（黒尾鉄朗）、<wbr>梶裕貴<wbr>（孤爪研磨）</td></tr><tr><td>「フルーツバスケット」</td><td>内田雄馬<wbr>（草摩夾）、<wbr>石見舞菜香<wbr>（本田透）</td></tr><tr><td>「マクロスΔ」</td><td>東山奈央<wbr>（レイナ・プラウラー）、<wbr>小清水亜美<wbr>（美雲・ギンヌメール）</td></tr><tr><td>「名探偵コナン」</td><td>高山みなみ<wbr>（江戸川コナン）、<wbr>林原めぐ<wbr>み<wbr>（灰原哀）</td></tr><tr><td>「攻殻機動隊 S.A.C.シリーズ」</td><td>大塚明夫<wbr>（バトー）、<wbr>山寺宏一<wbr>（トグサ）</td></tr><tr><td>「東京リベンジャーズ」</td><td>下野紘<wbr>（灰谷竜胆）、<wbr>木村昴<wbr>（林田春樹）</td></tr><tr><td>「銀魂」</td><td>杉田智和<wbr>（坂田銀時）、<wbr>中井和哉<wbr>（土方十四郎）</td></tr><tr><td>「鋼の<wbr>錬金術師 FULLMETAL ALCHEMIST」</td><td>井上喜久子<wbr>（ラスト）、<wbr>三木眞一郎<wbr>（ロイ・マスタング）</td></tr><tr><td>「魔法少女リリカルなのは」</td><td>水樹奈々<wbr>（フェイト・テスタロッサ）、<wbr>田村ゆかり<wbr>（高町なのは）</td></tr>
+    </table></div>
+  </div>
+
+  <section class="tool-guide">
+    <h2>この<wbr>ページの<wbr>見方</h2>
+    <h3>共演の<wbr>根拠</h3>
+    <p>使っているのは、<wbr>ANIMEDBの<wbr>声優特集の<wbr>4つの<wbr>記事に<wbr>載せている<wbr>出演作と、<wbr>「同じ<wbr>作品で<wbr>共演しています」の<wbr>欄だけです。<wbr>男性声優は<a href="/blog/male-seiyuu-favorites.html">男性声優10人の<wbr>代表作まとめ</a>、<wbr>女性声優は<a href="/blog/female-seiyuu-favorites.html">女性声優12人の<wbr>代表作まとめ</a>、<wbr>主役級は<a href="/blog/nextgen-seiyuu-favorites.html">主役級声優12人まとめ</a>、<wbr>ベテランは<a href="/blog/legend-seiyuu-favorites.html">変幻自在の<wbr>演技力を<wbr>持つ声優11人まとめ</a>です。<wbr>声優や<wbr>監督の<wbr>名前から<wbr>探したい<wbr>ときは、<a href="/directory.html">声優・スタッフ名鑑</a>も<wbr>どうぞ。</p>
+    <h3>線が<wbr>ないのは、<wbr>共演していないと<wbr>いう<wbr>意味ではありません</h3>
+    <p>各記事には、<wbr>声優1人に<wbr>つき数作品しか<wbr>載せていません。<wbr>その<wbr>ため、<wbr>実際には<wbr>同じ<wbr>作品に<wbr>出ていても、<wbr>この<wbr>記事に<wbr>その<wbr>作品が<wbr>載っていなければ、<wbr>線は<wbr>引かれません。<wbr>マップに<wbr>点だけで<wbr>線が<wbr>ない<wbr>声優は、<wbr>「紹介した<wbr>作品の<wbr>中では、<wbr>共演が<wbr>見つからなかった」と<wbr>いう<wbr>意味です。</p>
+    <h3>「共演」の<wbr>意味</h3>
+    <p>ここでの<wbr>共演は、<wbr>同じ<wbr>作品に<wbr>出演している<wbr>ことを<wbr>指します。<wbr>同じ<wbr>場面に<wbr>出ていたかどうかや、<wbr>収録を<wbr>一緒に<wbr>したかどうかは、<wbr>分かりません。<wbr>同じ<wbr>作品の<wbr>第1期と<wbr>第2期のように、<wbr>シリーズが<wbr>分かれている<wbr>場合は、<wbr>1つの<wbr>作品と<wbr>して<wbr>数えています。</p>
+    <h3>点数ではなく、<wbr>出演作の<wbr>ページです</h3>
+    <p>この<wbr>ページは、<wbr>管理人スコアとは<wbr>関係なく、<wbr>出演作の<wbr>情報を<wbr>並べた<wbr>ものです。<wbr>作品の<wbr>点数を<wbr>見たい<wbr>ときは、<a href="/score-trend.html">管理人スコアの<wbr>傾向</a>を<wbr>どうぞ。</p>
+  </section>
+  <section class="tool-guide faq">
+    <h2>よく<wbr>ある<wbr>質問</h2>
+    <h3>声優が<wbr>増えたら、<wbr>マップも<wbr>増えますか？</h3>
+    <p>声優特集の<wbr>記事に<wbr>声優を<wbr>足した<wbr>ときに、<wbr>この<wbr>ページも<wbr>作り直します。<wbr>この<wbr>ページの<wbr>数字は、<wbr>2026年12月26日時点の<wbr>ものです。</p>
+    <h3>入力した<wbr>情報は、<wbr>送信されますか？</h3>
+    <p>この<wbr>ページでは、<wbr>名前を<wbr>選ぶだけで、<wbr>入力する<wbr>欄は<wbr>ありません。<wbr>選んだ<wbr>内容も、<wbr>送信していません。<wbr>サイト全体では、<wbr>ページの<wbr>閲覧状況の<wbr>分析<wbr>（Google Analytics）や<wbr>広告の<wbr>配信を<wbr>行っています。<wbr>詳しくは<a href="/privacy.html">プライバシーポリシー</a>を<wbr>ご覧ください。</p>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-links">
+    <a href="/" class="footer-link">ホーム</a>
+    <a href="/blog/" class="footer-link">ブログ</a>
+    <a href="/privacy.html" class="footer-link">プライバシーポリシー</a>
+    <a href="/contact.html" class="footer-link">お問い合わせ</a>
+    <a href="/changelog.html" class="footer-link">更新履歴</a>
+  </div>
+  <p class="copyright">© 2026 ANIMEDB. All rights reserved.</p>
+</footer>
+
+<script>
+(function(){
+var D={"people":[{"n":"中村悠一","g":"male","id":"nakamura"},{"n":"杉田智和","g":"male","id":"sugita"},{"n":"津田健次郎","g":"male","id":"tsuda"},{"n":"梶裕貴","g":"male","id":"kaji"},{"n":"松岡禎丞","g":"male","id":"matsuoka"},{"n":"内田雄馬","g":"male","id":"uchida"},{"n":"花江夏樹","g":"male","id":"hanae"},{"n":"神谷浩史","g":"male","id":"kamiya"},{"n":"下野紘","g":"male","id":"shimono"},{"n":"木村昴","g":"male","id":"kimura"},{"n":"花澤香菜","g":"female","id":"hanazawa"},{"n":"早見沙織","g":"female","id":"hayami"},{"n":"佐倉綾音","g":"female","id":"sakura"},{"n":"種﨑敦美","g":"female","id":"tanezaki"},{"n":"水瀬いのり","g":"female","id":"minase"},{"n":"石川由依","g":"female","id":"ishikawa"},{"n":"竹達彩奈","g":"female","id":"taketatsu"},{"n":"東山奈央","g":"female","id":"higashiyama"},{"n":"小清水亜美","g":"female","id":"koshimizu"},{"n":"豊崎愛生","g":"female","id":"toyosaki"},{"n":"水樹奈々","g":"female","id":"mizuki"},{"n":"田村ゆかり","g":"female","id":"tamura"},{"n":"悠木碧","g":"nextgen","id":"yuki"},{"n":"羊宮妃那","g":"nextgen","id":"youmiya"},{"n":"鈴代紗弓","g":"nextgen","id":"suzushiro"},{"n":"夏吉ゆうこ","g":"nextgen","id":"natsuyoshi"},{"n":"大塚剛央","g":"nextgen","id":"otsuka"},{"n":"関根明良","g":"nextgen","id":"sekine"},{"n":"千葉翔也","g":"nextgen","id":"chiba"},{"n":"高橋李依","g":"nextgen","id":"takahashi"},{"n":"伊藤美来","g":"nextgen","id":"itomiku"},{"n":"石見舞菜香","g":"nextgen","id":"iwami"},{"n":"井上ほの花","g":"nextgen","id":"inoue"},{"n":"橘杏咲","g":"nextgen","id":"tachibana"},{"n":"大塚芳忠","g":"legend","id":"otsuka"},{"n":"大塚明夫","g":"legend","id":"otsukaakio"},{"n":"山寺宏一","g":"legend","id":"yamadera"},{"n":"日髙のり子","g":"legend","id":"hidaka"},{"n":"高山みなみ","g":"legend","id":"takayama"},{"n":"井上喜久子","g":"legend","id":"inoue"},{"n":"林原めぐみ","g":"legend","id":"hayashibara"},{"n":"石田彰","g":"legend","id":"ishida"},{"n":"中井和哉","g":"legend","id":"nakai"},{"n":"三木眞一郎","g":"legend","id":"miki"},{"n":"沢城みゆき","g":"legend","id":"sawashiro"}],"works":[{"t":"鬼滅の刃","p":[[1,"悲鳴嶼行冥"],[4,"伊之助"],[6,"竈門炭治郎"],[8,"我妻善逸"],[11,"胡蝶しのぶ"],[34,"鱗滝左近次"]]},{"t":"五等分の花嫁","p":[[10,"一花"],[12,"四葉"],[14,"五月"],[16,"中野二乃"],[30,"中野三玖"]]},{"t":"進撃の巨人","p":[[3,"エレン・イェーガー"],[6,"ファルコ"],[7,"リヴァイ"],[8,"コニー"],[15,"ミカサ・アッカーマン"]]},{"t":"ゴールデンカムイ","p":[[1,"二階堂浩平"],[2,"尾形百之助"],[4,"宇佐美上等兵"],[34,"鶴見中尉"]]},{"t":"僕の心のヤバイやつ","p":[[13,"吉田芹那"],[19,"原穂乃香"],[21,"市川香菜"],[23,"山田杏奈"]]},{"t":"呪術廻戦","p":[[0,"五条悟"],[2,"七海建人"],[5,"伏黒恵"],[9,"東堂葵"]]},{"t":"薬屋のひとりごと","p":[[13,"玉葉妃"],[15,"梨花妃"],[22,"猫猫"],[26,"壬氏"]]},{"t":"〈物語〉シリーズ","p":[[10,"千石撫子"],[43,"貝木泥舟"],[44,"神原駿河"]]},{"t":"【推しの子】","p":[[26,"アクア"],[29,"星野アイ"],[31,"黒川あかね"]]},{"t":"宇宙よりも遠い場所","p":[[10,"報瀬"],[11,"結月"],[14,"マリ"]]},{"t":"幼女戦記","p":[[22,"ターニャ・デグレチャフ"],[34,"ハンス・フォン・ゼートゥーア"],[43,"エーリヒ・フォン・レルゲン"]]},{"t":"新世紀エヴァンゲリオン","p":[[36,"加持リョウジ"],[40,"綾波レイ"],[41,"渚カヲル"]]},{"t":"PSYCHO-PASS サイコパス","p":[[10,"常守朱"],[41,"縢秀星"]]},{"t":"Re:ゼロから始める異世界生活","p":[[4,"ペテルギウス・ロマネコンティ"],[29,"エミリア"]]},{"t":"SPY×FAMILY","p":[[11,"ヨル"],[13,"アーニャ・フォージャー"]]},{"t":"おそ松さん","p":[[0,"カラ松"],[7,"チョロ松"]]},{"t":"けいおん!","p":[[16,"中野梓"],[19,"平沢唯"]]},{"t":"ご注文はうさぎですか?","p":[[12,"ココア"],[14,"香風智乃"]]},{"t":"ゆるキャン△","p":[[17,"志摩リン"],[19,"犬山あおい"]]},{"t":"らんま1/2","p":[[37,"天道あかね"],[39,"天道かすみ"]]},{"t":"ソードアート・オンライン","p":[[4,"キリト"],[16,"リーファ"]]},{"t":"ダンダダン","p":[[12,"アイラ"],[20,"星子"]]},{"t":"ハイキュー!!","p":[[0,"黒尾鉄朗"],[3,"孤爪研磨"]]},{"t":"フルーツバスケット","p":[[5,"草摩夾"],[31,"本田透"]]},{"t":"マクロスΔ","p":[[17,"レイナ・プラウラー"],[18,"美雲・ギンヌメール"]]},{"t":"名探偵コナン","p":[[38,"江戸川コナン"],[40,"灰原哀"]]},{"t":"攻殻機動隊 S.A.C.シリーズ","p":[[35,"バトー"],[36,"トグサ"]]},{"t":"東京リベンジャーズ","p":[[8,"灰谷竜胆"],[9,"林田春樹"]]},{"t":"銀魂","p":[[1,"坂田銀時"],[42,"土方十四郎"]]},{"t":"鋼の錬金術師 FULLMETAL ALCHEMIST","p":[[39,"ラスト"],[43,"ロイ・マスタング"]]},{"t":"魔法少女リリカルなのは","p":[[20,"フェイト・テスタロッサ"],[21,"高町なのは"]]}],"pairs":[[0,2,[5]],[0,3,[22]],[0,5,[5]],[0,7,[15]],[0,9,[5]],[1,2,[3]],[1,4,[0,3]],[1,6,[0]],[1,8,[0]],[1,11,[0]],[1,34,[0,3]],[1,42,[28]],[2,4,[3]],[2,5,[5]],[2,9,[5]],[2,34,[3]],[3,6,[2]],[3,7,[2]],[3,8,[2]],[3,15,[2]],[4,6,[0]],[4,8,[0]],[4,11,[0]],[4,16,[20]],[4,29,[13]],[4,34,[0,3]],[5,9,[5]],[5,31,[23]],[6,7,[2]],[6,8,[0,2]],[6,11,[0]],[6,15,[2]],[6,34,[0]],[7,8,[2]],[7,15,[2]],[8,9,[27]],[8,11,[0]],[8,15,[2]],[8,34,[0]],[10,11,[9]],[10,12,[1]],[10,14,[1,9]],[10,16,[1]],[10,30,[1]],[10,41,[12]],[10,43,[7]],[10,44,[7]],[11,13,[14]],[11,14,[9]],[11,34,[0]],[12,14,[1,17]],[12,16,[1]],[12,20,[21]],[12,30,[1]],[13,15,[6]],[13,19,[4]],[13,21,[4]],[13,22,[6]],[13,23,[4]],[13,26,[6]],[14,16,[1]],[14,30,[1]],[15,22,[6]],[15,26,[6]],[16,19,[16]],[16,30,[1]],[17,18,[24]],[17,19,[18]],[19,21,[4]],[19,23,[4]],[20,21,[30]],[21,23,[4]],[22,26,[6]],[22,34,[10]],[22,43,[10]],[26,29,[8]],[26,31,[8]],[29,31,[8]],[34,43,[10]],[35,36,[26]],[36,40,[11]],[36,41,[11]],[37,39,[19]],[38,40,[25]],[39,43,[29]],[40,41,[11]],[43,44,[7]]]};
+var ART={"male": ["male-seiyuu-favorites.html", "男性声優10人の代表作まとめ"], "female": ["female-seiyuu-favorites.html", "女性声優12人の代表作まとめ"], "nextgen": ["nextgen-seiyuu-favorites.html", "主役級声優12人まとめ"], "legend": ["legend-seiyuu-favorites.html", "変幻自在の演技力を持つ声優11人まとめ"]};
+var COL={male:'#5a9fd6',female:'#e6748f',nextgen:'#4cc38a',legend:'#e8b84a'};
+var GN={male:'男性声優',female:'女性声優',nextgen:'主役級声優',legend:'ベテラン声優'};
+var NS='http://www.w3.org/2000/svg';
+var svg=document.getElementById('cmSvg'),chips=document.getElementById('cmChips'),panel=document.getElementById('cmPanel');
+var N=D.people.length,CX=320,CY=320,R=200,sel=-1;
+var order=[],gs=['male','female','nextgen','legend'];
+gs.forEach(function(g){D.people.forEach(function(p,i){if(p.g===g)order.push(i);});});
+var pos={},gap=0.07,span=(Math.PI*2-gs.length*gap)/N,a=-Math.PI/2+gap/2;
+var gmid={};
+gs.forEach(function(g){var s=a,c=0;D.people.forEach(function(p,i){if(p.g===g){pos[i]={a:a+span/2};a+=span;c++;}});gmid[g]=(s+a)/2;a+=gap;});
+function xy(r,ang){return [CX+r*Math.cos(ang),CY+r*Math.sin(ang)];}
+function el(n,at,par){var e=document.createElementNS(NS,n);for(var k in at)e.setAttribute(k,at[k]);if(par)par.appendChild(e);return e;}
+var nb={};D.people.forEach(function(p,i){nb[i]=[];});
+D.pairs.forEach(function(q){nb[q[0]].push([q[1],q[2]]);nb[q[1]].push([q[0],q[2]]);});
+var gE=el('g',{},svg),edges=[],gN=el('g',{},svg),nodes=[],gL=el('g',{},svg);
+D.pairs.forEach(function(q){var p1=xy(R,pos[q[0]].a),p2=xy(R,pos[q[1]].a);var c=xy(R*0.12,(pos[q[0]].a+pos[q[1]].a)/2);
+ var e=el('path',{d:'M'+p1[0].toFixed(1)+','+p1[1].toFixed(1)+' Q'+CX+','+CY+' '+p2[0].toFixed(1)+','+p2[1].toFixed(1),'class':'cm-edge'},gE);edges.push({e:e,a:q[0],b:q[1]});});
+gs.forEach(function(g){var m=xy(R-52,gmid[g]);var t=el('text',{x:m[0].toFixed(1),y:m[1].toFixed(1),'class':'cm-gl'},svg);t.textContent=GN[g].replace('声優','');});
+D.people.forEach(function(p,i){var pt=xy(R,pos[i].a);
+ var g=el('g',{'class':'cm-node',tabindex:'0',role:'button','aria-label':p.n},gN);
+ el('circle',{cx:pt[0].toFixed(1),cy:pt[1].toFixed(1),r:nb[i].length?11:8,fill:COL[p.g]},g);
+ var t=document.createElementNS(NS,'title');t.textContent=p.n;g.appendChild(t);
+ g.addEventListener('click',function(){pick(i);});g.addEventListener('keydown',function(ev){if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();pick(i);}});
+ nodes.push(g);});
+gs.forEach(function(g){var h=document.createElement('h3');h.textContent=GN[g];chips.appendChild(h);
+ D.people.forEach(function(p,i){if(p.g!==g)return;var b=document.createElement('button');b.type='button';b.className='cm-chip'+(nb[i].length?'':' zero');b.textContent=p.n;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){pick(i);});chips.appendChild(b);p.chip=b;});});
+function lab(i){var ang=pos[i].a,pt=xy(R+16,ang),deg=ang*180/Math.PI,left=Math.cos(ang)<0;if(left)deg+=180;
+ var t=el('text',{x:pt[0].toFixed(1),y:pt[1].toFixed(1),dy:'0.35em','class':'cm-lab','text-anchor':left?'end':'start',transform:'rotate('+deg.toFixed(1)+' '+pt[0].toFixed(1)+' '+pt[1].toFixed(1)+')'},gL);t.textContent=D.people[i].n;}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+function pick(i){
+ sel=(sel===i)?-1:i;
+ while(gL.firstChild)gL.removeChild(gL.firstChild);
+ var ne={};if(sel>=0)nb[sel].forEach(function(x){ne[x[0]]=x[1];});
+ svg.setAttribute('class','cm-svg'+(sel>=0?' sel':''));
+ edges.forEach(function(o){o.e.setAttribute('class','cm-edge'+((sel>=0&&(o.a===sel||o.b===sel))?' on':''));});
+ nodes.forEach(function(n,k){n.setAttribute('class','cm-node'+(sel>=0&&k!==sel&&!(k in ne)?' dim':'')+(k===sel?' me':''));});
+ D.people.forEach(function(p,k){p.chip.setAttribute('aria-pressed',k===sel?'true':'false');});
+ if(sel>=0){lab(sel);Object.keys(ne).forEach(function(k){lab(+k);});}
+ render();
+}
+function render(){
+ if(sel<0){panel.innerHTML='<h3>名前を選んでください</h3><p class="cm-sub">マップの点か、上の名前のボタンを選ぶと、共演した声優が出ます。</p>';return;}
+ var p=D.people[sel],A=ART[p.g];
+ var h='<h3>'+esc(p.n)+'</h3><p class="cm-sub">'+GN[p.g]+'｜<a href="/blog/'+A[0]+'#'+p.id+'">'+esc(A[1])+'で、この声優の出演作を見る</a></p>';
+ if(!nb[sel].length){h+='<p>4つの記事で紹介している作品の中では、同じ作品に出ている声優が見つかりませんでした。実際には共演していることもあります。</p>';panel.innerHTML=h;return;}
+ var list=nb[sel].slice().sort(function(x,y){return y[1].length-x[1].length||x[0]-y[0];});
+ h+='<p>同じ作品に出ている声優は、'+list.length+'人です。名前を選ぶと、その声優の共演に切り替わります。</p>';
+ list.forEach(function(x){var q=D.people[x[0]];h+='<div class="cm-co"><b data-i="'+x[0]+'">'+esc(q.n)+'</b>（'+GN[q.g]+'）<ul>';
+  x[1].forEach(function(wi){var W=D.works[wi],me='',ot='';W.p.forEach(function(r){if(r[0]===sel)me=r[1];if(r[0]===x[0])ot=r[1];});
+   h+='<li>「'+esc(W.t)+'」　'+esc(p.n)+'：'+esc(me)+'／'+esc(q.n)+'：'+esc(ot)+'</li>';});
+  h+='</ul></div>';});
+ panel.innerHTML=h;
+ Array.prototype.forEach.call(panel.querySelectorAll('b[data-i]'),function(b){b.addEventListener('click',function(){sel=-1;pick(+b.getAttribute('data-i'));});});
+}
+})();
+</script>
+</body>
+</html>
