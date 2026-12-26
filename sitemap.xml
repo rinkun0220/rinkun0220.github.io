@@ -100,6 +100,13 @@
   </url>
 
   <url>
+    <loc>https://anime-db.jp/anime-filter.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
     <loc>https://anime-db.jp/rating-simulator.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X4M05SEYCE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-X4M05SEYCE');
+</script>
+<meta charset="UTF-8">
+<meta name="google-adsense-account" content="ca-pub-4858195974765934">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>作品さがしフィルター｜点数と配信先で絞り込む｜ANIMEDB</title>
+<link rel="canonical" href="https://anime-db.jp/anime-filter.html">
+<meta name="description" content="ANIMEDBの記事に載っている点数つきの作品47作品を、管理人スコア・配信先・掲載記事で絞り込めるフィルターです。「dアニメで観られる、8.5点以上の作品」のように探せます。">
+<meta name="keywords" content="アニメ,作品探し,管理人スコア,配信先,dアニメ,Netflix,Amazon,ANIMEDB">
+<meta name="robots" content="index,follow">
+<meta name="author" content="ANIMEDB">
+<meta property="og:title" content="作品さがしフィルター｜点数と配信先で絞り込む｜ANIMEDB">
+<meta property="og:description" content="管理人スコア・配信先・掲載記事で、点数つきの作品47作品を絞り込めます。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anime-db.jp/anime-filter.html">
+<meta property="og:site_name" content="ANIMEDB">
+<meta property="og:locale" content="ja_JP">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4858195974765934" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-main: #0b0f19; --bg-card: #161f30; --bg-darker: #070a10;
+  --accent: #e6485a; --text-main: #f1f2f6; --text-muted: #a4b0be;
+  --star-color: #e6a94a; --border-color: rgba(255,255,255,0.08); --nav-height: 64px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', 'Noto Sans JP', sans-serif; background-color: var(--bg-main); color: var(--text-main); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+header {
+  height: var(--nav-height); background: rgba(11,15,25,0.98); backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(230,72,90,0.15); display: flex; align-items: center;
+  justify-content: space-between; padding: 0 24px; position: fixed; top: 0; width: 100%; z-index: 100;
+  box-shadow: 0 1px 20px rgba(0,0,0,0.4); gap: 12px;
+}
+.logo { font-size: 1.5rem; font-weight: 800; letter-spacing: 1px; text-decoration: none; flex-shrink: 0; }
+.logo-a { color: #fff; } .logo-db { color: var(--accent); }
+.nav-links { display: flex; gap: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; -ms-overflow-style: none; }
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-icon { filter: grayscale(1) opacity(.55); }
+.nav-item { color: var(--text-muted); text-decoration: none; font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: all 0.2s; padding: 7px 14px; border-radius: 8px; white-space: nowrap; display: inline-flex; align-items: center; gap: 5px; border: 1px solid transparent; flex-shrink: 0; }
+.nav-item:hover { color: #fff; background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.08); }
+.nav-item.active { color: var(--accent); background: rgba(230,72,90,0.12); border-color: rgba(230,72,90,0.3); }
+@media (max-width: 768px) { header { padding: 0 12px; } .logo { font-size: 1.2rem; } .nav-item { font-size: 0.78rem; padding: 6px 10px; } }
+
+main { margin-top: var(--nav-height); padding: 24px; max-width: 640px; margin-left: auto; margin-right: auto; }
+.page-head { padding: 32px 0 8px; text-align: center; }
+.page-tag { background: var(--accent); color: #fff; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; display: inline-block; margin-bottom: 14px; }
+.page-title { font-size: 1.6rem; font-weight: 800; margin-bottom: 10px; }
+.page-desc { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 28px; line-height: 1.8; }
+
+.sim-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 28px 26px; margin-bottom: 20px; }
+.slider-group { margin-bottom: 26px; }
+.slider-group:last-child { margin-bottom: 0; }
+.slider-label { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.slider-name { font-size: 0.95rem; font-weight: 700; color: #fff; }
+.slider-value { font-size: 0.95rem; font-weight: 800; color: var(--accent); }
+.slider-input { width: 100%; height: 8px; border-radius: 6px; appearance: none; background: var(--bg-darker); outline: none; }
+.slider-input::-webkit-slider-thumb { appearance: none; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 3px solid var(--bg-card); box-shadow: 0 0 0 1px var(--border-color); }
+.slider-input::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 3px solid var(--bg-card); }
+.slider-desc { font-size: 0.75rem; color: var(--text-muted); margin-top: 6px; }
+
+.result-box { background: var(--bg-card); border: 2px solid var(--accent); border-radius: 16px; padding: 28px 24px; text-align: center; margin-top: 20px; }
+.result-rank { font-size: 3rem; font-weight: 800; margin-bottom: 6px; }
+.result-rank.s { color: #e6485a; } .result-rank.a { color: #e6a94a; } .result-rank.b { color: #5a9fd6; } .result-rank.c { color: var(--text-muted); }
+.result-score { font-size: 1rem; color: var(--text-muted); margin-bottom: 14px; }
+.result-comment { font-size: 0.92rem; color: var(--text-main); line-height: 1.85; text-align: left; background: var(--bg-darker); border-radius: 10px; padding: 16px 18px; }
+
+.sim-note { text-align: center; font-size: 0.78rem; color: var(--text-muted); margin-top: 20px; line-height: 1.8; }
+.sim-note a { color: var(--star-color); text-decoration: none; }
+
+footer { background: var(--bg-darker); border-top: 1px solid var(--border-color); padding: 30px 24px; text-align: center; margin-top: 40px; }
+.footer-links { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; margin-bottom: 16px; }
+.footer-link { color: var(--text-muted); text-decoration: none; font-size: 0.85rem; }
+.footer-link:hover { color: #fff; }
+.copyright { font-size: 0.8rem; color: rgba(255,255,255,0.3); }
+
+.reveal-section { max-width: 880px; margin: 0 auto 28px; padding: 0 20px; }
+.reveal-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main); }
+.reveal-note { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 14px; line-height: 1.7; }
+.reveal-rank-table { width: 100%; border-collapse: collapse; margin-top: 10px; margin-bottom: 16px; font-size: 0.85rem; }
+.reveal-rank-table th, .reveal-rank-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); }
+.reveal-rank-table th { color: var(--text-main); }
+.tool-guide{max-width:880px;margin:40px auto 28px;padding:0 20px}.tool-guide h2{font-size:1.05rem;font-weight:700;color:var(--text-main);margin:0 0 12px}.tool-guide h3{font-size:.92rem;font-weight:700;color:var(--accent);margin:20px 0 8px}.tool-guide p{font-size:.88rem;color:var(--text-muted);line-height:1.95;margin:0 0 12px}.tool-guide a{color:var(--star-color);text-decoration:none}.tool-guide a:hover{text-decoration:underline}.tool-guide.faq{margin-top:0}
+/* 日本語の改行を自然にする設定（文節単位で改行・行頭禁則・1文字だけの行を避ける） */
+body{line-break:strict;overflow-wrap:anywhere}
+@supports (word-break:auto-phrase){body{word-break:auto-phrase}}
+:has(> wbr){word-break:keep-all}
+p,li,dd,td,th{text-wrap:pretty}
+td,th{overflow-wrap:anywhere}
+.nb{white-space:nowrap}
+h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-title,.pick-name,.next-article-title{text-wrap:balance}
+
+.share-box{margin-top:16px;text-align:center}
+.share-title{font-size:.82rem;color:var(--text-muted);margin-bottom:8px;font-weight:700}
+.share-btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.share-btn{font:inherit;font-size:.82rem;font-weight:700;color:var(--text-main);background:var(--bg-card);border:1px solid var(--border-color);border-radius:999px;padding:9px 16px;cursor:pointer;text-decoration:none;line-height:1.3}
+.share-btn:hover,.share-btn:focus{border-color:var(--accent);color:#fff;background:var(--accent)}
+.share-status{min-height:1.4em;font-size:.78rem;color:var(--star-color);margin:8px 0 0}
+.share-note{font-size:.74rem;color:var(--text-muted);line-height:1.8;margin:2px 0 0}
+main.wide{max-width:820px}
+.stat-box{background:var(--bg-card);border:1px solid var(--border-color);border-radius:16px;padding:22px 22px;margin:0 0 20px}
+.stat-box h2{font-size:1.05rem;font-weight:700;margin:0 0 6px;color:var(--text-main)}
+.stat-note{font-size:.8rem;color:var(--text-muted);line-height:1.8;margin:0 0 14px}
+.bar-row{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) 3.4em;gap:10px;align-items:center;margin:7px 0;font-size:.82rem}
+.bar-label{color:var(--text-main);line-height:1.5}
+.bar-track{background:var(--bg-darker);border-radius:6px;height:14px;overflow:hidden}
+.bar-fill{background:var(--accent);height:100%;border-radius:6px}
+.bar-fill.alt{background:#5a9fd6}
+.bar-val{text-align:right;font-weight:700;color:var(--star-color);white-space:nowrap}
+.fact-list{margin:0;padding-left:1.2em;font-size:.88rem;color:var(--text-main);line-height:1.95}
+.tbl-wrap{overflow-x:auto}
+.stat-table{width:100%;border-collapse:collapse;font-size:.82rem}
+.stat-table th,.stat-table td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border-color);color:var(--text-muted)}
+.stat-table th{color:var(--text-main)}
+.stat-table td:nth-child(n+3){white-space:nowrap}.stat-table th:first-child,.stat-table td:first-child{padding-right:4px}
+@media(max-width:560px){.stat-table{font-size:.76rem}.stat-table th,.stat-table td{padding:7px 5px}.bar-row{grid-template-columns:minmax(0,1fr) 3.4em;grid-template-areas:"l v" "t t"}.bar-label{grid-area:l}.bar-val{grid-area:v}.bar-track{grid-area:t}.stat-box{padding:18px 16px}}
+
+.wf-row{margin:0 0 14px}
+.wf-row h3{font-size:.82rem;color:var(--text-muted);margin:0 0 6px;font-weight:700}
+.wf-chip{font:inherit;font-size:.82rem;color:var(--text-main);background:var(--bg-darker);border:1px solid var(--border-color);border-radius:999px;padding:6px 13px;margin:3px 5px 3px 0;cursor:pointer;line-height:1.4}
+.wf-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.wf-input{font:inherit;font-size:.9rem;color:var(--text-main);background:var(--bg-darker);border:1px solid var(--border-color);border-radius:10px;padding:9px 12px;width:100%;max-width:360px}
+.wf-count{font-size:.9rem;font-weight:700;color:var(--text-main);margin:14px 0 8px}
+.wf-card{border:1px solid var(--border-color);border-radius:12px;padding:13px 16px;margin:10px 0;background:var(--bg-darker)}
+.wf-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.wf-title{font-weight:700;font-size:.95rem;color:var(--text-main);line-height:1.5}
+.wf-score{font-weight:700;color:var(--star-color);white-space:nowrap}
+.wf-meta{font-size:.76rem;color:var(--text-muted);line-height:1.8;margin:2px 0 6px}
+.wf-b{display:inline-block;font-size:.72rem;font-weight:700;color:var(--text-main);border:1px solid var(--border-color);border-radius:999px;padding:2px 9px;margin:2px 4px 2px 0}
+.wf-links{font-size:.78rem;margin-top:6px;line-height:1.9}
+.wf-links a{color:var(--star-color);margin-right:12px}
+.wf-empty{font-size:.86rem;color:var(--text-muted);padding:10px 0}
+.wf-reset{font:inherit;font-size:.8rem;color:var(--text-muted);background:none;border:1px solid var(--border-color);border-radius:999px;padding:5px 12px;cursor:pointer;margin-left:6px}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="/" class="logo"><span class="logo-a">ANIME</span><span class="logo-db">DB</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🏠</span> ホーム</a>
+    <a href="/blog/" class="nav-item" style="text-decoration:none;"><span class="nav-icon">📝</span> ブログ</a>
+    <a href="/glossary.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">📖</span> 用語集</a>
+    <a href="/directory.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🗂️</span> 名鑑</a>
+    <a href="/games.html" class="nav-item active" style="text-decoration:none;"><span class="nav-icon">🎮</span> 診断・ガチャなど・ゲームも？</a>
+  </div>
+</header>
+
+<main class="wide">
+  <div class="page-head">
+    <span class="page-tag">🔍 作品さが<wbr>し</span>
+    <h1 class="page-title">作品さが<wbr>しフィルター</h1>
+    <p class="page-desc">ANIMEDBの<wbr>記事に<wbr>載っている、<wbr>点数つきの<wbr>作品を、<wbr>管理人スコア・配信先・<wbr>掲載記事で<wbr>絞り込めます。<wbr>「dアニメで<wbr>観られる、<wbr>8.5点以上の<wbr>作品」のように<wbr>探せます。</p>
+  </div>
+
+  <div class="stat-box">
+    <h2>条件を<wbr>選ぶ</h2>
+    <div class="wf-row"><h3>管理人スコア</h3><div id="fScore"></div></div>
+    <div class="wf-row"><h3>配信先<wbr>（選んだ<wbr>サービスの、<wbr>どれかに<wbr>載っている<wbr>作品）</h3><div id="fSv"></div></div>
+    <div class="wf-row"><h3>掲載している<wbr>記事</h3><div id="fArt"></div></div>
+    <div class="wf-row"><h3>作品名</h3><input type="search" class="wf-input" id="fQ" placeholder="作品名の一部を入力" aria-label="作品名で探す"><button type="button" class="wf-reset" id="fReset">条件を<wbr>すべて<wbr>外す</button></div>
+    <div class="wf-count" id="fCount" aria-live="polite"></div>
+    <div id="fList"></div>
+  </div>
+
+  <div class="stat-box">
+    <h2>集めている<wbr>作品のようす</h2>
+    <ul class="fact-list"><li>点数つきの<wbr>作品を<wbr>47作品、<wbr>集めています<wbr>（同じ<wbr>作品が<wbr>複数の<wbr>記事に<wbr>出てくる<wbr>ときは、<wbr>1作品と<wbr>して<wbr>数えています）。</li><li>9.0以上は<wbr>9作品、<wbr>8.5以上は<wbr>25作品です。</li><li>記事に<wbr>配信先を<wbr>載せている<wbr>作品は<wbr>41作品です。<wbr>載せている<wbr>数は、<wbr>dアニメ 36作品、<wbr>Amazon 33作品、<wbr>Netflix 27作品、<wbr>ABEMA 14作品、<wbr>U-NEXT 16作品、<wbr>DMM TV 15作品です。</li></ul>
+  </div>
+
+  <div class="stat-box">
+    <h2>作品の<wbr>一覧<wbr>（点数の<wbr>高い<wbr>順）</h2>
+    <p class="stat-note">フィルターの<wbr>元に<wbr>なっている<wbr>一覧です。<wbr>同じ<wbr>作品が<wbr>複数の<wbr>記事に<wbr>出てくる<wbr>ときは、<wbr>まとめて<wbr>1行に<wbr>しています。</p>
+    <div class="tbl-wrap"><table class="stat-table">
+      <tr><th>作品</th><th>点数</th><th>記事</th><th>記事に<wbr>載せている<wbr>配信先</th></tr>
+      <tr><td>鬼滅の<wbr>刃</td><td>9.5</td><td>バトル</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>とらドラ!</td><td>9.3</td><td>ラブコメ</td><td>（記載なし）</td></tr><tr><td>氷の<wbr>城壁</td><td>9.3</td><td>ラブコメ・秋</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>CLANNAD<wbr>（AFTER STORY含む）</td><td>9.2</td><td>ラブコメ</td><td>U-NEXT、<wbr>DMM TV</td></tr><tr><td>HUNTER×HUNTER<wbr>（2011年版）</td><td>9.1</td><td>バトル</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>進撃の<wbr>巨人</td><td>9.1</td><td>バトル</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>無職転生 〜異世界行ったら<wbr>本気だす〜</td><td>9.0</td><td>異世界</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>真･侍伝 YAIBA 第2期<wbr>（かぐや<wbr>編）</td><td>9.0</td><td>冬<wbr>（放送前）</td><td>dアニメ、<wbr>Amazon、<wbr>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>薬屋の<wbr>ひとりごと<wbr> 第3期</td><td>9.0</td><td>秋</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>その<wbr>着せ替え<wbr>人形は<wbr>恋を<wbr>する</td><td>8.9</td><td>ラブコメ</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>アオの<wbr>ハコ Season2</td><td>8.9</td><td>秋</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>呪術廻戦</td><td>8.9</td><td>バトル</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>幼女戦記</td><td>8.9</td><td>異世界</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>葬送の<wbr>フリーレン</td><td>8.9</td><td>バトル・異世界</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>追放された<wbr>チート付与魔術師は<wbr>気ままな<wbr>セカンドライフを<wbr>謳歌する。</td><td>8.9</td><td>秋</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>Re:ゼロから<wbr>始める<wbr>異世界生活</td><td>8.8</td><td>異世界</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>SAKAMOTO DAYS 第2期</td><td>8.8</td><td>冬<wbr>（放送前）</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix、<wbr>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>あの<wbr>日見た<wbr>花の<wbr>名前を<wbr>僕達は<wbr>まだ<wbr>知らない。</td><td>8.8</td><td>ラブコメ</td><td>（記載なし）</td></tr><tr><td>チェンソーマン</td><td>8.8</td><td>バトル</td><td>（記載なし）</td></tr><tr><td>やはり<wbr>俺の<wbr>青春ラブコメは<wbr>まちがっている。</td><td>8.7</td><td>ラブコメ</td><td>dアニメ、<wbr>Amazon</td></tr><tr><td>鋼の<wbr>錬金術師 FA</td><td>8.7</td><td>バトル</td><td>（記載なし）</td></tr><tr><td>かぐ<wbr>や様は<wbr>告らせたい</td><td>8.6</td><td>ラブコメ</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>と<wbr>ある<wbr>暗部の<wbr>少女共棲<wbr>（アイテム）</td><td>8.6</td><td>秋</td><td>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>ラーメン赤猫 其の<wbr>二</td><td>8.6</td><td>冬<wbr>（放送前）</td><td>dアニメ、<wbr>Amazon、<wbr>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>ハチミツと<wbr>クローバー</td><td>8.5</td><td>ラブコメ</td><td>dアニメ</td></tr><tr><td>らんま1/2 第3期</td><td>8.4</td><td>秋</td><td>Netflix</td></tr><tr><td>五等分の<wbr>花嫁</td><td>8.4</td><td>ラブコメ</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>僕の<wbr>ヒーローアカデミア</td><td>8.4</td><td>バトル</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>気に<wbr>なってる<wbr>人が<wbr>男じゃなかった</td><td>8.4</td><td>冬<wbr>（放送前）</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix、<wbr>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>転生したら<wbr>スライムだった<wbr>件</td><td>8.4</td><td>異世界</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>Fate/stay night UBW</td><td>8.3</td><td>バトル</td><td>（記載なし）</td></tr><tr><td>この<wbr>素晴らしい<wbr>世界に<wbr>祝福を<wbr>!</td><td>8.3</td><td>異世界</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>ひらやすみ</td><td>8.3</td><td>冬<wbr>（放送前）</td><td>Netflix、<wbr>U-NEXT</td></tr><tr><td>マリッジトキシン 第2期</td><td>8.3</td><td>冬<wbr>（放送前）</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix、<wbr>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>Fate/Zero</td><td>8.2</td><td>バトル</td><td>（記載なし）</td></tr><tr><td>アン・シャーリー</td><td>8.2</td><td>秋・冬<wbr>（放送前）</td><td>dアニメ、<wbr>Amazon</td></tr><tr><td>本好きの<wbr>下剋上</td><td>8.2</td><td>異世界</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr><tr><td>地雷なんですか？<wbr>地原さん</td><td>8.1</td><td>冬<wbr>（放送前）</td><td>dアニメ、<wbr>Netflix、<wbr>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>蜘蛛ですが、<wbr>なにか？</td><td>8.1</td><td>異世界</td><td>Netflix</td></tr><tr><td>黒岩メダカに<wbr>私の<wbr>可愛いが<wbr>通じない<wbr> Season2</td><td>8.1</td><td>冬<wbr>（放送前）</td><td>dアニメ、<wbr>Amazon、<wbr>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>世界最強の<wbr>魔女、<wbr>始めました</td><td>8.0</td><td>秋</td><td>dアニメ、<wbr>Amazon、<wbr>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>赤ずきん、<wbr>旅の<wbr>途中で<wbr>死体と<wbr>出会う。</td><td>8.0</td><td>冬<wbr>（放送前）</td><td>dアニメ、<wbr>Amazon、<wbr>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>鍋に<wbr>弾丸を<wbr>受けながら</td><td>8.0</td><td>冬<wbr>（放送前）</td><td>dアニメ、<wbr>Amazon、<wbr>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>描くなるうえは</td><td>7.9</td><td>冬<wbr>（放送前）</td><td>dアニメ、<wbr>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>俺と<wbr>悠兄！</td><td>7.8</td><td>冬<wbr>（放送前）</td><td>dアニメ、<wbr>Amazon、<wbr>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>#ゾンビさが<wbr>してます</td><td>6.9</td><td>秋</td><td>dアニメ、<wbr>Amazon、<wbr>ABEMA、<wbr>U-NEXT、<wbr>DMM TV</td></tr><tr><td>FX戦士くる<wbr>みちゃん</td><td>6.7</td><td>秋</td><td>dアニメ、<wbr>Amazon、<wbr>Netflix</td></tr>
+    </table></div>
+  </div>
+
+  <section class="tool-guide">
+    <h2>この<wbr>ページの<wbr>見方</h2>
+    <h3>どの<wbr>作品が<wbr>入っていますか</h3>
+    <p><a href="/blog/autumn2026-recommend.html">2026年秋アニメ</a>、<a href="/blog/winter2027-recommend.html">2027年冬アニメ</a>、<a href="/blog/battle-anime-top10.html">歴代バトルアニメ</a>、<a href="/blog/isekai-top10.html">異世界転生アニメ</a>、<a href="/blog/romance-top10.html">泣ける<wbr>ラブコメアニメ</a>の<wbr>5つの<wbr>記事で、<wbr>管理人スコアを<wbr>付けている<wbr>作品です。<wbr>2026年の<wbr>MVPや、<wbr>春・夏アニメの<wbr>感想まとめは、<wbr>配信先を<wbr>載せていないため、<wbr>入れていません。<wbr>点数は<wbr>管理人が<wbr>付けた<wbr>もので、<wbr>この<wbr>ページは、<wbr>記事の<wbr>内容を<wbr>並べ替えて<wbr>絞り込めるように<wbr>しただけです。</p>
+    <h3>冬アニメの<wbr>点数に<wbr>ついて</h3>
+    <p>2027年冬アニメの<wbr>点数は、<wbr>放送前に<wbr>付けた<wbr>ものです。<wbr>放送が<wbr>始まった<wbr>あとに、<wbr>見直すことがあります。</p>
+    <h3>配信先に<wbr>ついて</h3>
+    <p>配信先は、<wbr>各記事の<wbr>作品カードに<wbr>載せている<wbr>ものです。<wbr>記事に<wbr>配信先を<wbr>載せていない<wbr>作品は、<wbr>配信先で<wbr>絞ると<wbr>出てきませんが、<wbr>配信されていないと<wbr>いう<wbr>意味ではありません。<wbr>配信状況は<wbr>変わる<wbr>ことがあるので、<wbr>観る<wbr>前に、<wbr>各サービスの<wbr>ページで<wbr>ご確認ください。</p>
+    <h3>点数の<wbr>見方</h3>
+    <p>点数の<wbr>付け方は、<a href="/blog/rating-criteria.html">評価基準の<wbr>記事</a>で<wbr>説明しています。<wbr>ここに<wbr>出てくる<wbr>点数が、<wbr>いまどう<wbr>分布しているかは、<a href="/score-trend.html">管理人スコアの<wbr>傾向</a>で<wbr>見られます。</p>
+  </section>
+  <section class="tool-guide faq">
+    <h2>よく<wbr>ある<wbr>質問</h2>
+    <h3>選んだ<wbr>条件は、<wbr>送信されますか？</h3>
+    <p>選んだ<wbr>条件や、<wbr>入力した<wbr>作品名は、<wbr>お使いの<wbr>ブラウザの<wbr>中で<wbr>絞り込むだけで、<wbr>ANIMEDBの<wbr>サーバーへ<wbr>送信したり、<wbr>保存したりする<wbr>ことは<wbr>ありません。<wbr>サイト全体では、<wbr>ページの<wbr>閲覧状況の<wbr>分析<wbr>（Google Analytics）や<wbr>広告の<wbr>配信を<wbr>行っています。<wbr>詳しくは<a href="/privacy.html">プライバシーポリシー</a>を<wbr>ご覧ください。</p>
+    <h3>作品が<wbr>増えたら、<wbr>フィルターも<wbr>増えますか？</h3>
+    <p>記事に<wbr>点数つきの<wbr>作品を<wbr>足した<wbr>ときに、<wbr>この<wbr>ページも<wbr>作り直します。<wbr>この<wbr>ページの<wbr>内容は、<wbr>2026年12月26日時点の<wbr>ものです。</p>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-links">
+    <a href="/" class="footer-link">ホーム</a>
+    <a href="/blog/" class="footer-link">ブログ</a>
+    <a href="/privacy.html" class="footer-link">プライバシーポリシー</a>
+    <a href="/contact.html" class="footer-link">お問い合わせ</a>
+    <a href="/changelog.html" class="footer-link">更新履歴</a>
+  </div>
+  <p class="copyright">© 2026 ANIMEDB. All rights reserved.</p>
+</footer>
+
+<script>
+(function(){
+var D={"w":[{"t":"鬼滅の刃","s":9.5,"b":["danime","amazon","netflix"],"a":[["battle",""]],"o":"https://kimetsu.com/"},{"t":"とらドラ!","s":9.3,"b":[],"a":[["romance",""]],"o":"https://www.tv-tokyo.co.jp/anime/toradora/"},{"t":"氷の城壁","s":9.3,"b":["danime","amazon","netflix"],"a":[["romance",""],["autumn","pick1"]],"o":"https://korinojoheki-pr.com/"},{"t":"CLANNAD（AFTER STORY含む）","s":9.2,"b":["unext","dmmtv"],"a":[["romance",""]],"o":"https://www.tbs.co.jp/clannad/"},{"t":"HUNTER×HUNTER（2011年版）","s":9.1,"b":["danime","amazon","netflix"],"a":[["battle",""]],"o":"http://www.ntv.co.jp/hunterhunter/"},{"t":"進撃の巨人","s":9.1,"b":["danime","amazon","netflix"],"a":[["battle",""]],"o":"https://shingeki.net/"},{"t":"無職転生 〜異世界行ったら本気だす〜","s":9.0,"b":["danime","amazon","netflix"],"a":[["isekai",""]],"o":"https://mushokutensei.jp/"},{"t":"真･侍伝 YAIBA 第2期（かぐや編）","s":9.0,"b":["danime","amazon","abema","unext","dmmtv"],"a":[["winter","pick1"]],"o":"https://www.yaiba-pr.com/"},{"t":"薬屋のひとりごと 第3期","s":9.0,"b":["danime","amazon","netflix"],"a":[["autumn","pick2"]],"o":"https://kusuriyanohitorigoto.jp/season3/"},{"t":"その着せ替え人形は恋をする","s":8.9,"b":["danime","amazon","netflix"],"a":[["romance",""]],"o":"https://bisquedoll-anime.com/1st/"},{"t":"アオのハコ Season2","s":8.9,"b":["danime","amazon","netflix"],"a":[["autumn","pick3"]],"o":"https://aonohako-anime.com/"},{"t":"呪術廻戦","s":8.9,"b":["danime","amazon","netflix"],"a":[["battle",""]],"o":"https://jujutsukaisen.jp/"},{"t":"幼女戦記","s":8.9,"b":["danime","amazon","netflix"],"a":[["isekai",""]],"o":"https://youjo-senki.jp/"},{"t":"葬送のフリーレン","s":8.9,"b":["danime","amazon","netflix"],"a":[["battle",""],["isekai",""]],"o":"https://frieren-anime.jp/"},{"t":"追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。","s":8.9,"b":["danime","amazon","netflix"],"a":[["autumn","pick4"]],"o":"https://sh-anime.shochiku.co.jp/chiifuyo-anime/"},{"t":"Re:ゼロから始める異世界生活","s":8.8,"b":["danime","amazon","netflix"],"a":[["isekai",""]],"o":"https://re-zero-anime.jp/"},{"t":"SAKAMOTO DAYS 第2期","s":8.8,"b":["danime","amazon","netflix","abema","unext","dmmtv"],"a":[["winter","pick2"]],"o":"https://sakamotodays.jp/"},{"t":"あの日見た花の名前を僕達はまだ知らない。","s":8.8,"b":[],"a":[["romance",""]],"o":"https://www.anohana.jp/tv/"},{"t":"チェンソーマン","s":8.8,"b":[],"a":[["battle",""]],"o":"https://chainsawman.dog/"},{"t":"やはり俺の青春ラブコメはまちがっている。","s":8.7,"b":["danime","amazon"],"a":[["romance",""]],"o":"https://www.tbs.co.jp/anime/oregairu/1st/"},{"t":"鋼の錬金術師 FA","s":8.7,"b":[],"a":[["battle",""]],"o":"https://www.hagaren.jp/fa/"},{"t":"かぐや様は告らせたい","s":8.6,"b":["danime","amazon","netflix"],"a":[["romance",""]],"o":"https://kaguya.love/1st/"},{"t":"とある暗部の少女共棲（アイテム）","s":8.6,"b":["abema","unext","dmmtv"],"a":[["autumn","pick5"]],"o":"https://toaru-project.com/item/"},{"t":"ラーメン赤猫 其の二","s":8.6,"b":["danime","amazon","abema","unext","dmmtv"],"a":[["winter","pick3"]],"o":"https://ramenakaneko.com/"},{"t":"ハチミツとクローバー","s":8.5,"b":["danime"],"a":[["romance",""]],"o":null},{"t":"らんま1/2 第3期","s":8.4,"b":["netflix"],"a":[["autumn","pick6"]],"o":"https://ranma-pr.com/"},{"t":"五等分の花嫁","s":8.4,"b":["danime","amazon","netflix"],"a":[["romance",""]],"o":"https://www.tbs.co.jp/anime/5hanayome/"},{"t":"僕のヒーローアカデミア","s":8.4,"b":["danime","amazon","netflix"],"a":[["battle",""]],"o":"https://heroaca.com/"},{"t":"気になってる人が男じゃなかった","s":8.4,"b":["danime","amazon","netflix","abema","unext","dmmtv"],"a":[["winter","pick4"]],"o":"https://kinioto-anime.com/"},{"t":"転生したらスライムだった件","s":8.4,"b":["danime","amazon","netflix"],"a":[["isekai",""]],"o":"http://www.ten-sura.com/"},{"t":"Fate/stay night UBW","s":8.3,"b":[],"a":[["battle",""]],"o":"https://www.fate-sn.com/ubw/"},{"t":"この素晴らしい世界に祝福を!","s":8.3,"b":["danime","amazon","netflix"],"a":[["isekai",""]],"o":"https://konosuba.com/1st/"},{"t":"ひらやすみ","s":8.3,"b":["netflix","unext"],"a":[["winter","pick6"]],"o":"https://hirayasumi-anime.jp/"},{"t":"マリッジトキシン 第2期","s":8.3,"b":["danime","amazon","netflix","abema","unext","dmmtv"],"a":[["winter","pick5"]],"o":"https://www.marriagetoxin-anime.com/"},{"t":"Fate/Zero","s":8.2,"b":[],"a":[["battle",""]],"o":"https://www.fate-zero.jp/"},{"t":"アン・シャーリー","s":8.2,"b":["danime","amazon"],"a":[["autumn","pick7"],["winter","pick7"]],"o":"https://anime-ann-e.jp/"},{"t":"本好きの下剋上","s":8.2,"b":["danime","amazon","netflix"],"a":[["isekai",""]],"o":"https://booklove-anime.jp/"},{"t":"地雷なんですか？地原さん","s":8.1,"b":["danime","netflix","abema","unext","dmmtv"],"a":[["winter","pick9"]],"o":"https://chiharasan-anime.com/"},{"t":"蜘蛛ですが、なにか？","s":8.1,"b":["netflix"],"a":[["isekai",""]],"o":"https://kumo-anime.com/"},{"t":"黒岩メダカに私の可愛いが通じない Season2","s":8.1,"b":["danime","amazon","abema","unext","dmmtv"],"a":[["winter","pick8"]],"o":"https://monaxmedaka.com/"},{"t":"世界最強の魔女、始めました","s":8.0,"b":["danime","amazon","abema","unext","dmmtv"],"a":[["autumn","pick8"]],"o":"https://sekamajo-anime.com/"},{"t":"赤ずきん、旅の途中で死体と出会う。","s":8.0,"b":["danime","amazon","abema","unext","dmmtv"],"a":[["winter","pick11"]],"o":"https://akazukin-anime.com/"},{"t":"鍋に弾丸を受けながら","s":8.0,"b":["danime","amazon","abema","unext","dmmtv"],"a":[["winter","pick10"]],"o":"https://nabetama.asmik-ace.co.jp/"},{"t":"描くなるうえは","s":7.9,"b":["danime","abema","unext","dmmtv"],"a":[["winter","pick12"]],"o":"https://kakunaru-anime.com/"},{"t":"俺と悠兄！","s":7.8,"b":["danime","amazon","abema","unext","dmmtv"],"a":[["winter","pick13"]],"o":"https://oretoyunii.com/"},{"t":"#ゾンビさがしてます","s":6.9,"b":["danime","amazon","abema","unext","dmmtv"],"a":[["autumn","pick9"]],"o":"https://zommasu.com/"},{"t":"FX戦士くるみちゃん","s":6.7,"b":["danime","amazon","netflix"],"a":[["autumn",""]],"o":"http://fxkurumi-info.com/"}],"art":{"autumn":["2026年秋アニメ","/blog/autumn2026-recommend.html"],"winter":["2027年冬アニメ（放送前の点数）","/blog/winter2027-recommend.html"],"battle":["歴代バトルアニメ","/blog/battle-anime-top10.html"],"isekai":["異世界転生アニメ","/blog/isekai-top10.html"],"romance":["泣けるラブコメアニメ","/blog/romance-top10.html"]},"sv":{"danime":"dアニメ","amazon":"Amazon","netflix":"Netflix","abema":"ABEMA","unext":"U-NEXT","dmmtv":"DMM TV"}};
+var minScore=0,svSel={},artSel='',q='';
+var SC=[[0,'すべて'],[8.0,'8.0以上'],[8.5,'8.5以上'],[9.0,'9.0以上']];
+var AO=['','autumn','winter','battle','isekai','romance'];
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+function mk(box,items,cur,multi,on){box.innerHTML='';items.forEach(function(it){var b=document.createElement('button');b.type='button';b.className='wf-chip';b.textContent=it[1];
+ b.addEventListener('click',function(){on(it[0]);draw();});b.setAttribute('data-k',it[0]);box.appendChild(b);});}
+function press(box,fn){Array.prototype.forEach.call(box.children,function(b){var k=b.getAttribute('data-k');b.setAttribute('aria-pressed',fn(k)?'true':'false');});}
+var fScore=document.getElementById('fScore'),fSv=document.getElementById('fSv'),fArt=document.getElementById('fArt'),fQ=document.getElementById('fQ');
+mk(fScore,SC,0,false,function(k){minScore=+k;});
+mk(fSv,Object.keys(D.sv).map(function(k){return [k,D.sv[k]];}),0,true,function(k){if(svSel[k])delete svSel[k];else svSel[k]=1;});
+mk(fArt,[['','すべて']].concat(AO.slice(1).map(function(k){return [k,D.art[k][0]];})),0,false,function(k){artSel=k;});
+fQ.addEventListener('input',function(){q=fQ.value.trim().toLowerCase();draw();});
+document.getElementById('fReset').addEventListener('click',function(){minScore=0;svSel={};artSel='';q='';fQ.value='';draw();});
+function draw(){
+ press(fScore,function(k){return +k===minScore;});press(fSv,function(k){return !!svSel[k];});press(fArt,function(k){return k===artSel;});
+ var keys=Object.keys(svSel);
+ var list=D.w.filter(function(e){
+  if(e.s<minScore)return false;
+  if(keys.length&&!keys.some(function(k){return e.b.indexOf(k)>=0;}))return false;
+  if(artSel&&!e.a.some(function(x){return x[0]===artSel;}))return false;
+  if(q&&e.t.toLowerCase().indexOf(q)<0)return false;
+  return true;});
+ document.getElementById('fCount').textContent=list.length+'作品が見つかりました（全'+D.w.length+'作品中）';
+ var h='';
+ if(!list.length)h='<p class="wf-empty">条件に合う作品が見つかりませんでした。条件を減らしてみてください。</p>';
+ list.forEach(function(e){
+  var arts=e.a.map(function(x){var A=D.art[x[0]];return '<a href="'+A[1]+(x[1]?'#'+x[1]:'')+'">'+esc(A[0])+'の記事</a>';}).join('');
+  var bs=e.b.length?e.b.map(function(b){return '<span class="wf-b">'+esc(D.sv[b])+'</span>';}).join(''):'<span class="wf-meta">配信先は、記事に載せていません</span>';
+  var tag=e.a.map(function(x){return D.art[x[0]][0];}).join('・');
+  h+='<div class="wf-card"><div class="wf-top"><span class="wf-title">'+esc(e.t)+'</span><span class="wf-score">★ '+e.s.toFixed(1)+'</span></div><div class="wf-meta">'+esc(tag)+'</div><div>'+bs+'</div><div class="wf-links">'+arts+(e.o?'<a href="'+esc(e.o)+'" target="_blank" rel="noopener">🌐 公式</a>':'')+'</div></div>';});
+ document.getElementById('fList').innerHTML=h;
+}
+draw();
+})();
+</script>
+</body>
+</html>
