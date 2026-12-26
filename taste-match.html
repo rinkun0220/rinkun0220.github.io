@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X4M05SEYCE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-X4M05SEYCE');
+</script>
+<meta charset="UTF-8">
+<meta name="google-adsense-account" content="ca-pub-4858195974765934">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>管理人と好みが合うか診断｜観た作品に★をつけて、スコアとの一致率を見る｜ANIMEDB</title>
+<link rel="canonical" href="https://anime-db.jp/taste-match.html">
+<meta name="description" content="観たことのある作品に★をつけると、ANIMEDB管理人のスコアと、どれくらい好みが合うかが分かります。点数つき47作品から選べます。入力は、どこにも送られません。">
+<meta name="keywords" content="アニメ,診断,好み,スコア,管理人,ANIMEDB">
+<meta name="robots" content="index,follow">
+<meta name="author" content="ANIMEDB">
+<meta property="og:title" content="管理人と好みが合うか診断｜ANIMEDB">
+<meta property="og:description" content="観た作品に★をつけて、管理人スコアとの一致率を見る。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anime-db.jp/taste-match.html">
+<meta property="og:site_name" content="ANIMEDB">
+<meta property="og:locale" content="ja_JP">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4858195974765934" crossorigin="anonymous"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-main: #0b0f19; --bg-card: #161f30; --bg-darker: #070a10;
+  --accent: #e6485a; --text-main: #f1f2f6; --text-muted: #a4b0be;
+  --star-color: #e6a94a; --border-color: rgba(255,255,255,0.08); --nav-height: 64px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', 'Noto Sans JP', sans-serif; background-color: var(--bg-main); color: var(--text-main); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+header {
+  height: var(--nav-height); background: rgba(11,15,25,0.98); backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(230,72,90,0.15); display: flex; align-items: center;
+  justify-content: space-between; padding: 0 24px; position: fixed; top: 0; width: 100%; z-index: 100;
+  box-shadow: 0 1px 20px rgba(0,0,0,0.4); gap: 12px;
+}
+.logo { font-size: 1.5rem; font-weight: 800; letter-spacing: 1px; text-decoration: none; flex-shrink: 0; }
+.logo-a { color: #fff; } .logo-db { color: var(--accent); }
+.nav-links { display: flex; gap: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; -ms-overflow-style: none; }
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-icon { filter: grayscale(1) opacity(.55); }
+.nav-item { color: var(--text-muted); text-decoration: none; font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: all 0.2s; padding: 7px 14px; border-radius: 8px; white-space: nowrap; display: inline-flex; align-items: center; gap: 5px; border: 1px solid transparent; flex-shrink: 0; }
+.nav-item:hover { color: #fff; background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.08); }
+.nav-item.active { color: var(--accent); background: rgba(230,72,90,0.12); border-color: rgba(230,72,90,0.3); }
+@media (max-width: 768px) { header { padding: 0 12px; } .logo { font-size: 1.2rem; } .nav-item { font-size: 0.78rem; padding: 6px 10px; } }
+
+main { margin-top: var(--nav-height); padding: 24px; max-width: 640px; margin-left: auto; margin-right: auto; }
+.page-head { padding: 32px 0 8px; text-align: center; }
+.page-tag { background: var(--accent); color: #fff; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; display: inline-block; margin-bottom: 14px; }
+.page-title { font-size: 1.6rem; font-weight: 800; margin-bottom: 10px; }
+.page-desc { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 28px; line-height: 1.8; }
+
+.sim-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 28px 26px; margin-bottom: 20px; }
+.slider-group { margin-bottom: 26px; }
+.slider-group:last-child { margin-bottom: 0; }
+.slider-label { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.slider-name { font-size: 0.95rem; font-weight: 700; color: #fff; }
+.slider-value { font-size: 0.95rem; font-weight: 800; color: var(--accent); }
+.slider-input { width: 100%; height: 8px; border-radius: 6px; appearance: none; background: var(--bg-darker); outline: none; }
+.slider-input::-webkit-slider-thumb { appearance: none; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 3px solid var(--bg-card); box-shadow: 0 0 0 1px var(--border-color); }
+.slider-input::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 3px solid var(--bg-card); }
+.slider-desc { font-size: 0.75rem; color: var(--text-muted); margin-top: 6px; }
+
+.result-box { background: var(--bg-card); border: 2px solid var(--accent); border-radius: 16px; padding: 28px 24px; text-align: center; margin-top: 20px; }
+.result-rank { font-size: 3rem; font-weight: 800; margin-bottom: 6px; }
+.result-rank.s { color: #e6485a; } .result-rank.a { color: #e6a94a; } .result-rank.b { color: #5a9fd6; } .result-rank.c { color: var(--text-muted); }
+.result-score { font-size: 1rem; color: var(--text-muted); margin-bottom: 14px; }
+.result-comment { font-size: 0.92rem; color: var(--text-main); line-height: 1.85; text-align: left; background: var(--bg-darker); border-radius: 10px; padding: 16px 18px; }
+
+.sim-note { text-align: center; font-size: 0.78rem; color: var(--text-muted); margin-top: 20px; line-height: 1.8; }
+.sim-note a { color: var(--star-color); text-decoration: none; }
+
+footer { background: var(--bg-darker); border-top: 1px solid var(--border-color); padding: 30px 24px; text-align: center; margin-top: 40px; }
+.footer-links { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; margin-bottom: 16px; }
+.footer-link { color: var(--text-muted); text-decoration: none; font-size: 0.85rem; }
+.footer-link:hover { color: #fff; }
+.copyright { font-size: 0.8rem; color: rgba(255,255,255,0.3); }
+
+.reveal-section { max-width: 880px; margin: 0 auto 28px; padding: 0 20px; }
+.reveal-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main); }
+.reveal-note { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 14px; line-height: 1.7; }
+.reveal-rank-table { width: 100%; border-collapse: collapse; margin-top: 10px; margin-bottom: 16px; font-size: 0.85rem; }
+.reveal-rank-table th, .reveal-rank-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); }
+.reveal-rank-table th { color: var(--text-main); }
+.tool-guide{max-width:880px;margin:40px auto 28px;padding:0 20px}.tool-guide h2{font-size:1.05rem;font-weight:700;color:var(--text-main);margin:0 0 12px}.tool-guide h3{font-size:.92rem;font-weight:700;color:var(--accent);margin:20px 0 8px}.tool-guide p{font-size:.88rem;color:var(--text-muted);line-height:1.95;margin:0 0 12px}.tool-guide a{color:var(--star-color);text-decoration:none}.tool-guide a:hover{text-decoration:underline}.tool-guide.faq{margin-top:0}
+/* 日本語の改行を自然にする設定（文節単位で改行・行頭禁則・1文字だけの行を避ける） */
+body{line-break:strict;overflow-wrap:anywhere}
+@supports (word-break:auto-phrase){body{word-break:auto-phrase}}
+:has(> wbr){word-break:keep-all}
+p,li,dd,td,th{text-wrap:pretty}
+td,th{overflow-wrap:anywhere}
+.nb{white-space:nowrap}
+h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-title,.pick-name,.next-article-title{text-wrap:balance}
+
+.share-box{margin-top:16px;text-align:center}
+.share-title{font-size:.82rem;color:var(--text-muted);margin-bottom:8px;font-weight:700}
+.share-btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.share-btn{font:inherit;font-size:.82rem;font-weight:700;color:var(--text-main);background:var(--bg-card);border:1px solid var(--border-color);border-radius:999px;padding:9px 16px;cursor:pointer;text-decoration:none;line-height:1.3}
+.share-btn:hover,.share-btn:focus{border-color:var(--accent);color:#fff;background:var(--accent)}
+.share-status{min-height:1.4em;font-size:.78rem;color:var(--star-color);margin:8px 0 0}
+.share-note{font-size:.74rem;color:var(--text-muted);line-height:1.8;margin:2px 0 0}
+main.wide{max-width:820px}
+.stat-box{background:var(--bg-card);border:1px solid var(--border-color);border-radius:16px;padding:22px 22px;margin:0 0 20px}
+.stat-box h2{font-size:1.05rem;font-weight:700;margin:0 0 6px;color:var(--text-main)}
+.stat-note{font-size:.8rem;color:var(--text-muted);line-height:1.8;margin:0 0 14px}
+.bar-row{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr) 3.4em;gap:10px;align-items:center;margin:7px 0;font-size:.82rem}
+.bar-label{color:var(--text-main);line-height:1.5}
+.bar-track{background:var(--bg-darker);border-radius:6px;height:14px;overflow:hidden}
+.bar-fill{background:var(--accent);height:100%;border-radius:6px}
+.bar-fill.alt{background:#5a9fd6}
+.bar-val{text-align:right;font-weight:700;color:var(--star-color);white-space:nowrap}
+.fact-list{margin:0;padding-left:1.2em;font-size:.88rem;color:var(--text-main);line-height:1.95}
+.tbl-wrap{overflow-x:auto}
+.stat-table{width:100%;border-collapse:collapse;font-size:.82rem}
+.stat-table th,.stat-table td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border-color);color:var(--text-muted)}
+.stat-table th{color:var(--text-main)}
+.stat-table td:nth-child(n+3){white-space:nowrap}.stat-table th:first-child,.stat-table td:first-child{padding-right:4px}
+@media(max-width:560px){.stat-table{font-size:.76rem}.stat-table th,.stat-table td{padding:7px 5px}.bar-row{grid-template-columns:minmax(0,1fr) 3.4em;grid-template-areas:"l v" "t t"}.bar-label{grid-area:l}.bar-val{grid-area:v}.bar-track{grid-area:t}.stat-box{padding:18px 16px}}
+.wf-row{margin:0 0 14px}
+.wf-row h3{font-size:.82rem;color:var(--text-muted);margin:0 0 6px;font-weight:700}
+.wf-chip{font:inherit;font-size:.82rem;color:var(--text-main);background:var(--bg-darker);border:1px solid var(--border-color);border-radius:999px;padding:6px 13px;margin:3px 5px 3px 0;cursor:pointer;line-height:1.4}
+.wf-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.wf-input{font:inherit;font-size:.9rem;color:var(--text-main);background:var(--bg-darker);border:1px solid var(--border-color);border-radius:10px;padding:9px 12px;width:100%;max-width:360px}
+.wf-count{font-size:.9rem;font-weight:700;color:var(--text-main);margin:14px 0 8px}
+.wf-card{border:1px solid var(--border-color);border-radius:12px;padding:13px 16px;margin:10px 0;background:var(--bg-darker)}
+.wf-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.wf-title{font-weight:700;font-size:.95rem;color:var(--text-main);line-height:1.5}
+.wf-score{font-weight:700;color:var(--star-color);white-space:nowrap}
+.wf-meta{font-size:.76rem;color:var(--text-muted);line-height:1.8;margin:2px 0 6px}
+.wf-b{display:inline-block;font-size:.72rem;font-weight:700;color:var(--text-main);border:1px solid var(--border-color);border-radius:999px;padding:2px 9px;margin:2px 4px 2px 0}
+.wf-links{font-size:.78rem;margin-top:6px;line-height:1.9}
+.wf-links a{color:var(--star-color);margin-right:12px}
+.wf-empty{font-size:.86rem;color:var(--text-muted);padding:10px 0}
+.wf-reset{font:inherit;font-size:.8rem;color:var(--text-muted);background:none;border:1px solid var(--border-color);border-radius:999px;padding:5px 12px;cursor:pointer;margin-left:6px}
+.wl-search{width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:var(--text-main);background:var(--bg-darker);border:1px solid var(--border-color);border-radius:10px;padding:11px 13px;margin:6px 0}
+.wl-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.wl-chip,.wl-btn{font:inherit;font-size:.82rem;color:var(--text-main);background:var(--bg-darker);border:1px solid var(--border-color);border-radius:999px;padding:6px 12px;cursor:pointer;line-height:1.5;text-align:left}
+.wl-chip i{font-style:normal;color:var(--star-color);margin-left:5px;font-weight:700}
+.wl-btn.act{background:var(--accent);border-color:var(--accent);color:#fff}
+.wl-sug{display:flex;flex-direction:column;gap:4px;margin:4px 0}
+.wl-sug .wl-chip{border-radius:10px}
+.wl-title{font-size:1.15rem;font-weight:700;margin:2px 0 2px;color:var(--text-main)}
+.wl-meta{font-size:.8rem;color:var(--text-muted);margin:0 0 8px}
+.wl-sec{border-top:1px solid var(--border-color);padding:10px 0 4px}
+.wl-sec h3{font-size:.95rem;margin:0 0 6px;color:var(--text-main)}
+.wl-p{margin:0 0 10px;font-size:.85rem;line-height:1.7}
+.wl-k{display:inline-block;font-size:.72rem;color:var(--text-muted);border:1px solid var(--border-color);border-radius:999px;padding:0 8px;margin-right:6px}
+.wl-pname{font-weight:700;color:var(--text-main);text-decoration:none;border-bottom:1px solid var(--border-color)}
+.wl-role{color:var(--text-muted);font-size:.78rem;margin-left:4px}
+.wl-rel{display:flex;flex-wrap:wrap;gap:5px;margin:5px 0 0}
+.wl-rel .wl-chip{font-size:.78rem;padding:4px 10px}
+.wl-n{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding:7px 0;border-bottom:1px dashed var(--border-color);font-size:.84rem}
+.wl-n button{font:inherit;font-weight:700;color:var(--text-main);background:none;border:0;border-bottom:1px solid var(--border-color);padding:0;cursor:pointer;text-align:left;justify-self:start}
+.wl-why{color:var(--text-muted);font-size:.76rem}
+.wl-trail{font-size:.78rem;color:var(--text-muted);margin-top:10px}
+.wl-trail button{font:inherit;font-size:.78rem;color:var(--text-main);background:none;border:0;border-bottom:1px solid var(--border-color);padding:0;cursor:pointer}
+.wl-det{margin:6px 0;border:1px solid var(--border-color);border-radius:10px;padding:8px 12px}
+.wl-det summary{cursor:pointer;font-weight:700;font-size:.9rem}
+.wl-slist{margin:8px 0 2px;padding-left:1.1em;font-size:.8rem;line-height:1.8}
+.wl-none{color:var(--text-muted);font-size:.85rem}
+
+.tm-row{border-bottom:1px solid var(--border-color);padding:9px 0;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between}
+.tm-t{font-weight:700;font-size:.9rem;line-height:1.5;color:var(--text-main);flex:1 1 12em;min-width:0;overflow-wrap:anywhere}
+.tm-st{display:flex;gap:4px;flex:0 0 auto}
+.tm-b{font:inherit;font-size:.95rem;line-height:1;color:var(--text-muted);background:var(--bg-darker);border:1px solid var(--border-color);border-radius:8px;min-width:38px;min-height:38px;cursor:pointer}
+.tm-b[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.tm-big{font-size:2rem;font-weight:800;color:var(--star-color);margin:6px 0}
+.tm-sum{font-size:.88rem;line-height:1.9;color:var(--text-main);margin:4px 0}
+.tm-note{font-size:.76rem;color:var(--text-muted);line-height:1.8}
+.tm-tbl td:nth-child(2),.tm-tbl td:nth-child(3){white-space:nowrap}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="/" class="logo"><span class="logo-a">ANIME</span><span class="logo-db">DB</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🏠</span> ホーム</a>
+    <a href="/blog/" class="nav-item" style="text-decoration:none;"><span class="nav-icon">📝</span> ブログ</a>
+    <a href="/glossary.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">📖</span> 用語集</a>
+    <a href="/directory.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🗂️</span> 名鑑</a>
+    <a href="/games.html" class="nav-item active" style="text-decoration:none;"><span class="nav-icon">🎮</span> 診断・ガチャなど・ゲームも？</a>
+  </div>
+</header>
+
+<main class="wide">
+  <div class="page-head">
+    <span class="page-tag">🤝 診断</span>
+    <h1 class="page-title">管理人と<wbr>好みが<wbr>合うか<wbr>診断</h1>
+    <p class="page-desc">観た<wbr>ことの<wbr>ある<wbr>作品に、<wbr>★1〜5を<wbr>つけてください。<wbr>管理人スコアと、<wbr>「どちらの<wbr>作品が<wbr>好きか」の<wbr>順番が、<wbr>どれくらい<wbr>同じかが<wbr>分かります。<wbr>管理人スコアは、<wbr>結果が<wbr>出るまで<wbr>表示しません。<wbr>観ていない<wbr>作品は、<wbr>そのままで<wbr>大丈夫です。</p>
+  </div>
+
+  <div class="stat-box">
+    <h2>観た<wbr>作品に<wbr>★を<wbr>つける</h2>
+    <p class="tm-note">★<wbr>1＝あまり<wbr>好きではない　★<wbr>3＝ふつう　★<wbr>5＝とても<wbr>好き。<wbr>もう<wbr>一度<wbr>押すと、<wbr>外れます。</p>
+    <div class="wf-row"><input type="search" class="wf-input" id="tmQ" placeholder="作品名の一部を入力" aria-label="作品名で探す"></div>
+    <div class="wf-count" id="tmCount" aria-live="polite"></div>
+    <div id="tmList"></div>
+    <div class="wl-chips" style="margin-top:12px"><button type="button" class="wl-btn act" id="tmGo">結果を<wbr>見る</button><button type="button" class="wf-reset" id="tmReset">★を<wbr>すべて<wbr>外す</button></div>
+  </div>
+
+  <div class="stat-box" id="tmOut" aria-live="polite" style="display:none"></div>
+
+  <div class="stat-box">
+    <h2>この<wbr>診断の<wbr>数字</h2>
+    <ul class="fact-list"><li>点数つきの<wbr>作品は、<wbr>47作品です<wbr>（管理人スコアが、<wbr>いちばん<wbr>高いのは<wbr>9.5点、<wbr>いちばん<wbr>低いのは<wbr>6.7点です）。</li><li>診断には、<wbr>5作品以上に<wbr>★を<wbr>つけてください。<wbr>観ていない<wbr>作品は、<wbr>そのままで<wbr>大丈夫です。</li><li>結果は、<wbr>「どちらが<wbr>好きか」の<wbr>順番が、<wbr>管理人と<wbr>同じだった<wbr>割合<wbr>（％）で<wbr>出ます。</li></ul>
+    <p class="stat-note">2026年12月27日時点の、<wbr>記事の<wbr>スコアです。</p>
+  </div>
+
+  <section class="tool-guide">
+    <h2>結果の<wbr>見方</h2>
+    <h3>一致率の<wbr>計算</h3>
+    <p>★を<wbr>つけた<wbr>作品の<wbr>中から、<wbr>2作品ずつ組み合わせて、<wbr>「どちらが<wbr>好きか」を<wbr>比べます。<wbr>あなたの★が<wbr>同じ<wbr>作品どうしの<wbr>組み合わせは、<wbr>数えません。<wbr>管理人スコアが<wbr>同じ<wbr>作品どうしの<wbr>組み合わせも、<wbr>数えません。<wbr>残った<wbr>組み合わせの<wbr>うち、<wbr>あなたと<wbr>管理人が<wbr>「同じ<wbr>ほうが<wbr>好き」だった<wbr>割合が、<wbr>一致率です。</p>
+    <h3>50%は、<wbr>どういう<wbr>数字？</h3>
+    <p>で<wbr>たらめに<wbr>選んだ<wbr>ときの<wbr>一致率が、<wbr>50%です。<wbr>70%を<wbr>超えると、<wbr>好みが<wbr>近いと<wbr>いえます。<wbr>30%より<wbr>低いと、<wbr>管理人とは、<wbr>反対の<wbr>好みです。</p>
+    <h3>注意してほしい<wbr>こと</h3>
+    <p>管理人スコアは、<wbr>管理人の<wbr>好みで<wbr>決めた<wbr>点数で、<wbr>作品の<wbr>良し悪しを<wbr>決める<wbr>ものではありません。<wbr>★を<wbr>つけた<wbr>作品の<wbr>数が<wbr>少ないと、<wbr>結果は<wbr>大きく<wbr>ぶれます。<wbr>目安は、<wbr>10作品以上です。</p>
+  </section>
+  <section class="tool-guide faq">
+    <h2>よく<wbr>ある<wbr>質問</h2>
+    <h3>つけた★は、<wbr>送信されますか？</h3>
+    <p>いいえ。<wbr>計算は、<wbr>お使いの<wbr>ブラウザの<wbr>中だけで<wbr>動いています。<wbr>共有ボタンを<wbr>押した<wbr>ときだけ、<wbr>結果の<wbr>文と<wbr>リンクが、<wbr>選んだ<wbr>共有先に<wbr>送られます。<wbr>サイト全体では、<wbr>ページの<wbr>閲覧状況の<wbr>分析<wbr>（Google Analytics）や<wbr>広告の<wbr>配信を<wbr>行っています。<wbr>詳しくは<a href="/privacy.html">プライバシーポリシー</a>を<wbr>ご覧ください。</p>
+    <h3>管理人スコアは、<wbr>どこで<wbr>見られますか？</h3>
+    <p>結果の<wbr>画面で、<wbr>★を<wbr>つけた<wbr>作品の<wbr>分だけ<wbr>見られます。<wbr>全作品の<wbr>スコアは、<a href="/work-karte.html">作品カルテ</a>や<a href="/anime-filter.html">作品さが<wbr>しフィルター</a>で<wbr>見られます。</p>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-links">
+    <a href="/" class="footer-link">ホーム</a>
+    <a href="/blog/" class="footer-link">ブログ</a>
+    <a href="/privacy.html" class="footer-link">プライバシーポリシー</a>
+    <a href="/contact.html" class="footer-link">お問い合わせ</a>
+    <a href="/changelog.html" class="footer-link">更新履歴</a>
+  </div>
+  <p class="copyright">© 2026 ANIMEDB. All rights reserved.</p>
+</footer>
+
+<script>
+(function(){
+var W=[["#ゾンビさがしてます",6.9],["CLANNAD（AFTER STORY含む）",9.2],["FX戦士くるみちゃん",6.7],["Fate/Zero",8.2],["Fate/stay night UBW",8.3],["HUNTER×HUNTER（2011年版）",9.1],["Re:ゼロから始める異世界生活",8.8],["SAKAMOTO DAYS 第2期",8.8],["あの日見た花の名前を僕達はまだ知らない。",8.8],["かぐや様は告らせたい",8.6],["この素晴らしい世界に祝福を!",8.3],["その着せ替え人形は恋をする",8.9],["とある暗部の少女共棲（アイテム）",8.6],["とらドラ!",9.3],["ひらやすみ",8.3],["やはり俺の青春ラブコメはまちがっている。",8.7],["らんま1/2 第3期",8.4],["アオのハコ Season2",8.9],["アン・シャーリー",8.2],["チェンソーマン",8.8],["ハチミツとクローバー",8.5],["マリッジトキシン 第2期",8.3],["ラーメン赤猫 其の二",8.6],["世界最強の魔女、始めました",8.0],["五等分の花嫁",8.4],["俺と悠兄！",7.8],["僕のヒーローアカデミア",8.4],["呪術廻戦",8.9],["地雷なんですか？地原さん",8.1],["幼女戦記",8.9],["描くなるうえは",7.9],["本好きの下剋上",8.2],["気になってる人が男じゃなかった",8.4],["氷の城壁",9.3],["無職転生 〜異世界行ったら本気だす〜",9.0],["真･侍伝 YAIBA 第2期（かぐや編）",9.0],["葬送のフリーレン",8.9],["薬屋のひとりごと 第3期",9.0],["蜘蛛ですが、なにか？",8.1],["赤ずきん、旅の途中で死体と出会う。",8.0],["転生したらスライムだった件",8.4],["追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。",8.9],["進撃の巨人",9.1],["鋼の錬金術師 FA",8.7],["鍋に弾丸を受けながら",8.0],["鬼滅の刃",9.5],["黒岩メダカに私の可愛いが通じない Season2",8.1]],N=W.length,MIN=5;
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+var R={},q='';
+var list=document.getElementById('tmList'),cnt=document.getElementById('tmCount'),out=document.getElementById('tmOut');
+function nr(){return Object.keys(R).length;}
+function draw(){
+ var h='',n=0;
+ W.forEach(function(w,i){if(q&&w[0].toLowerCase().indexOf(q)<0)return;n++;
+  h+='<div class="tm-row"><span class="tm-t">'+esc(w[0])+'</span><span class="tm-st" role="group" aria-label="'+esc(w[0])+'の★">';
+  for(var s=1;s<=5;s++)h+='<button type="button" class="tm-b" data-i="'+i+'" data-s="'+s+'" aria-pressed="'+(R[i]===s?'true':'false')+'" aria-label="★'+s+'">'+s+'</button>';
+  h+='</span></div>';});
+ list.innerHTML=n?h:'<p class="wf-empty">その名前の作品は、載っていません。</p>';
+ cnt.textContent='★をつけた作品：'+nr()+'作品（全'+N+'作品中）';
+}
+document.getElementById('tmQ').addEventListener('input',function(e){q=e.target.value.trim().toLowerCase();draw();});
+list.addEventListener('click',function(e){var b=e.target.closest('.tm-b');if(!b)return;var i=+b.getAttribute('data-i'),s=+b.getAttribute('data-s');if(R[i]===s)delete R[i];else R[i]=s;draw();});
+document.getElementById('tmReset').addEventListener('click',function(){R={};out.style.display='none';draw();});
+function calc(){
+ var ids=Object.keys(R).map(Number),conc=0,tot=0;
+ for(var a=0;a<ids.length;a++)for(var b=a+1;b<ids.length;b++){
+  var i=ids[a],j=ids[b],du=R[i]-R[j],da=W[i][1]-W[j][1];
+  if(du===0||da===0)continue;tot++;if((du>0)===(da>0))conc++;}
+ return {ids:ids,conc:conc,tot:tot};}
+function zs(v){var m=v.reduce(function(a,b){return a+b;},0)/v.length,sd=Math.sqrt(v.reduce(function(a,b){return a+(b-m)*(b-m);},0)/v.length);return v.map(function(x){return sd?(x-m)/sd:0;});}
+function show(){
+ var c=calc();out.style.display='block';
+ if(c.ids.length<MIN){out.innerHTML='<h2>結果</h2><p class="tm-sum">★をつけた作品が、あと'+(MIN-c.ids.length)+'作品、必要です（いま'+c.ids.length+'作品）。観たことのある作品を、探してみてください。</p>';out.scrollIntoView({behavior:'smooth',block:'start'});return;}
+ if(c.tot<3){out.innerHTML='<h2>結果</h2><p class="tm-sum">★の差がある組み合わせが少なく、一致率を出せませんでした。★の数を、作品ごとに変えてみてください。</p>';out.scrollIntoView({behavior:'smooth',block:'start'});return;}
+ var pct=Math.round(c.conc/c.tot*100),lab=pct>=80?'ほとんど同じ好み':pct>=65?'好みが近い':pct>=50?'半分くらい一致':pct>=35?'ちょっとちがう好み':'ほぼ反対の好み';
+ var uz=zs(c.ids.map(function(i){return R[i];})),az=zs(c.ids.map(function(i){return W[i][1];}));
+ var rows=c.ids.map(function(i,k){return {i:i,u:R[i],a:W[i][1],d:uz[k]-az[k]};}).sort(function(x,y){return y.a-x.a;});
+ var hi=rows.slice().sort(function(x,y){return y.d-x.d;})[0],lo=rows.slice().sort(function(x,y){return x.d-y.d;})[0];
+ var h='<h2>結果</h2><p class="tm-big">'+pct+'%</p><p class="tm-sum">'+esc(lab)+'（'+c.ids.length+'作品に★、比べた組み合わせ '+c.tot+'組のうち '+c.conc+'組が、管理人と同じ順番）</p>';
+ if(c.ids.length<10)h+='<p class="tm-note">★をつけた作品が10作品より少ないので、結果は大きくぶれます。作品を増やすと、もう少し確かになります。</p>';
+ if(Math.abs(hi.d)>=0.5&&hi.i!==lo.i)h+='<p class="tm-sum">あなたのほうが高く感じた作品：<a href="/work-karte.html?w='+encodeURIComponent(W[hi.i][0])+'" style="color:var(--star-color)">'+esc(W[hi.i][0])+'</a>　／　管理人のほうが高い作品：<a href="/work-karte.html?w='+encodeURIComponent(W[lo.i][0])+'" style="color:var(--star-color)">'+esc(W[lo.i][0])+'</a></p>';
+ h+='<div class="tbl-wrap tm-tbl"><table class="stat-table"><tr><th>作品</th><th>あなた</th><th>管理人</th></tr>'+rows.map(function(r){return '<tr><td>'+esc(W[r.i][0])+'</td><td>★'+r.u+'</td><td>'+r.a.toFixed(1)+'点</td></tr>';}).join('')+'</table></div>';
+ var text='「管理人と好みが合うか診断」の結果は、'+pct+'%でした（'+lab+'）。 #ANIMEDB',url=location.origin+location.pathname;
+ h+='<div class="share-box"><div class="share-title">この結果を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text)+'">LINEで送る</a></div><p class="share-note">共有されるのは、この文とリンクだけです。ボタンを押すまで、何も送られません。</p></div>';
+ out.innerHTML=h;out.scrollIntoView({behavior:'smooth',block:'start'});}
+document.getElementById('tmGo').addEventListener('click',show);
+window.__tm={calc:calc,R:R,W:W,setR:function(o){R=o;draw();}};
+draw();
+})();
+</script>
+</body>
+</html>
