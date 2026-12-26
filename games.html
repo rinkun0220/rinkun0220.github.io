@@ -12,7 +12,7 @@
 <meta charset="UTF-8">
 <meta name="google-adsense-account" content="ca-pub-4858195974765934">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>診断・ガチャ一覧｜ANIMEDB</title>
+<title>診断・ガチャ一覧（3つのメニュー）｜ANIMEDB</title>
 <link rel="canonical" href="https://anime-db.jp/games.html">
 <meta name="description" content="ANIMEDBの診断・ガチャコンテンツの一覧です。あなたに合う制作会社診断、視聴傾向診断「あなたは何派？」、埋もれた名作ガチャなど、遊びながらアニメに出会えるコンテンツをまとめました。">
 <meta name="keywords" content="アニメ診断,ガチャ,制作会社診断,視聴傾向診断,ANIMEDB">
@@ -100,6 +100,8 @@ p,li,dd,td,th{text-wrap:pretty}
 td,th{overflow-wrap:anywhere}
 .nb{white-space:nowrap}
 h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-title,.pick-name,.next-article-title{text-wrap:balance}
+.nav-links.more{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+@media(max-width:560px){header{gap:8px}header .nav-icon{display:none}header .nav-item{padding:6px 9px;font-size:.78rem}}
 </style>
 </head>
 <body>
@@ -111,7 +113,9 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
     <a href="/blog/" class="nav-item" style="text-decoration:none;"><span class="nav-icon">📝</span> ブログ</a>
     <a href="/glossary.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">📖</span> 用語集</a>
     <a href="/directory.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🗂️</span> 名鑑</a>
-    <a href="/games.html" class="nav-item active" style="text-decoration:none;"><span class="nav-icon">🎮</span> 診断・ガチャなど・ゲームも？</a>
+    <a href="/discover.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🔍</span> 作品さがし</a>
+<a href="/quiz-games.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🎮</span> クイズ・ゲーム</a>
+<a href="/diagnosis.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🧭</span> 診断</a>
   </div>
 </header>
 
@@ -125,364 +129,42 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
     </div>
     <span class="page-tag">🎮 遊びコンテンツ</span>
     <h1 class="page-title">診断・ガチャ一覧</h1>
-    <p class="page-desc">読むだけじゃなく、<wbr>遊びながら<wbr>アニメに<wbr>出会える<wbr>コンテンツを<wbr>まとめました。<wbr>制作会社や<wbr>脚本家との<wbr>相性診断、<wbr>視聴タイプ診断、<wbr>ランダムに<wbr>1本おすすめする<wbr>「埋もれた名作ガチャ」など、<wbr>ANIMEDBが<wbr>独自に<wbr>作った<wbr>簡易診断・ミニゲームをこの<wbr>ページに<wbr>集約しています。<wbr>所要時間は<wbr>どれも<wbr>1〜2分程度なので、気になる<wbr>ものから<wbr>気軽に<wbr>試してみてください。</p>
+    <p class="page-desc">読むだけじゃなく、<wbr>遊びながら<wbr>アニメに<wbr>出会える<wbr>コンテンツを<wbr>まとめました。<wbr>上の<wbr>バナーの<wbr>「作品さが<wbr>し」<wbr>「クイズ・ゲーム」<wbr>「診断」の<wbr>3つの<wbr>メニューに<wbr>分けています。<wbr>所要時間は<wbr>どれも<wbr>1〜3分程度なので、<wbr>気に<wbr>なる<wbr>ものから<wbr>気軽に<wbr>試してみてください。</p>
   </div>
 
   <p class="games-lead">ここには、<wbr>ブラウザで<wbr>遊ぶミニゲームが<wbr>2種類、<wbr>作品探し・採点・点数データのコンテンツが20種類、<wbr>クイズが<wbr>8種類、<wbr>質問に<wbr>答える<wbr>診断が<wbr>6種類、<wbr>合わせて36のコンテンツを<wbr>置いています。<wbr>どれも<wbr>ログインや<wbr>会員登録は<wbr>必要ありません。<wbr>診断の<wbr>回答内容を<wbr>ANIMEDBの<wbr>サーバーへ<wbr>送信する<wbr>こともありません<wbr>（サイト全体の<wbr>アクセス解析などに<wbr>ついては<a href="/privacy.html"><wbr>プライバシーポリシー</a>を<wbr>ご覧ください）。<wbr>迷った<wbr>ときは、<wbr>最初に<wbr>「あなたは何派？」を<wbr>試してみるのが<wbr>おすすめです。</p>
 
-  <h2 class="games-h2">ミニゲーム<wbr>（2種類）</h2>
-  <p class="games-lead">約2〜3分で<wbr>遊べる、<wbr>ブラウザの<wbr>ミニゲームです。</p>
-
-  <a href="/pixel-quest.html" class="game-card" style="border-color: var(--accent); background: linear-gradient(135deg, #1c1018, #2b1219); box-shadow: 0 0 22px rgba(230,72,90,0.22);">
-    <div class="game-top">
-      <span class="game-badge" style="background:var(--accent);color:#fff;">🎮 ミニゲーム</span>
-      <span class="game-meta">3Dランゲーム・スマホも<wbr>PCも対応</span>
-    </div>
-    <h3 class="game-title">スタジオランナー</h3>
-    <div class="game-desc">制作会社を<wbr>擬人化した<wbr>キャラクターを<wbr>選んで、<wbr>3Dコースを<wbr>走り抜けましょう。<wbr>障害物を<wbr>よけて<wbr>ゴールを<wbr>目指す、<wbr>約2分で<wbr>遊び終わる<wbr>ミニゲームです。<span class="game-arrow" style="color:var(--accent);"><wbr>遊んでみる →</span></div>
-      <ul class="game-facts"><li><b>分かること</b><wbr>3レーンの<wbr>コースを<wbr>走り、<wbr>障害物を<wbr>よけて<wbr>1200点の<wbr>ゴールを<wbr>目指すミニゲーム</li><li><b>所要時間</b>約2分</li><li><b>こんな人に</b><wbr>診断の<wbr>合間に、<wbr>気軽に<wbr>遊びたい人</li></ul>
-  </a>
-
-  <a href="/work-shiritori.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">🔗 ゲーム</span>
-<span class="game-meta">つながる<wbr>作品を、<wbr>次々と</span>
-</div>
-<h3 class="game-title">つながりしりとり</h3>
-<div class="game-desc">同じ<wbr>監督・脚本家・<wbr>制作会社・声優が<wbr>関わる<wbr>作品へ、<wbr>順番に<wbr>つなぐ<wbr>ゲームです。<wbr>ひとりで<wbr>長く<wbr>続けるか、<wbr>コンピューターと<wbr>交互に、<wbr>つなげなくなった<wbr>ほうが<wbr>負けです。<span class="game-arrow">はじめる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>つながった<wbr>回数と、<wbr>つなぐ<wbr>人・会社</li><li><b>所要時間</b>約3分</li><li><b>こんな<wbr>人に</b>作品どうしの<wbr>つながりを、<wbr>ゲームで<wbr>楽しみたい<wbr>人</li></ul>
-</a>
-<h2 class="games-h2">作品に出会う・点数をつける（20種類）</h2>
-  <p class="games-lead">ブログの<wbr>作品データや<wbr>評価基準を<wbr>使った、<wbr>作品探し・採点・点数データの<wbr>コンテンツです。</p>
-
-  <a href="/hidden-gems-gacha.html" class="game-card">
-    <div class="game-top">
-      <span class="game-badge">🎰 ガチャ企画</span>
-      <span class="game-meta">全135作品から<wbr>ランダム抽選</span>
-    </div>
-    <h3 class="game-title">埋もれた<wbr>名作ガチャ</h3>
-    <div class="game-desc">今日は何を<wbr>観るか<wbr>迷ったら、<wbr>ボタン一つで<wbr>1本ご提案します。<span class="game-arrow"><wbr>ガチャを引く →</span></div>
-      <ul class="game-facts"><li><b>分かること</b><wbr>全135作品の<wbr>中から、<wbr>ランダムに<wbr>選ばれた1本</li><li><b>所要時間</b>ボタンを<wbr>押すだけ</li><li><b>こんな人に</b><wbr>今日観る<wbr>作品が<wbr>決められない<wbr>人や、<wbr>思いがけない<wbr>作品に<wbr>出会いたい人</li></ul>
-  </a>
-
-  <a href="/rating-simulator.html" class="game-card">
-    <div class="game-top">
-      <span class="game-badge">🎚️ 体験型シミュレーター</span>
-      <span class="game-meta">所要時間 約1分</span>
-    </div>
-    <h3 class="game-title">この<wbr>アニメ、<wbr>何点つける？</h3>
-    <div class="game-desc">脚本・作画演出・キャラ・音楽を<wbr>スライダーで<wbr>調整すると、<wbr>ANIMEDB基準で<wbr>S〜Cの<wbr>判定が<wbr>返ってきます。<span class="game-arrow"><wbr>試してみる →</span></div>
-      <ul class="game-facts"><li><b>分かること</b><wbr>脚本・作画演出・キャラ・音楽の<wbr>4項目の<wbr>点数から<wbr>出る、<wbr>S〜Cの判定</li><li><b>所要時間</b>約1分</li><li><b>こんな人に</b><wbr>観終わった<wbr>作品の<wbr>感想を、<wbr>点数で<wbr>整理したい人</li></ul>
-  </a>
-
-  <a href="/score-trend.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">📊 データ企画</span>
-<span class="game-meta">グラフと<wbr>表で<wbr>見る</span>
-</div>
-<h3 class="game-title">管理人スコアの<wbr>傾向</h3>
-<div class="game-desc">ブログに<wbr>載せた<wbr>管理人スコアを<wbr>集めて、<wbr>平均・分布・続編と<wbr>新作の<wbr>差を<wbr>並べました。<span class="game-arrow">見てみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>点数が<wbr>そろった<wbr>作品の<wbr>平均と<wbr>分布、<wbr>続編と<wbr>新作の<wbr>平均、<wbr>点数の<wbr>高い<wbr>作品TOP10</li><li><b>所要時間</b>約2分</li><li><b>こんな<wbr>人に</b>管理人の<wbr>点数の<wbr>付け方の<wbr>傾向を<wbr>知りたい<wbr>人</li></ul>
-</a>
-<a href="/score-history.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">📈 データ企画</span>
-<span class="game-meta">年表と<wbr>棒グラフで<wbr>見る</span>
-</div>
-<h3 class="game-title">管理人スコアの<wbr>履歴</h3>
-<div class="game-desc">更新履歴に<wbr>書かれた<wbr>点数の<wbr>見直しを<wbr>集めて、<wbr>作品ごとの<wbr>動きと<wbr>年表に<wbr>しました。<span class="game-arrow">見てみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>点数を<wbr>見直した<wbr>作品と<wbr>日付、<wbr>上げた<wbr>点数と<wbr>下げた<wbr>点数、<wbr>作品ごとの<wbr>動き</li><li><b>所要時間</b>約2分</li><li><b>こんな<wbr>人に</b>管理人の<wbr>点数が、<wbr>あとから<wbr>どう<wbr>変わったかを<wbr>知りたい<wbr>人</li></ul>
-</a>
-<a href="/costar-map.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">🗺️ データ企画</span>
-<span class="game-meta">声優45人を<wbr>つなぐ<wbr>マップ</span>
-</div>
-<h3 class="game-title">声優の<wbr>共演マップ</h3>
-<div class="game-desc">声優特集の<wbr>45人を、<wbr>同じ<wbr>作品に<wbr>出ているかどうかで<wbr>線で<wbr>つなぎました。<wbr>名前を<wbr>選ぶと、<wbr>共演した<wbr>声優と<wbr>作品が<wbr>分かります。<span class="game-arrow">た<wbr>どってみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>同じ<wbr>作品に<wbr>出ている<wbr>声優と、<wbr>その<wbr>作品、<wbr>役名</li><li><b>所要時間</b>約2分</li><li><b>こんな<wbr>人に</b>声優の<wbr>名前から、<wbr>観たい<wbr>作品を<wbr>探したい<wbr>人</li></ul>
-</a>
-<a href="/anime-filter.html" class="game-card">
+  
+<h2 class="games-h2">メニューから選ぶ</h2>
+<p class="games-lead">36のコンテンツを、3つのメニューに分けています。上のバナーからも、行き来できます。</p>
+<a href="/discover.html" class="game-card">
 <div class="game-top">
 <span class="game-badge">🔍 作品さが<wbr>し</span>
-<span class="game-meta">条件を<wbr>選んで<wbr>絞り込む</span>
+<span class="game-meta">20種類</span>
 </div>
-<h3 class="game-title">作品さが<wbr>しフィルター</h3>
-<div class="game-desc">管理人スコア・配信先・<wbr>掲載記事で、<wbr>点数つきの<wbr>作品を<wbr>絞り込めます。<wbr>「dアニメで<wbr>観られる、<wbr>8.5点以上」のように<wbr>探せます。<span class="game-arrow">探してみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>条件に<wbr>合う<wbr>作品と、<wbr>その<wbr>点数、<wbr>記事に<wbr>載せている<wbr>配信先</li><li><b>所要時間</b>約1分</li><li><b>こんな<wbr>人に</b>今の<wbr>気分や、<wbr>使っている<wbr>配信サービスから、<wbr>観る<wbr>作品を<wbr>決めたい<wbr>人</li></ul>
+<h3 class="game-title">作品さが<wbr>し・採点ツール</h3>
+<div class="game-desc">作品に<wbr>出会う<wbr>ための<wbr>ツールと、<wbr>点数・データを<wbr>見る<wbr>ための<wbr>ツールです。<wbr>ガチャで<wbr>1本選ぶ、<wbr>条件で<wbr>絞り込む、<wbr>年表で<wbr>たどる、<wbr>つながりを<wbr>調べる、と<wbr>いった<wbr>使い方が<wbr>できます。<span class="game-arrow">一覧を<wbr>見る<wbr> →</span></div>
+<ul class="game-facts"><li><b>こんな<wbr>人に</b>観る<wbr>作品を<wbr>探したい<wbr>人、<wbr>点数や<wbr>データを<wbr>見たい<wbr>人</li><li><b>含まれる<wbr>もの</b>埋もれた<wbr>名作ガチャ、<wbr>この<wbr>アニメ、<wbr>何点つける？、<wbr>管理人スコアの<wbr>傾向、<wbr>管理人スコアの<wbr>履歴、<wbr>声優の<wbr>共演マップ、<wbr>作品さが<wbr>しフィルター、<wbr>ほか</li></ul>
 </a>
-<a href="/anime-timeline.html" class="game-card">
+<a href="/quiz-games.html" class="game-card">
 <div class="game-top">
-<span class="game-badge">🗓️ 年表</span>
-<span class="game-meta">放送年ごとに<wbr>並べる</span>
+<span class="game-badge">🎮 クイズ・ゲーム</span>
+<span class="game-meta">10種類</span>
 </div>
-<h3 class="game-title">放送年の<wbr>年表</h3>
-<div class="game-desc">サイトの<wbr>記事で<wbr>紹介した<wbr>作品を、<wbr>放送開始年ごとに<wbr>並べました。<wbr>年代で<wbr>絞り込んで、<wbr>作品から<wbr>記事へ<wbr>移動できます。<span class="game-arrow">年表を<wbr>見る<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>紹介した<wbr>作品の<wbr>放送開始年と、<wbr>載っている<wbr>記事、<wbr>管理人スコア</li><li><b>所要時間</b>約2分</li><li><b>こんな<wbr>人に</b>年代で、<wbr>観る<wbr>作品を<wbr>選びたい<wbr>人</li></ul>
+<h3 class="game-title">クイズ・ミニゲーム</h3>
+<div class="game-desc">アニメの<wbr>知識を<wbr>試すクイズ8種類と、<wbr>ブラウザで<wbr>遊ぶミニゲーム2種類です。<wbr>どれも<wbr>1〜3分ほどで<wbr>遊べます。<span class="game-arrow">一覧を<wbr>見る<wbr> →</span></div>
+<ul class="game-facts"><li><b>こんな<wbr>人に</b>気軽に<wbr>遊びたい<wbr>人、<wbr>知識を<wbr>試したい<wbr>人</li><li><b>含まれる<wbr>もの</b>スタジオランナー、<wbr>つながりしりとり、<wbr>この<wbr>人は<wbr>誰？、<wbr>共演クイズ、<wbr>放送年当て<wbr>クイズ、<wbr>管理人は<wbr>何点？<wbr>クイズ、<wbr>ほか</li></ul>
 </a>
-<a href="/winter2027-calendar.html" class="game-card">
+<a href="/diagnosis.html" class="game-card">
 <div class="game-top">
-<span class="game-badge">📅 放送カレンダー</span>
-<span class="game-meta">初回放送を<wbr>日ごとに<wbr>並べる</span>
+<span class="game-badge">🧭 診断</span>
+<span class="game-meta">6種類</span>
 </div>
-<h3 class="game-title">2027年冬アニメ 初回放送カレンダー</h3>
-<div class="game-desc">おすすめ13選の<wbr>12作品の、<wbr>初回の<wbr>テレビ放送と<wbr>配信の<wbr>開始日を、<wbr>日ごとに<wbr>まとめました。<wbr>作品から、<wbr>記事へ<wbr>移動できます。<span class="game-arrow">カレンダーを<wbr>見る<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>初回放送の<wbr>日付と<wbr>時間、<wbr>放送局、<wbr>先行配信・<wbr>最速配信の<wbr>開始日</li><li><b>所要時間</b>約1分</li><li><b>こんな<wbr>人に</b>冬アニメを、<wbr>いつから<wbr>観られるか<wbr>確かめたい<wbr>人</li></ul>
+<h3 class="game-title">診断</h3>
+<div class="game-desc">質問に<wbr>答えたり、<wbr>作品に<wbr>★を<wbr>つけたりして、<wbr>好みに<wbr>近い<wbr>制作会社・脚本家・監督、<wbr>視聴タイプ、<wbr>管理人との<wbr>一致率が<wbr>分かります。<span class="game-arrow">一覧を<wbr>見る<wbr> →</span></div>
+<ul class="game-facts"><li><b>こんな<wbr>人に</b>自分の<wbr>好みを<wbr>整理したい<wbr>人</li><li><b>含まれる<wbr>もの</b>あなたは<wbr>何派？、<wbr>あなたに<wbr>合う<wbr>制作会社診断、<wbr>あなたに<wbr>合う<wbr>脚本家診断、<wbr>あなたに<wbr>合う<wbr>監督診断、<wbr>あなたの<wbr>アニメ履歴書、<wbr>管理人と<wbr>好みが<wbr>合うか<wbr>診断</li></ul>
 </a>
-<a href="/work-links.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">🕸️ つながり</span>
-<span class="game-meta">作品を<wbr>選んで、<wbr>次々と<wbr>たどる</span>
-</div>
-<h3 class="game-title">作品つながりマップ</h3>
-<div class="game-desc">作品を<wbr>選ぶと、<wbr>同じ<wbr>監督・脚本・<wbr>制作会社・声優が<wbr>関わる、<wbr>ほかの<wbr>作品が<wbr>分かります。<wbr>作品を<wbr>押して、<wbr>次々と<wbr>たどれます。<span class="game-arrow">た<wbr>どってみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>作品に<wbr>関わる<wbr>人・会社と、<wbr>同じ<wbr>人・<wbr>会社で<wbr>つながる<wbr>作品</li><li><b>所要時間</b>約2分</li><li><b>こんな<wbr>人に</b>好きな<wbr>作品の、<wbr>スタッフや<wbr>キャストから、<wbr>次に<wbr>観る<wbr>作品を<wbr>探したい<wbr>人</li></ul>
-</a>
-<a href="/work-path.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">🧭 つながり</span>
-<span class="game-meta">2作品を<wbr>選んで、<wbr>何手か<wbr>数える</span>
-</div>
-<h3 class="game-title">つながり最短ルート</h3>
-<div class="game-desc">好きな<wbr>作品を<wbr>2つ選ぶと、<wbr>同じ<wbr>監督・脚本・<wbr>制作会社・声優を<wbr>たどって、<wbr>最短で<wbr>何手で<wbr>つながるかが<wbr>分かります。<wbr>ルートは、<wbr>共有も<wbr>できます。<span class="game-arrow">ルートを<wbr>探す →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>2作品が<wbr>つながるまでの<wbr>手数と、<wbr>途中の<wbr>作品、<wbr>つなぐ<wbr>人・会社</li><li><b>所要時間</b>約1分</li><li><b>こんな<wbr>人に</b>まったく<wbr>違う<wbr>2作品の、<wbr>意外な<wbr>つながりを<wbr>探したい<wbr>人</li></ul>
-</a>
-<a href="/daily-pick.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">🌟 毎日<wbr>更新</span>
-<span class="game-meta">日付で<wbr>1本が<wbr>決まる</span>
-</div>
-<h3 class="game-title">今日の<wbr>1本</h3>
-<div class="game-desc">隠れた<wbr>名作135作品から、<wbr>毎日<wbr>1作品を<wbr>紹介します。<wbr>日本時間の<wbr>0時に<wbr>切り<wbr>替わり、<wbr>共有ボタンで<wbr>友だちにも<wbr>送れます。<span class="game-arrow">今日の<wbr>1本を<wbr>見る<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>今日の<wbr>1本の<wbr>作品名、<wbr>放送年と<wbr>ジャンル、<wbr>配信先、<wbr>載っている<wbr>記事</li><li><b>所要時間</b>約1分</li><li><b>こんな<wbr>人に</b>何を<wbr>観るか<wbr>迷った<wbr>ときの、<wbr>きっかけが<wbr>ほしい<wbr>人</li></ul>
-</a>
-<a href="/streaming-score.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">📺 配信先別まとめ</span>
-<span class="game-meta">配信先ごとに<wbr>点数を<wbr>並べる</span>
-</div>
-<h3 class="game-title">配信先別 管理人スコアまとめ</h3>
-<div class="game-desc">dアニメ・Amazon・Netflixなどの<wbr>配信先ごとに、<wbr>記事に<wbr>載っている<wbr>管理人スコアを<wbr>まとめました。<wbr>8.5点以上の<wbr>作品が<wbr>分かります。<span class="game-arrow">まとめを<wbr>見る<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>配信先ごとの<wbr>作品数と<wbr>平均点、<wbr>8.5点以上の<wbr>作品と<wbr>載っている<wbr>記事</li><li><b>所要時間</b>約2分</li><li><b>こんな<wbr>人に</b>いま入っている<wbr>配信サービスで、<wbr>点数の<wbr>高い<wbr>作品を<wbr>観たい<wbr>人</li></ul>
-</a>
-<a href="/streaming-pick.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">📺 配信</span>
-<span class="game-meta">観たい<wbr>作品に<wbr>チェックを<wbr>入れる</span>
-</div>
-<h3 class="game-title">配信サービス選び</h3>
-<div class="game-desc">観たい<wbr>作品に<wbr>チェックを<wbr>入れると、<wbr>どの<wbr>配信サービスで<wbr>何作品観られるか、<wbr>いちばん少ない<wbr>組み合わせは<wbr>何かが<wbr>分かります。<wbr>結果は、<wbr>共有も<wbr>できます。<span class="game-arrow">サービスを<wbr>選ぶ<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>サービスごとに<wbr>観られる<wbr>作品数と、<wbr>すべて<wbr>観られる<wbr>最小の<wbr>組み合わせ</li><li><b>所要時間</b>約1分</li><li><b>こんな<wbr>人に</b>どの<wbr>配信サービスに<wbr>入るか、<wbr>迷っている<wbr>人</li></ul>
-</a>
-<a href="/winter2027-list.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">🗓️ 冬アニメ</span>
-<span class="game-meta">選んで、<wbr>カレンダーに<wbr>入れる</span>
-</div>
-<h3 class="game-title">2027年冬アニメ 視聴リスト</h3>
-<div class="game-desc">観たい<wbr>冬アニメを<wbr>選ぶと、<wbr>初回放送の<wbr>日時順の<wbr>リストと、<wbr>スマホや<wbr>パソコンの<wbr>カレンダーに<wbr>取り込める<wbr>ファイルが<wbr>できます。<span class="game-arrow">リストを<wbr>作る<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>初回放送の<wbr>日時と、<wbr>配信の<wbr>開始、<wbr>カレンダー用の<wbr>ファイル<wbr>（.ics）</li><li><b>所要時間</b>約1分</li><li><b>こんな<wbr>人に</b>冬アニメの<wbr>放送日を、<wbr>予定に<wbr>入れておきたい<wbr>人</li></ul>
-</a>
-<a href="/watch-order.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">📚 観る<wbr>順番</span>
-<span class="game-meta">チェックしながら<wbr>進める</span>
-</div>
-<h3 class="game-title">観る<wbr>順番早見表</h3>
-<div class="game-desc">「と<wbr>ある」シリーズ、<wbr>薬屋の<wbr>ひとりごと、<wbr>鋼の<wbr>錬金術師、<wbr>名探偵コナンの、<wbr>観る<wbr>順番を<wbr>1ページに<wbr>まとめました。<wbr>観終わった<wbr>作品に<wbr>チェックを<wbr>入れられます。<span class="game-arrow">順番を<wbr>見る<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>4つの<wbr>シリーズの、<wbr>観る<wbr>順番と、<wbr>放送の<wbr>時期、<wbr>話数</li><li><b>所要時間</b>約2分</li><li><b>こんな<wbr>人に</b>長い<wbr>シリーズを、どの<wbr>順番で<wbr>観ればいいか<wbr>迷っている<wbr>人</li></ul>
-</a>
-<a href="/seiyuu-search.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">🎙️ 声優</span>
-<span class="game-meta">声優を<wbr>選んで、<wbr>出演作を<wbr>絞り込む</span>
-</div>
-<h3 class="game-title">声優から<wbr>作品を<wbr>探す</h3>
-<div class="game-desc">声優を<wbr>選ぶと、<wbr>記事に<wbr>載せている<wbr>出演作が<wbr>出ます。<wbr>放送年や<wbr>役名で<wbr>絞り込め、<wbr>複数の<wbr>声優を<wbr>選んで、<wbr>全員が<wbr>出ている<wbr>作品も<wbr>探せます。<span class="game-arrow">声優を<wbr>選ぶ<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>声優の<wbr>出演作、<wbr>役名、<wbr>放送年、<wbr>ジャンル</li><li><b>所要時間</b>約1分</li><li><b>こんな<wbr>人に</b>好きな<wbr>声優の、<wbr>ほかの<wbr>出演作を<wbr>知りたい<wbr>人</li></ul>
-</a>
-<a href="/review-2026.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">📊 振り返り</span>
-<span class="game-meta">2026年を<wbr>数字で</span>
-</div>
-<h3 class="game-title">2026年の<wbr>振り返り<wbr>（数字で）</h3>
-<div class="game-desc">年表に<wbr>載せている<wbr>2026年の<wbr>作品、<wbr>管理人スコアの<wbr>分布と<wbr>一覧、<wbr>更新履歴の<wbr>月別の<wbr>件数を、<wbr>数字で<wbr>まとめました。<span class="game-arrow">数字を<wbr>見る<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>2026年の<wbr>作品数、<wbr>スコアの<wbr>平均と<wbr>分布、<wbr>サイトの<wbr>更新の<wbr>数</li><li><b>所要時間</b>約2分</li><li><b>こんな<wbr>人に</b>この<wbr>1年を、<wbr>数字で<wbr>ざっと<wbr>振り返りたい<wbr>人</li></ul>
-</a>
-<a href="/work-karte.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">🗂️ 作品カルテ</span>
-<span class="game-meta">47作品を<wbr>1作品ずつ</span>
-</div>
-<h3 class="game-title">作品カルテ<wbr>（点数つき47作品）</h3>
-<div class="game-desc">管理人スコアを<wbr>つけた<wbr>47作品を、<wbr>1作品ずつカルテに<wbr>まとめました。<wbr>放送時期、<wbr>配信先、<wbr>載っている<wbr>記事、<wbr>同じ<wbr>人や<wbr>会社で<wbr>つながる<wbr>作品が<wbr>分かります。<span class="game-arrow">カルテを<wbr>見る<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>スコアの<wbr>順位、<wbr>放送時期、<wbr>配信先、<wbr>つながる<wbr>作品</li><li><b>所要時間</b>約3分</li><li><b>こんな<wbr>人に</b>気に<wbr>なる<wbr>作品を、<wbr>1つずつ<wbr>詳しく<wbr>見たい<wbr>人</li></ul>
-</a>
-<a href="/that-year.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">🕰️ 思い出</span>
-<span class="game-meta">年を<wbr>選ぶだけ</span>
-</div>
-<h3 class="game-title">あの<wbr>年、<wbr>何を<wbr>観てた？</h3>
-<div class="game-desc">年を<wbr>選ぶと、<wbr>その<wbr>年に<wbr>放送された<wbr>アニメ、<wbr>管理人スコア、<wbr>その<wbr>年の<wbr>作品に<wbr>出ている<wbr>声優が<wbr>分かります。<wbr>生まれ年から、<wbr>10歳・15歳・20歳の<wbr>ころの<wbr>年にも<wbr>飛べます。<span class="game-arrow">年を<wbr>選んで<wbr>みる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>その<wbr>年の<wbr>作品、<wbr>スコア、<wbr>出ている<wbr>声優</li><li><b>所要時間</b>約3分</li><li><b>こんな<wbr>人に</b>昔観た<wbr>アニメを<wbr>思い出したい<wbr>人</li></ul>
-</a>
-<a href="/winter2027-ep1.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">📋 冬アニメ</span>
-<span class="game-meta">第1話を<wbr>観たら<wbr>押す</span>
-</div>
-<h3 class="game-title">2027年冬アニメ 第1話チェックシート</h3>
-<div class="game-desc">冬アニメ12作品に<wbr>ついて、<wbr>第1話を<wbr>観た<wbr>あとに<wbr>「続ける<wbr>・保留・切る」を<wbr>記録します。<wbr>初回の<wbr>放送日時の<wbr>順に<wbr>並び、<wbr>結果は<wbr>共有や<wbr>コピーが<wbr>できます。<span class="game-arrow">チェックしてみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>続ける<wbr>・保留・切るの<wbr>数、<wbr>放送前スコアとの<wbr>関係</li><li><b>所要時間</b>1作品ごとに<wbr>数秒</li><li><b>こんな<wbr>人に</b>冬アニメを、<wbr>どれから<wbr>観続けるか<wbr>決めたい<wbr>人</li></ul>
-</a>
-<h2 class="games-h2">クイズ<wbr>（8種類）</h2>
-  <p class="games-lead">名前や<wbr>代表作、<wbr>共演、<wbr>放送年、<wbr>点数を<wbr>当てる<wbr>クイズです。<wbr>毎日<wbr>3問に<wbr>挑戦する<wbr>クイズも<wbr>あります。</p>
-
-  <a href="/who-is-this.html" class="game-card">
-    <div class="game-top">
-      <span class="game-badge">❓ クイズ企画</span>
-      <span class="game-meta">全10問・名鑑の<wbr>うち48件から出題</span>
-    </div>
-    <h3 class="game-title">この人は誰？</h3>
-    <div class="game-desc">代表作の<wbr>ヒントだけで、<wbr>声優・脚本家・監督・<wbr>制作会社・アーティストを<wbr>当てる<wbr>4択クイズです。<span class="game-arrow"><wbr>挑戦してみる →</span></div>
-      <ul class="game-facts"><li><b>分かること</b><wbr>声優・脚本家・監督・<wbr>制作会社・アーティストの<wbr>名前を、<wbr>代表作の<wbr>ヒントから<wbr>当てる<wbr>クイズ</li><li><b>所要時間</b>全10問<wbr>（目安は2〜3分）</li><li><b>こんな人に</b><wbr>名鑑に<wbr>載っている<wbr>人物の<wbr>名前と<wbr>代表作を、<wbr>遊びながら<wbr>覚えたい人</li></ul>
-  </a>
-
-  
-  <a href="/costar-quiz.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">❓ クイズ企画</span>
-<span class="game-meta">全10問・共演87組から<wbr>出題</span>
-</div>
-<h3 class="game-title">共演クイズ</h3>
-<div class="game-desc">2人の<wbr>声優の<wbr>名前を<wbr>見て、<wbr>どちらも<wbr>出演している<wbr>作品を<wbr>当てる<wbr>4択クイズです。<wbr>答えは、<wbr>声優の<wbr>記事に<wbr>載せている<wbr>共演の<wbr>情報にもと<wbr>づきます。<span class="game-arrow">挑戦してみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>2人の<wbr>声優が<wbr>共演している<wbr>作品と、<wbr>それぞれの<wbr>役名</li><li><b>所要時間</b>全10問<wbr>（目安は<wbr>約2分）</li><li><b>こんな<wbr>人に</b>声優の<wbr>共演関係を、<wbr>遊びながら<wbr>覚えたい<wbr>人</li></ul>
-</a>
-<a href="/year-quiz.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">❓ クイズ企画</span>
-<span class="game-meta">全10問・年表の<wbr>289作品から<wbr>出題</span>
-</div>
-<h3 class="game-title">放送年当て<wbr>クイズ</h3>
-<div class="game-desc">アニメの<wbr>作品名を<wbr>見て、<wbr>放送・<wbr>公開が<wbr>始まった<wbr>年を<wbr>当てる<wbr>4択クイズです。<wbr>答えは、<wbr>放送年の<wbr>年表に<wbr>載せている<wbr>年にもと<wbr>づきます。<span class="game-arrow">挑戦してみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>作品の<wbr>放送・<wbr>公開が<wbr>始まった<wbr>年と、<wbr>載っている<wbr>記事</li><li><b>所要時間</b>全10問<wbr>（目安は<wbr>約2分）</li><li><b>こんな<wbr>人に</b>観てきた<wbr>アニメを、<wbr>年代で<wbr>振り返りたい<wbr>人</li></ul>
-</a>
-<a href="/score-quiz.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">❓ クイズ企画</span>
-<span class="game-meta">全10問・<wbr>点数つき47作品から<wbr>出題</span>
-</div>
-<h3 class="game-title">管理人は<wbr>何点？<wbr>クイズ</h3>
-<div class="game-desc">アニメの<wbr>作品名を<wbr>見て、<wbr>ANIMEDB管理人が<wbr>付けた<wbr>点数を<wbr>予想する<wbr>クイズです。<wbr>点数が<wbr>近いほど<wbr>高得点で、<wbr>満点は<wbr>30点です。<span class="game-arrow">予想してみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>管理人の<wbr>点数の<wbr>傾向と、<wbr>予想との<wbr>差、<wbr>載っている<wbr>記事</li><li><b>所要時間</b>全10問<wbr>（目安は<wbr>約3分）</li><li><b>こんな<wbr>人に</b>管理人の<wbr>好みを、<wbr>遊びながらつかみたい<wbr>人</li></ul>
-</a>
-<a href="/daily-challenge.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">🌅 毎日<wbr>更新</span>
-<span class="game-meta">毎日<wbr>3問・みんな<wbr>同じ<wbr>問題</span>
-</div>
-<h3 class="game-title">今日の<wbr>チャレンジ</h3>
-<div class="game-desc">毎日、<wbr>全員が<wbr>同じ<wbr>3問<wbr>（声優の<wbr>共演・放送年・管理人の<wbr>点数）に<wbr>挑戦します。<wbr>結果は、<wbr>絵文字で<wbr>共有できます。<span class="game-arrow">挑戦してみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>今日の<wbr>3問の<wbr>正解と、<wbr>結果<wbr>（🟩🟨🟥の<wbr>3マス）</li><li><b>所要時間</b>約1分</li><li><b>こんな<wbr>人に</b>毎日、<wbr>短い<wbr>時間で、<wbr>クイズに<wbr>挑戦したい<wbr>人</li></ul>
-</a>
-<a href="/common-quiz.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">❓ クイズ</span>
-<span class="game-meta">全10問・4択</span>
-</div>
-<h3 class="game-title">共通点当て<wbr>クイズ</h3>
-<div class="game-desc">2つの<wbr>アニメに、<wbr>共通して<wbr>関わっている<wbr>声優・監督・脚本家・<wbr>制作会社を、<wbr>4択で<wbr>当てます。<wbr>結果は、<wbr>共有できます。<span class="game-arrow">挑戦してみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>2作品に<wbr>共通する<wbr>人・会社と、<wbr>正解の<wbr>数</li><li><b>所要時間</b>約3分</li><li><b>こんな<wbr>人に</b>スタッフや<wbr>キャストに<wbr>くわしい<wbr>人、<wbr>つながりを<wbr>知りたい<wbr>人</li></ul>
-</a>
-<a href="/role-quiz.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">❓ クイズ</span>
-<span class="game-meta">全10問・4択</span>
-</div>
-<h3 class="game-title">この<wbr>役の<wbr>声優は<wbr>誰？<wbr>クイズ</h3>
-<div class="game-desc">アニメの<wbr>役名と<wbr>作品名を<wbr>見て、<wbr>その<wbr>役を<wbr>演じている<wbr>声優を、<wbr>4択で<wbr>当てます。<wbr>答え合わせでは、<wbr>声優の<wbr>記事への<wbr>リンクも<wbr>出ます。<span class="game-arrow">挑戦してみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>役と<wbr>声優の<wbr>結び<wbr>つき、<wbr>正解の<wbr>数</li><li><b>所要時間</b>約3分</li><li><b>こんな<wbr>人に</b>声優に<wbr>くわしい<wbr>人、<wbr>キャラの<wbr>声を<wbr>当てたい<wbr>人</li></ul>
-</a>
-<a href="/term-quiz.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">❓ クイズ</span>
-<span class="game-meta">全10問・4択</span>
-</div>
-<h3 class="game-title">アニメ用語クイズ</h3>
-<div class="game-desc">用語集に<wbr>載せている<wbr>23語から、<wbr>用語の<wbr>意味を<wbr>4択で<wbr>当てます。<wbr>「説明から<wbr>用語」と<wbr>「用語から<wbr>説明」の<wbr>2種類が<wbr>出ます。<wbr>答え合わせでは、<wbr>例文や<wbr>用語集への<wbr>リンクも<wbr>出ます。<span class="game-arrow">挑戦してみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>アニメ用語の<wbr>意味、<wbr>正解の<wbr>数</li><li><b>所要時間</b>約3分</li><li><b>こんな<wbr>人に</b>用語集を、<wbr>クイズで<wbr>覚えたい<wbr>人</li></ul>
-</a>
-<h2 class="games-h2">診断<wbr>（6種類）</h2>
-  <p class="games-lead">好みに<wbr>近い<wbr>視聴タイプや、<wbr>制作会社・脚本家・監督が<wbr>分かる<wbr>診断です。<wbr>5〜7問の<wbr>選択式が<wbr>中心です。</p>
-
-  <a href="/viewer-type.html" class="game-card">
-    <div class="game-top">
-      <span class="game-badge">🧭 視聴傾向診断</span>
-      <span class="game-meta">所要時間 約1分</span>
-    </div>
-    <h3 class="game-title">あなたは何派？</h3>
-    <div class="game-desc">脚本派・演出派・キャラ萌え派・考察派・雰囲気派です。<wbr>あなたの<wbr>視聴タイプを<wbr>診断します。<span class="game-arrow"><wbr>診断してみる →</span></div>
-      <ul class="game-facts"><li><b>分かること</b><wbr>脚本派・演出派・キャラ萌え派・考察派・雰囲気派の<wbr>5タイプの<wbr>うち、一番近いもの</li><li><b>所要時間</b>5問・約1分</li><li><b>こんな人に</b><wbr>自分が<wbr>アニメの<wbr>どこに<wbr>惹かれているのか、<wbr>整理してみたい人</li></ul>
-  </a>
-
-  <a href="/studio-diagnosis.html" class="game-card">
-    <div class="game-top">
-      <span class="game-badge">🎯 診断コンテンツ</span>
-      <span class="game-meta">所要時間 約1分</span>
-    </div>
-    <h3 class="game-title">あなたに合う<wbr>制作会社診断</h3>
-    <div class="game-desc">5つの<wbr>質問に<wbr>答えるだけで、<wbr>あなたの<wbr>"好き"に近い<wbr>制作会社が<wbr>分かります。<wbr>全16社の<wbr>中から<wbr>診断します。<span class="game-arrow"><wbr>診断してみる →</span></div>
-      <ul class="game-facts"><li><b>分かること</b><wbr>全16社の<wbr>中から、<wbr>好みに近い<wbr>制作会社</li><li><b>所要時間</b>5問・約1分</li><li><b>こんな人に</b><wbr>好きな<wbr>作品の<wbr>共通点を、<wbr>作った<wbr>会社という<wbr>切り口で<wbr>探したい人</li></ul>
-  </a>
-
-  <a href="/scriptwriter-diagnosis.html" class="game-card">
-    <div class="game-top">
-      <span class="game-badge">✍️ 診断コンテンツ</span>
-      <span class="game-meta">所要時間 約1分</span>
-    </div>
-    <h3 class="game-title">あなたに合う<wbr>脚本家診断</h3>
-    <div class="game-desc">5つの<wbr>質問に<wbr>答えるだけで、<wbr>あなたの<wbr>"好き"に近い<wbr>脚本家が<wbr>分かります。<span class="game-arrow"><wbr>診断してみる →</span></div>
-      <ul class="game-facts"><li><b>分かること</b><wbr>6名の<wbr>脚本家の<wbr>うち、<wbr>好みに近い人</li><li><b>所要時間</b>5問・約1分</li><li><b>こんな人に</b><wbr>物語の<wbr>書き手に<wbr>注目して、<wbr>作品を<wbr>選んでみたい人</li></ul>
-  </a>
-
-  <a href="/director-diagnosis.html" class="game-card">
-    <div class="game-top">
-      <span class="game-badge">🎬 診断コンテンツ</span>
-      <span class="game-meta">所要時間 約1〜2分</span>
-    </div>
-    <h3 class="game-title">あなたに合う<wbr>監督診断</h3>
-    <div class="game-desc">7つの<wbr>質問に<wbr>答えるだけで、<wbr>あなたの<wbr>"好き"に近い<wbr>監督が<wbr>分かります。<span class="game-arrow"><wbr>診断してみる →</span></div>
-      <ul class="game-facts"><li><b>分かること</b><wbr>8人の<wbr>監督の<wbr>うち、<wbr>好みに近い人</li><li><b>所要時間</b>7問・約1〜2分</li><li><b>こんな人に</b><wbr>映像の<wbr>見せ方や<wbr>演出の<wbr>好みから、<wbr>作品を<wbr>探したい人</li></ul>
-  </a>
-
-  <a href="/anime-profile.html" class="game-card">
-    <div class="game-top">
-      <span class="game-badge">📋 履歴書診断</span>
-      <span class="game-meta">画像で<wbr>保存・シェア可能</span>
-    </div>
-    <h3 class="game-title">あなたの<wbr>アニメ履歴書</h3>
-    <div class="game-desc">6つの<wbr>質問から、<wbr>あなたの<wbr>視聴者タイプを<wbr>ステータスカードにして<wbr>生成します。<span class="game-arrow"><wbr>作成してみる →</span></div>
-      <ul class="game-facts"><li><b>分かること</b><wbr>経験値・視聴の<wbr>幅・涙腺・こだわり・継続力の<wbr>5ステータスを<wbr>まとめた<wbr>カード<wbr>（画像で保存できます）</li><li><b>所要時間</b>6問・約1分</li><li><b>こんな人に</b><wbr>自分の<wbr>視聴スタイルを<wbr>カードに<wbr>して、<wbr>見せたい人</li></ul>
-  </a>
-
-  <a href="/taste-match.html" class="game-card">
-<div class="game-top">
-<span class="game-badge">🤝 診断</span>
-<span class="game-meta">観た<wbr>作品に<wbr>★を<wbr>つける</span>
-</div>
-<h3 class="game-title">管理人と<wbr>好みが<wbr>合うか<wbr>診断</h3>
-<div class="game-desc">観た<wbr>ことの<wbr>ある<wbr>作品に<wbr>★を<wbr>つけると、<wbr>管理人スコアと、<wbr>どれくらい<wbr>好みが<wbr>合うかが<wbr>分かります。<wbr>点数つき47作品から<wbr>選べます。<wbr>入力は、<wbr>どこにも<wbr>送られません。<span class="game-arrow">診断してみる<wbr> →</span></div>
-<ul class="game-facts"><li><b>分かる<wbr>こと</b>管理人との<wbr>一致率、<wbr>意見が<wbr>分かれた<wbr>作品</li><li><b>所要時間</b>約3分<wbr>（5作品以上に<wbr>★）</li><li><b>こんな<wbr>人に</b>管理人の<wbr>スコアを、<wbr>どれくらい<wbr>参考に<wbr>できるか<wbr>知りたい<wbr>人</li></ul>
-</a>
-<p style="color:var(--text-muted);font-size:0.85rem;line-height:1.8;margin-top:12px;">
-    いずれの<wbr>診断・ガチャも、<wbr>ANIMEDBが<wbr>ブログで<wbr>積み重ねてきた<wbr>レビューや<wbr>作品データを<wbr>もとに、<wbr>管理人が<wbr>独自の<wbr>基準で<wbr>質問内容や<wbr>判定ロジックを<wbr>作成しています。<wbr>診断結果から気に<wbr>なった<wbr>作品が<wbr>あれば、<wbr>各ページ内の<wbr>リンクから関連<wbr>記事も<wbr>あわせて<wbr>ご覧ください。
-  </p>
-
-  <p style="color:var(--text-muted);font-size:0.85rem;line-height:1.8;margin-top:12px;">
-    診断は、<wbr>遊び心で<wbr>作りました。<wbr>ミニゲームは、<wbr>管理人が<wbr>小島秀夫さんの<wbr>作品が<wbr>好きなので、その<wbr>要素を<wbr>取り入れています。<wbr>また、<wbr>リスナーとして<wbr>名前を<wbr>読まれた<wbr>ラジオで、<wbr>「ツクイさん、<wbr>ゲームを<wbr>創ってください！」と<wbr>言われた<wbr>ことも、<wbr>作った<wbr>きっかけです<wbr>（<a href="https://www.youtube.com/watch?v=bRQeB2a-RSs&amp;list=PLdDrTl31O6BMRjwfWj88XGwTwXFVElG5w&amp;index=20" target="_blank" rel="noopener" style="color:var(--text-main);text-decoration:underline;">TBSラジオの<wbr>小島秀夫さんの番組<wbr>（公式TBS Podcast）</a>の<wbr>回です。<wbr>18分49秒ごろから<wbr>小島秀夫さんが<wbr>話しています。<wbr>21分47秒ごろに、その<wbr>言葉が<wbr>あります）。この<wbr>サイトを<wbr>ヒントにした<wbr>ゲームを作る<wbr>構想も<wbr>ありますが、まだ<wbr>アイデアの<wbr>段階です。
-  </p>
+<p style="color:var(--text-muted);font-size:0.85rem;line-height:1.8;margin-top:12px;">各メニューの<wbr>ページに、<wbr>診断・ガチャ・ミニゲームなどの<wbr>一覧と、<wbr>くわしい<wbr>説明が<wbr>あります。</p>
 </main>
 
 <footer>
@@ -496,5 +178,10 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
   <p class="copyright">© 2026 ANIMEDB. All rights reserved.</p>
 </footer>
 
+<script>
+(function(){var n=document.querySelector('header .nav-links');if(!n)return;function u(){n.classList.toggle('more',n.scrollLeft+n.clientWidth<n.scrollWidth-4);}
+var a=n.querySelector('.active');if(a){var d=a.getBoundingClientRect().left-n.getBoundingClientRect().left+n.scrollLeft;n.scrollLeft=Math.max(0,d-(n.clientWidth-a.offsetWidth)/2);}
+u();n.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);})();
+</script>
 </body>
 </html>

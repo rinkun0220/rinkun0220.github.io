@@ -100,6 +100,8 @@ footer { background: var(--bg-darker); border-top: 1px solid var(--border-color)
 /* 日本語の改行を自然にする設定（ゲーム画面のレイアウトを崩さないよう、説明文の段落だけに適用） */
 p,li{line-break:strict;overflow-wrap:anywhere;text-wrap:pretty}
 p:has(> wbr),li:has(> wbr){word-break:keep-all}
+.nav-links.more{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+@media(max-width:560px){header{gap:8px}header .nav-icon{display:none}header .nav-item{padding:6px 9px;font-size:.78rem}}
 </style>
 </head>
 <body>
@@ -108,7 +110,7 @@ p:has(> wbr),li:has(> wbr){word-break:keep-all}
   <a href="/" class="logo"><span class="logo-a">ANIME</span><span class="logo-db">DB</span></a>
   <div class="nav-links">
     <a href="/" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🏠</span> ホーム</a>
-    <a href="/games.html" class="nav-item active" style="text-decoration:none;"><span class="nav-icon">🎮</span> 診断・ガチャなど・ゲームも？</a>
+    <a href="/quiz-games.html" class="nav-item active" style="text-decoration:none;"><span class="nav-icon">🎮</span> クイズ・ゲーム</a>
   </div>
 </header>
 
@@ -890,5 +892,10 @@ document.addEventListener('keydown', (e) => {
 });
 </script>
 
+<script>
+(function(){var n=document.querySelector('header .nav-links');if(!n)return;function u(){n.classList.toggle('more',n.scrollLeft+n.clientWidth<n.scrollWidth-4);}
+var a=n.querySelector('.active');if(a){var d=a.getBoundingClientRect().left-n.getBoundingClientRect().left+n.scrollLeft;n.scrollLeft=Math.max(0,d-(n.clientWidth-a.offsetWidth)/2);}
+u();n.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);})();
+</script>
 </body>
 </html>

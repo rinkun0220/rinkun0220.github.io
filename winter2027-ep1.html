@@ -166,6 +166,8 @@ main.wide{max-width:820px}
 .ep-tag{display:inline-block;font-size:.7rem;font-weight:700;border-radius:999px;padding:1px 8px;margin-left:6px;border:1px solid var(--border-color);color:var(--text-muted)}
 .ep-big{font-size:1.1rem;font-weight:800;color:var(--text-main);margin:6px 0;line-height:1.9}
 .ep-pre{font-size:.84rem;line-height:1.9;color:var(--text-main)}
+.nav-links.more{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+@media(max-width:560px){header{gap:8px}header .nav-icon{display:none}header .nav-item{padding:6px 9px;font-size:.78rem}}
 </style>
 </head>
 <body>
@@ -177,7 +179,9 @@ main.wide{max-width:820px}
     <a href="/blog/" class="nav-item" style="text-decoration:none;"><span class="nav-icon">📝</span> ブログ</a>
     <a href="/glossary.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">📖</span> 用語集</a>
     <a href="/directory.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🗂️</span> 名鑑</a>
-    <a href="/games.html" class="nav-item active" style="text-decoration:none;"><span class="nav-icon">🎮</span> 診断・ガチャなど・ゲームも？</a>
+    <a href="/discover.html" class="nav-item active" style="text-decoration:none;"><span class="nav-icon">🔍</span> 作品さがし</a>
+<a href="/quiz-games.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🎮</span> クイズ・ゲーム</a>
+<a href="/diagnosis.html" class="nav-item" style="text-decoration:none;"><span class="nav-icon">🧭</span> 診断</a>
   </div>
 </header>
 
@@ -261,6 +265,11 @@ document.getElementById('epList').addEventListener('click',function(e){var b=e.t
 window.__ep={V:V,W:W,res:res};
 draw();
 })();
+</script>
+<script>
+(function(){var n=document.querySelector('header .nav-links');if(!n)return;function u(){n.classList.toggle('more',n.scrollLeft+n.clientWidth<n.scrollWidth-4);}
+var a=n.querySelector('.active');if(a){var d=a.getBoundingClientRect().left-n.getBoundingClientRect().left+n.scrollLeft;n.scrollLeft=Math.max(0,d-(n.clientWidth-a.offsetWidth)/2);}
+u();n.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);})();
 </script>
 </body>
 </html>
