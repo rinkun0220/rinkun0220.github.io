@@ -184,7 +184,6 @@ main.wide{max-width:820px}
       <div class="share-title">この<wbr>1本を<wbr>共有する</div>
       <div class="share-btns">
         <a class="share-btn" id="shareX" target="_blank" rel="noopener noreferrer" href="#">Xで<wbr>共有</a>
-        <a class="share-btn" id="shareLine" target="_blank" rel="noopener noreferrer" href="#">LINEで<wbr>送る</a>
         <button type="button" class="share-btn" id="shareCopy">文と<wbr>リンクを<wbr>コピー</button>
         <button type="button" class="share-btn" id="shareNative" hidden>共有メニュー</button>
       </div>
@@ -270,7 +269,6 @@ function render(n){
   url='https://anime-db.jp/daily-pick.html?d='+toStr(n);
   shareData={title:'今日の1本｜ANIMEDB',text:text,url:url};
   document.getElementById('shareX').href='https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url);
-  document.getElementById('shareLine').href='https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text);
   document.getElementById('shareStatus').textContent='';
   try{history.replaceState(null,'',isToday?location.pathname:'?d='+toStr(n));}catch(e){}
 }

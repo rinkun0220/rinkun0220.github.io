@@ -271,7 +271,7 @@ function draw(){
  var grid='';for(var r=0;r<3;r++){for(var c2=0;c2<3;c2++)grid+=on[r*3+c2]?'🟥':'⬜';grid+=r<2?'\n':'';}
  var url=location.origin+location.pathname+'?c='+card.join('.');
  var text='「観たことあるビンゴ」で'+ln.length+'ビンゴ（9作品中'+n+'作品）！\n'+grid+'\n#ANIMEDB';
- sh.innerHTML='<div class="share-box"><div class="share-title">この結果を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text)+'">LINEで送る</a></div><p class="share-note">共有されるのは、この文とリンクだけです。ボタンを押すまで、何も送られません。</p></div>';
+ sh.innerHTML='<div class="share-box"><div class="share-title">この結果を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a></div><p class="share-note">共有されるのは、この文とリンクだけです。ボタンを押すまで、何も送られません。</p></div>';
 }
 g.addEventListener('click',function(e){var b=e.target.closest('.bg-c');if(!b)return;var i=+b.getAttribute('data-i');on[i]=!on[i];draw();});
 document.getElementById('bgNew').addEventListener('click',function(){card=fresh();on=[];if(history.replaceState)history.replaceState(null,'',location.pathname);draw();});

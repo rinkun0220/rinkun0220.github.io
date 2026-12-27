@@ -263,7 +263,7 @@ function draw(){
   var h='<h2>2. つないだ作品</h2><p class="sh-big">'+(st.chain.length-1)+'回つながっています</p>'+st.chain.map(line).join('');
   if(st.over){var res=st.mode==='solo'?(st.chain.length-1)+'回、つながりました。':(st.loser==='cpu'?'コンピューターが、つなげなくなりました。あなたの勝ちです！':st.loser==='you'?'あなたが、つなげなくなりました。コンピューターの勝ちです。':'途中で終わりました。');
     var text='アニメのつながりしりとりで、'+(st.chain.length-1)+'回つながりました。'+(st.mode==='cpu'?(st.loser==='cpu'?'コンピューターに勝ちました！':st.loser==='you'?'コンピューターに負けました。':''):'')+' #ANIMEDB',url=location.origin+location.pathname;
-    h+='<p class="sh-big">'+esc(res)+'</p><div class="share-box"><div class="share-title">この結果を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text)+'">LINEで送る</a></div><p class="share-note">共有されるのは、つながった回数と、勝ち負けだけです。ボタンを押すまで、何も送られません。</p></div>';
+    h+='<p class="sh-big">'+esc(res)+'</p><div class="share-box"><div class="share-title">この結果を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a></div><p class="share-note">共有されるのは、つながった回数と、勝ち負けだけです。ボタンを押すまで、何も送られません。</p></div>';
     pk.hidden=true;}
   else pk.hidden=false;
   b.innerHTML=h;if(!st.over)cands();

@@ -239,7 +239,7 @@ function show(y){
  if(c&&c.length){c.forEach(function(w){h+='<div class="ty-row"><span class="ty-t">'+esc(w[0])+'</span><div class="ty-m">'+w[1].map(function(p){return '<a href="'+esc(p[2])+'">'+esc(p[0])+'</a>（'+esc(p[1])+'）';}).join('　')+'</div></div>';});}
  else h+='<p class="ty-m">この年の作品で、声優の記事に出演作として載せている作品は、ありません。</p>';
  var text=y+'年のアニメ：ANIMEDBの年表に、'+rows.length+'作品が載っています。 #ANIMEDB',url=location.origin+location.pathname+'?y='+y;
- h+='<div class="share-box"><div class="share-title">この年を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text)+'">LINEで送る</a></div><p class="share-note">共有されるのは、この文とリンクだけです。ボタンを押すまで、何も送られません。</p></div>';
+ h+='<div class="share-box"><div class="share-title">この年を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a></div><p class="share-note">共有されるのは、この文とリンクだけです。ボタンを押すまで、何も送られません。</p></div>';
  out.innerHTML=h;
 }
 sel.addEventListener('change',function(){show(+sel.value);});

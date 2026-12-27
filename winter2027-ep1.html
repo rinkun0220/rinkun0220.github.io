@@ -255,7 +255,7 @@ function res(){
  var lines=W.map(function(x,i){return {x:x,v:V[i]||'none'};}).filter(function(o){return o.v!=='none';}).map(function(o){return EM[o.v]+' '+o.x.t+'：'+LAB[o.v];});
  var text='2027年冬アニメ 第1話チェック：'+EM.go+'続ける'+c.go+'　'+EM.hold+'保留'+c.hold+'　'+EM.cut+'切る'+c.cut+'（'+seen+'作品を観ました） #ANIMEDB',url=location.origin+location.pathname,copyText='2027年冬アニメ 第1話チェック（ANIMEDB）\n'+lines.join('\n')+'\n'+url;
  h+='<div class="wl-chips"><button type="button" class="wl-btn act" id="epCopy">結果をコピー（作品ごと）</button></div><p class="stat-note" id="epCopyMsg" aria-live="polite"></p>';
- h+='<div class="share-box"><div class="share-title">この結果を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text)+'">LINEで送る</a></div><p class="share-note">共有されるのは、この文とリンクだけです（作品ごとの内容は、コピーしたときだけ、含まれます）。</p></div>';
+ h+='<div class="share-box"><div class="share-title">この結果を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a></div><p class="share-note">共有されるのは、この文とリンクだけです（作品ごとの内容は、コピーしたときだけ、含まれます）。</p></div>';
  box.innerHTML=h;
  document.getElementById('epCopy').addEventListener('click',function(){var m=document.getElementById('epCopyMsg');
   function ok(){m.textContent='コピーしました。';}function ng(){m.textContent='コピーできませんでした。お手数ですが、結果を、手で選んでコピーしてください。';}
