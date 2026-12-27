@@ -268,13 +268,12 @@ function finish(){
   var url='https://anime-db.jp/score-quiz.html',text='管理人は何点？クイズ、'+MAXP+'点中'+total+'点でした！（'+t[0]+'） #ANIMEDB';
   var h='<h2>結果</h2><p class="cq-big">'+total+' / '+MAXP+'</p><p class="cq-rank">'+esc(t[0])+'</p><p class="stat-note">'+esc(t[1])+'</p>';
   h+='<ul class="cq-rev">'+log.map(function(l,i){return '<li>'+(l.p>=2?'⭕':l.p===1?'△':'❌')+' 第'+(i+1)+'問：'+esc(l.q[0])+' → 管理人 <b>'+l.q[1].toFixed(1)+'点</b>（あなた '+l.g.toFixed(1)+'点・+'+l.p+'点）</li>';}).join('')+'</ul>';
-  h+='<div class="share-box"><div class="share-title">この結果を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a><button type="button" class="share-btn" id="cqCopy">文とリンクをコピー</button><button type="button" class="share-btn" id="cqNat" hidden>共有メニュー</button></div><p class="share-status" id="cqSt" role="status" aria-live="polite"></p><p class="share-note">共有されるのは、得点とランクです。ボタンを押すまで、何も送られません。</p></div>';
+  h+='<div class="share-box"><div class="share-title">この結果を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a></div><p class="share-status" id="cqSt" role="status" aria-live="polite"></p><p class="share-note">共有されるのは、得点とランクです。ボタンを押すまで、何も送られません。</p></div>';
   h+='<p style="margin-top:14px"><button type="button" class="cq-btn" id="cqAgain">もう一度あそぶ</button> <a class="cq-btn sub" style="text-decoration:none;display:inline-block" href="/score-trend.html">点数の傾向を見る</a></p>';
   elE.innerHTML=h;
   var msg=function(m){document.getElementById('cqSt').textContent=m;};
-  document.getElementById('cqCopy').addEventListener('click',function(){var tx=text+'\n'+url;function fb(){var ta=document.createElement('textarea');ta.value=tx;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);msg(ok?'コピーしました。':'コピーできませんでした。');}
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(tx).then(function(){msg('コピーしました。');},fb);}else{fb();}});
-  if(navigator.share){var nb=document.getElementById('cqNat');nb.hidden=false;nb.addEventListener('click',function(){navigator.share({title:'管理人は何点？クイズ｜ANIMEDB',text:text,url:url}).catch(function(){});});}
+  
+  
   document.getElementById('cqAgain').addEventListener('click',start);
   elE.scrollIntoView({behavior:'smooth',block:'start'});
 }

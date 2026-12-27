@@ -270,12 +270,11 @@ function render(){
   var only=sel.filter(function(i){return R[i][2].length===1;});
   if(only.length)h+='<p class="sp-miss">配信先が1つだけの作品：'+only.map(function(i){return esc(R[i][0])+'（'+esc(S[R[i][2][0]])+'）';}).join('、')+'</p>';
   var text='観たいアニメ'+sel.length+'作品は、配信サービス'+mn+'つで全部観られます（'+names(mins[0])+'）。 #ANIMEDB',url=location.origin+location.pathname;
-  h+='<div class="share-box"><div class="share-title">この結果を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a><button type="button" class="share-btn" id="spCopy">文とリンクをコピー</button><button type="button" class="share-btn" id="spNat" hidden>共有メニュー</button></div><p class="share-status" id="spSt" role="status" aria-live="polite"></p><p class="share-note">共有されるのは、作品の数と、配信サービスの名前だけです。ボタンを押すまで、何も送られません。</p></div>';
+  h+='<div class="share-box"><div class="share-title">この結果を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a></div><p class="share-status" id="spSt" role="status" aria-live="polite"></p><p class="share-note">共有されるのは、作品の数と、配信サービスの名前だけです。ボタンを押すまで、何も送られません。</p></div>';
   res.innerHTML=h;
   var msg=function(m){document.getElementById('spSt').textContent=m;};
-  document.getElementById('spCopy').addEventListener('click',function(){var tx=text+'\n'+url;function fb(){var ta=document.createElement('textarea');ta.value=tx;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);msg(ok?'コピーしました。':'コピーできませんでした。');}
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(tx).then(function(){msg('コピーしました。');},fb);}else{fb();}});
-  if(navigator.share){var nb=document.getElementById('spNat');nb.hidden=false;nb.addEventListener('click',function(){navigator.share({title:'配信サービス選び｜ANIMEDB',text:text,url:url}).catch(function(){});});}
+  
+  
 }
 boxes.forEach(function(b){b.addEventListener('change',render);});
 document.getElementById('spq').addEventListener('input',function(){var v=norm(this.value);boxes.forEach(function(b){b.closest('li').style.display=(!v||norm(R[+b.getAttribute('data-i')][0]).indexOf(v)>=0)?'':'none';});});

@@ -291,12 +291,11 @@ function finish(){
   elP.hidden=true;elE.hidden=false;var g=marks.join(''),gr=marks.filter(function(m){return m==='🟩';}).length;
   var url='https://anime-db.jp/daily-challenge.html?d='+toStr(dn),text='ANIMEDB 今日のチャレンジ '+jp(toStr(dn))+'\n'+g+'\n#ANIMEDB';
   var h='<h2>結果</h2><p class="dc-grid" aria-label="結果">'+g+'</p><p class="stat-note" style="text-align:center">🟩が'+gr+'個でした。</p>';
-  h+='<div class="share-box"><div class="share-title">この結果を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a><button type="button" class="share-btn" id="cqCopy">文とリンクをコピー</button><button type="button" class="share-btn" id="cqNat" hidden>共有メニュー</button></div><p class="share-status" id="cqSt" role="status" aria-live="polite"></p><p class="share-note">共有されるのは、日付と3マスの結果です。ボタンを押すまで、何も送られません。</p></div>';
+  h+='<div class="share-box"><div class="share-title">この結果を共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a></div><p class="share-status" id="cqSt" role="status" aria-live="polite"></p><p class="share-note">共有されるのは、日付と3マスの結果です。ボタンを押すまで、何も送られません。</p></div>';
   h+='<p style="margin-top:14px"><button type="button" class="cq-btn" id="cqAgain">もう一度あそぶ</button> <a class="cq-btn sub" style="text-decoration:none;display:inline-block" href="/games.html">ほかの企画を見る</a></p>';
   elE.innerHTML=h;var msg=function(m){document.getElementById('cqSt').textContent=m;};
-  document.getElementById('cqCopy').addEventListener('click',function(){var tx=text+'\n'+url;function fb(){var ta=document.createElement('textarea');ta.value=tx;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);msg(ok?'コピーしました。':'コピーできませんでした。');}
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(tx).then(function(){msg('コピーしました。');},fb);}else{fb();}});
-  if(navigator.share){var nb=document.getElementById('cqNat');nb.hidden=false;nb.addEventListener('click',function(){navigator.share({title:'今日のチャレンジ｜ANIMEDB',text:text,url:url}).catch(function(){});});}
+  
+  
   document.getElementById('cqAgain').addEventListener('click',start);elE.scrollIntoView({behavior:'smooth',block:'start'});
 }
 function start(){qs=gen(dn);idx=0;marks=[];elS.hidden=true;elE.hidden=true;elP.hidden=false;show();elP.scrollIntoView({behavior:'smooth',block:'start'});}

@@ -180,8 +180,6 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
 <div class="share-title">この<wbr>結果を<wbr>共有する</div>
 <div class="share-btns">
 <a class="share-btn" id="shareX" target="_blank" rel="noopener noreferrer" href="#">Xで<wbr>共有</a>
-<button type="button" class="share-btn" id="shareCopy">文と<wbr>リンクを<wbr>コピー</button>
-<button type="button" class="share-btn" id="shareNative" hidden>共有メニュー</button>
 </div>
 <p class="share-status" id="shareStatus" role="status" aria-live="polite"></p>
 <p class="share-note">共有されるのは、<wbr>4つの<wbr>点数と<wbr>判定です。<wbr>ボタンを<wbr>押すまで、<wbr>何も<wbr>送られません。</p>
@@ -209,7 +207,7 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
     <h3>同じ<wbr>数値に<wbr>すると、毎回同じ<wbr>点数に<wbr>なりますか？</h3>
     <p>は<wbr>い、同じ<wbr>数値なら必ず同じ<wbr>点数と<wbr>判定に<wbr>なります。<wbr>スライダーの値を<wbr>決まった<wbr>配点で<wbr>加重平均しているだけで、<wbr>ランダムな<wbr>要素は<wbr>ありません。</p>
     <h3>入力した<wbr>点数は<wbr>送信・<wbr>保存されますか？</h3>
-    <p>スライダーの<wbr>数値は、<wbr>お使いの<wbr>ブラウザの中で<wbr>計算されるだけで、<wbr>ANIMEDBの<wbr>サーバーへ<wbr>送信したり、<wbr>保存したりする<wbr>ことは<wbr>ありません。<wbr>ページを<wbr>開き直すと、<wbr>スライダーは<wbr>最初の<wbr>位置に<wbr>戻ります<wbr>（共有リンクから<wbr>開いた<wbr>ときは、<wbr>リンクに<wbr>入っている<wbr>数値に<wbr>なります）。<wbr>共有の<wbr>ボタンを<wbr>押した<wbr>ときだけ、<wbr>Xの共有画面が<wbr>開くか、<wbr>点数と<wbr>判定の<wbr>文が<wbr>コピーされます。<wbr>サイト全体では、<wbr>ページの<wbr>閲覧状況の分析<wbr>（Google Analytics）や<wbr>広告の<wbr>配信を<wbr>行っています。<wbr>詳しくは<a href="/privacy.html"><wbr>プライバシーポリシー</a>を<wbr>ご覧ください。</p>
+    <p>スライダーの<wbr>数値は、<wbr>お使いの<wbr>ブラウザの中で<wbr>計算されるだけで、<wbr>ANIMEDBの<wbr>サーバーへ<wbr>送信したり、<wbr>保存したりする<wbr>ことは<wbr>ありません。<wbr>ページを<wbr>開き直すと、<wbr>スライダーは<wbr>最初の<wbr>位置に<wbr>戻ります<wbr>（共有リンクから<wbr>開いた<wbr>ときは、<wbr>リンクに<wbr>入っている<wbr>数値に<wbr>なります）。<wbr>共有の<wbr>ボタンを<wbr>押した<wbr>ときだけ、<wbr>Xの共有画面が開きます。<wbr>サイト全体では、<wbr>ページの<wbr>閲覧状況の分析<wbr>（Google Analytics）や<wbr>広告の<wbr>配信を<wbr>行っています。<wbr>詳しくは<a href="/privacy.html"><wbr>プライバシーポリシー</a>を<wbr>ご覧ください。</p>
   
  <h3>管理人が<wbr>高く<wbr>評価している<wbr>作品は？</h3>
  <p>「白い<wbr>砂の<wbr>アクアトープ」<wbr>「SHIROBAKO」<wbr>「鋼の<wbr>錬金術師」<wbr>「CLANNAD<wbr>（AFTER STORYを<wbr>含む）」<wbr>「コードギアス 反逆の<wbr>ルルーシュ<wbr>（R2を<wbr>含む）」が<wbr>あります。</p>
@@ -278,21 +276,8 @@ function updateShare(script, visual, chara, music, score, rank) {
 }
 var shareData = null;
 function shareMsg(m) { document.getElementById('shareStatus').textContent = m; }
-document.getElementById('shareCopy').addEventListener('click', function () {
-  if (!shareData) return;
-  var t = shareData.text + '\n' + shareData.url;
-  function fallback() {
-    var ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
-    document.body.appendChild(ta); ta.select();
-    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
-    document.body.removeChild(ta); shareMsg(ok ? 'コピーしました。' : 'コピーできませんでした。');
-  }
-  if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(function () { shareMsg('コピーしました。'); }, fallback); } else { fallback(); }
-});
-if (navigator.share) {
-  var nb = document.getElementById('shareNative'); nb.hidden = false;
-  nb.addEventListener('click', function () { if (shareData) navigator.share(shareData).catch(function () {}); });
-}
+
+
 // 共有リンク（?s=脚本&v=作画演出&c=キャラ&m=音楽）から開いたとき、数値をスライダーに反映する
 (function () {
   var q = new URLSearchParams(location.search);

@@ -184,8 +184,6 @@ main.wide{max-width:820px}
       <div class="share-title">この<wbr>1本を<wbr>共有する</div>
       <div class="share-btns">
         <a class="share-btn" id="shareX" target="_blank" rel="noopener noreferrer" href="#">Xで<wbr>共有</a>
-        <button type="button" class="share-btn" id="shareCopy">文と<wbr>リンクを<wbr>コピー</button>
-        <button type="button" class="share-btn" id="shareNative" hidden>共有メニュー</button>
       </div>
       <p class="share-status" id="shareStatus" role="status" aria-live="polite"></p>
       <p class="share-note">共有されるのは、<wbr>この<wbr>日の<wbr>作品名と<wbr>リンクです。<wbr>ボタンを<wbr>押すまで、<wbr>何も<wbr>送られません。</p>
@@ -281,12 +279,8 @@ document.addEventListener('click',function(e){var b=e.target.closest('button');i
   else if(b.id==='dpToday'){render(tn);}
 });
 function shareMsg(m){document.getElementById('shareStatus').textContent=m;}
-document.getElementById('shareCopy').addEventListener('click',function(){
-  if(!shareData)return;var t=shareData.text+'\n'+shareData.url;
-  function fallback(){var ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);shareMsg(ok?'コピーしました。':'コピーできませんでした。');}
-  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){shareMsg('コピーしました。');},fallback);}else{fallback();}
-});
-if(navigator.share){var nb=document.getElementById('shareNative');nb.hidden=false;nb.addEventListener('click',function(){if(shareData)navigator.share(shareData).catch(function(){});});}
+
+
 var q=parseQ();render(q===null?tn:q);
 })();
 </script>

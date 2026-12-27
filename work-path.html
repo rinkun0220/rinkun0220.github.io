@@ -293,12 +293,11 @@ function render(){
     path.forEach(function(n,i){h+='<p class="wp-node">'+(i===0?'🚩 ':i===path.length-1?'🏁 ':'・')+esc(W[n][0])+'</p>';if(i<path.length-1)h+='<div class="wp-hop">↓ '+hop(n,path[i+1])+'</div>';});
     h+='</div>';});
   var text='「'+W[a][0]+'」から「'+W[b][0]+'」まで、'+r.d+'手でつながりました！ #ANIMEDB';
-  h+='<div class="share-box"><div class="share-title">このルートを共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a><button type="button" class="share-btn" id="wpCopy">文とリンクをコピー</button><button type="button" class="share-btn" id="wpNat" hidden>共有メニュー</button></div><p class="share-status" id="wpSt" role="status" aria-live="polite"></p><p class="share-note">共有されるのは、2つの作品名と手数です。ボタンを押すまで、何も送られません。</p></div>';
+  h+='<div class="share-box"><div class="share-title">このルートを共有する</div><div class="share-btns"><a class="share-btn" target="_blank" rel="noopener noreferrer" href="https://x.com/intent/tweet?text='+encodeURIComponent(text)+'&url='+encodeURIComponent(url)+'">Xで共有</a></div><p class="share-status" id="wpSt" role="status" aria-live="polite"></p><p class="share-note">共有されるのは、2つの作品名と手数です。ボタンを押すまで、何も送られません。</p></div>';
   res.innerHTML=h;setUrl(a,b);
   var msg=function(m){document.getElementById('wpSt').textContent=m;};
-  document.getElementById('wpCopy').addEventListener('click',function(){var tx=text+'\n'+url;function fb(){var ta=document.createElement('textarea');ta.value=tx;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);msg(ok?'コピーしました。':'コピーできませんでした。');}
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(tx).then(function(){msg('コピーしました。');},fb);}else{fb();}});
-  if(navigator.share){var nb=document.getElementById('wpNat');nb.hidden=false;nb.addEventListener('click',function(){navigator.share({title:'つながり最短ルート｜ANIMEDB',text:text,url:url}).catch(function(){});});}
+  
+  
 }
 function setUrl(a,b){try{history.replaceState(null,'','?a='+encodeURIComponent(W[a][0])+'&b='+encodeURIComponent(W[b][0]));}catch(e){}}
 document.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
