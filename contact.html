@@ -17,13 +17,13 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4858195974765934" crossorigin="anonymous"></script>
   <style>
     :root {
-      --bg: #0d0d0f;
-      --surface: #18181c;
-      --border: #2a2a30;
-      --accent: #e8364a;
-      --accent2: #ff6b7a;
-      --text: #e8e8ec;
-      --text-muted: #888898;
+      --bg: #0b0f19;
+      --surface: #161f30;
+      --border: rgba(255,255,255,0.08);
+      --accent: #e6485a;
+      --accent2: #ff6b81;
+      --text: #f1f2f6;
+      --text-muted: #a4b0be;
       --radius: 10px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -35,7 +35,7 @@
       min-height: 100vh;
     }
     header {
-      background: var(--surface);
+      background: rgba(11,15,25,0.98);
       border-bottom: 1px solid var(--border);
       padding: 0 20px;
       position: sticky;
@@ -130,8 +130,8 @@
       padding-right: 36px;
     }
     .privacy-note {
-      background: rgba(232,54,74,0.08);
-      border: 1px solid rgba(232,54,74,0.25);
+      background: rgba(230,72,90,0.08);
+      border: 1px solid rgba(230,72,90,0.25);
       border-radius: 6px;
       padding: 14px 16px;
       font-size: 0.85rem;
@@ -153,14 +153,14 @@
       transition: background 0.2s, transform 0.1s;
       font-family: inherit;
     }
-    .btn-submit:hover { background: #c42d3e; }
+    .btn-submit:hover { background: var(--accent2); }
     .btn-submit:active { transform: scale(0.98); }
     .btn-submit:disabled { opacity: 0.6; cursor: not-allowed; }
 
     .error-msg {
       display: none;
-      background: rgba(232,54,74,0.1);
-      border: 1px solid rgba(232,54,74,0.3);
+      background: rgba(230,72,90,0.1);
+      border: 1px solid rgba(230,72,90,0.3);
       border-radius: 6px;
       padding: 14px 16px;
       font-size: 0.88rem;
@@ -183,7 +183,7 @@
     .success-msg p { color: var(--text-muted); font-size: 0.9rem; }
 
     footer {
-      background: var(--surface);
+      background: #070a10;
       border-top: 1px solid var(--border);
       text-align: center;
       padding: 24px;

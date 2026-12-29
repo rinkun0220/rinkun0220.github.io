@@ -89,7 +89,7 @@ body {
 /* ヘッダー */
 header {
   height: var(--nav-height); background: rgba(11,15,25,0.98); backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(255,71,87,0.15); display: flex; align-items: center;
+  border-bottom: 1px solid rgba(230,72,90,0.15); display: flex; align-items: center;
   justify-content: space-between; padding: 0 24px; position: fixed; top: 0; width: 100%; z-index: 100;
   box-shadow: 0 1px 20px rgba(0,0,0,0.4); gap: 12px;
 }
@@ -105,7 +105,7 @@ header {
   border: 1px solid transparent; flex-shrink: 0;
 }
 .nav-item:hover { color: #fff; background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.08); }
-.nav-item.active { color: #fff; background: rgba(255,71,87,0.15); border-color: rgba(255,71,87,0.35); color: var(--accent); }
+.nav-item.active { color: #fff; background: rgba(230,72,90,0.15); border-color: rgba(230,72,90,0.35); color: var(--accent); }
 @media (max-width: 768px) {
   header { padding: 0 12px; }
   .logo { font-size: 1.2rem; }
@@ -344,6 +344,12 @@ h1,h2,h3,h4,.article-title,.blog-card-title,.gem-name,.rank-title,.review-anime-
           <span class="sg-tag">「とある」シリーズ</span>
           <span class="sg-title">「と<wbr>ある」シリーズ初心者ガイド</span>
           <span class="sg-desc">と<wbr>ある<wbr>暗部の<wbr>少女共棲<wbr>（アイテム）から<wbr>入る<wbr>視聴順と、<wbr>禁書目録から<wbr>入らない<wbr>理由を<wbr>解説します。</span>
+        </a>
+        <a class="sg-card" href="./blog/seed-guide.html">
+          <span class="sg-ico" aria-hidden="true">🕊️</span>
+          <span class="sg-tag">ガンダムSEED</span>
+          <span class="sg-title">「ガンダムSEED」<wbr>初心者ガイド</span>
+          <span class="sg-desc">SEEDと<wbr>DESTINYの<wbr>観る<wbr>順番と、<wbr>HDリマスター版を<wbr>選ぶ<wbr>理由を<wbr>解説します。</span>
         </a>
         <a class="sg-card" href="./blog/hagaren-guide.html">
           <span class="sg-ico" aria-hidden="true">⚗️</span>
